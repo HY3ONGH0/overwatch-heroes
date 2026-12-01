@@ -4,14 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Overwatch Heroes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>오버워치 영웅 소개</h1>
-  </header>
-  <main id="heroes"></main>
-  <footer>비공식 팬 사이트</footer>
+  <nav class="topbar">
+    <a class="brand" href="#">OW<span>·</span>HEROES</a>
+    <ul class="menu" id="roleMenu">
+      <li><button data-role="all" class="active">전체</button></li>
+      <li><button data-role="tank">돌격</button></li>
+      <li><button data-role="damage">공격</button></li>
+      <li><button data-role="support">지원</button></li>
+    </ul>
+    <div class="logo">HERO<br><b>ARCHIVE</b></div>
+  </nav>
+
+  <main class="stage" id="stage" aria-label="영웅 목록"></main>
+
+  <div class="detail" id="detail" hidden>
+    <div class="detail-card">
+      <button class="close" id="closeDetail" aria-label="닫기">×</button>
+      <div class="detail-emblem" id="dEmblem"></div>
+      <p class="detail-role" id="dRole"></p>
+      <h2 id="dName"></h2>
+      <p class="detail-en" id="dEn"></p>
+      <p class="detail-desc" id="dDesc"></p>
+    </div>
+  </div>
+
+  <script src="js/heroes.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
