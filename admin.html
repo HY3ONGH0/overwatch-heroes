@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin — Hero Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Saira+Condensed:ital,wght@0,600;0,800;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><span class="t">H</span></span>
+      <span class="brand-name t">Hero Archive</span>
+    </a>
+    <span class="t" style="font-weight:800;color:var(--sky-soft);font-size:20px">Admin</span>
+    <div id="actions" style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap" hidden>
+      <label class="btn" style="display:inline-flex;align-items:center">Import JSON<input id="importFile" type="file" accept="application/json,.json" class="sr-only"></label>
+      <button class="btn" id="exportBtn">Export JSON</button>
+      <button class="btn" id="discardBtn">Discard draft</button>
+      <button class="btn" id="logoutBtn" style="background:transparent;box-shadow:none;color:var(--muted)">Log out</button>
+    </div>
+  </header>
+  <main id="admin"></main>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
