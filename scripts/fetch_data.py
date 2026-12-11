@@ -279,7 +279,10 @@ def main():
                 "id": aid, "name": a["name"], "type": ability_type(i, len(items), at, key),
                 "key": key, "description": a["description"],
                 "icon": save_img(a["icon"], "images/abilities/%s/%s.webp" % (k, aid), 96, quality=85),
-                "stats": w.get("stats", []), "tip": "", "video": "", "changedAt": None,
+                "stats": w.get("stats", []), "tip": "", "changedAt": None,
+                # official ability clip (played muted & looping like a GIF)
+                "video": ((a.get("video") or {}).get("link") or {}).get("mp4", ""),
+                "poster": (a.get("video") or {}).get("thumbnail", ""),
             }
             p = prev_ab.get(aid)
             if p:  # keep admin edits

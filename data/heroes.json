@@ -117,8 +117,9 @@
      "icon": "images/abilities/dmon/plasma-saber.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9fb75ef73b9da025/6a73e7e1458124d58ae14a7c/01_260727_DMon_WebAbilities_1P_PlasmaSaber_KG_0001.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt472e52d23c6d191a/6a73de64458124cbbae14a74/plasmasaber.png"
     },
     {
      "id": "portable-fusion-repeater",
@@ -129,8 +130,9 @@
      "icon": "images/abilities/dmon/portable-fusion-repeater.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt11990a45ae54707f/6a73e7f845429f0ff7530af9/02_260727_DMon_WebAbilities_1P_PortableFusionRepeater_KG_0001.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt27451ee96e3e81a3/6a73de7d71372ae9b52ebc39/portablefusionrepeater.png"
     },
     {
      "id": "power-barrier",
@@ -141,8 +143,9 @@
      "icon": "images/abilities/dmon/power-barrier.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt331b79d8cd27bf93/6a73e8281bb9c5c97c6bc68a/3a_3b_260727_DMon_WebAbilities_1P_3P_PowerBarrier_0001.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd33bb7f570ca6be2/6a73df3ef42b95a6d52fa779/barrier.png"
     },
     {
      "id": "surging-strike",
@@ -153,8 +156,9 @@
      "icon": "images/abilities/dmon/surging-strike.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt599f88125181e340/6a73e8b9e8b07f75e9474af0/3a_3b_260727_DMon_WebAbilities_1P_3P_SurgingStrike_KG_0001.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta798c2e7e495f0ca/6a73df584581240baae14a78/surgingstrike.png"
     },
     {
      "id": "fusion-repeater",
@@ -165,8 +169,9 @@
      "icon": "images/abilities/dmon/fusion-repeater.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt767a9c4c85d25884/6a73e8d9a571b0709ad18c8c/05_260727_DMon_WebAbilities_1P_FusionRepeater_Boosting_KG_0001.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0d370f8e2a5d9aaa/6a73dfe4e8b07fcdc8474aec/fusionrepeaterboosting.png"
     },
     {
      "id": "propulsors",
@@ -177,8 +182,9 @@
      "icon": "images/abilities/dmon/propulsors.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8ad9b0701563dd51/6a73e8f36a019179e71552e2/04_260727_DMon_WebAbilities_1P_Propulsors_KG_0001.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7d7b429a4ab598d2/6a73dffac07be4067a2d4fa7/propulsors.png"
     },
     {
      "id": "eject",
@@ -189,8 +195,9 @@
      "icon": "images/abilities/dmon/eject.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt70d19aced5132dd3/6a73e90be8b07f2c2d474af4/0727_DMON_AbilityVideos_DeMech_edit_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7bc364f2ed61e7cd/6a73e00dc07be47e762d4fab/demech.png"
     },
     {
      "id": "limit-break",
@@ -201,8 +208,9 @@
      "icon": "images/abilities/dmon/limit-break.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0bba41984e177a1c/6a73e925a7362534d7c8a654/0727_DMON_AbilityVideos_Ultimate1P_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdf1244dcf4044e2a/6a73e01a6a019169f31552de/ult.png"
     },
     {
      "id": "call-mech",
@@ -213,8 +221,9 @@
      "icon": "images/abilities/dmon/call-mech.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltceb61b0a098104d1/6a73e93ac07be4c7842d4fb3/0727_DMON_AbilityVideos_CallMech_edit_100_4K_PRHQ_LIVE_1_MZ_1.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2b7cf614ebdaff7c/6a73e027a736250846c8a650/callmech.png"
     },
     {
      "id": "beast-within",
@@ -319,8 +328,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbab346e856582d6b/633905181ccd046877c0e4e3/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DVaFusionCannons_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdfafff3f6e7da8bb/6339051eec7e18758be5104a/DVA_FUSIONCANNON.jpg"
     },
     {
      "id": "light-gun",
@@ -352,8 +362,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt819a073285113161/63390518425ea374105b614d/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DVaLightGun_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt686e78b1c55884b8/6339051e1ccd046877c0e4e7/DVA_LIGHTGUN.jpg"
     },
     {
      "id": "boosters",
@@ -385,8 +396,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdee1abe14411fab7/63390517399a07678557c147/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DVaBoosters_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5c747fcc07e61085/6339051e8537f87bfbcdc404/DVA_BOOSTERS.jpg"
     },
     {
      "id": "defense-matrix",
@@ -410,8 +422,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt215a0dbae5a559f0/6339051764fe5a7d4481a06c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DVaDefenseMatrix_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt13e1a6ddb18371b9/6339051eb8dbde69f52798fa/DVA_DEFENSEMATRIX.jpg"
     },
     {
      "id": "micro-missiles",
@@ -451,8 +464,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6d005b67c7df369c/63390518b8dbde69f52798f6/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DVaMicroMissiles_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1b6543cefd5b666e/6339051ee3c2a2741688cbab/DVA_MICROMISSILES.jpg"
     },
     {
      "id": "self-destruct",
@@ -484,8 +498,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5b59f3a07aa5c7f3/63390518f87c00687e8ef22e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DVaSelfDestruct_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1b6543cefd5b666e/6339051ee3c2a2741688cbab/DVA_MICROMISSILES.jpg"
     },
     {
      "id": "call-mech",
@@ -517,8 +532,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6c5da1d1cf0edcb9/633905171a0b5e7d3d1ec5a1/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DVaCallMech_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt42f7fff2d52f0dd3/6339051e3917977bfd9861b3/DVA_CALLMECH.jpg"
     },
     {
      "id": "eject",
@@ -538,8 +554,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfb6c61e5f29fde24/633905181a0b5e7d3d1ec5a5/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DVaEject_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf33ca7c7d08cdbc9/6339051e399a07678557c14b/DVA_EJECT.jpg"
     },
     {
      "id": "bunny-power",
@@ -923,8 +940,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte8d3e5582e3e7b7c/69864fb95b1f8c72bc4a0faf/Domina_PhotonMagnum_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4504468830d31397/69817522a3d43b0e1c1f6cbf/PhotonMagnum.png"
     },
     {
      "id": "barrier-array",
@@ -948,8 +966,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9ec7e4ee0df51255/69864fd232bbd08340976b3a/Domina_BarrierArray_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt318ad832b9bfb0cd/6981752246798ae28e35fcde/BarrierArray.png"
     },
     {
      "id": "sonic-repulsors",
@@ -981,8 +1000,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt178ec53b8032f1d2/69864fcbf2d21817d88ef934/Domina_SonicRepulsors_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3f3bb8c8bc382c86/698175228ada06777ec85f4f/SonicRepulsors.png"
     },
     {
      "id": "crystal-charge",
@@ -1022,8 +1042,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2a31fe7112d7a427/69864fda4fae0afa96fb6277/Domina_CrystalCharge_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte1959f459d54fd64/69817522b1b0ff97bee394e7/CrystalCharge.png"
     },
     {
      "id": "panopticon",
@@ -1055,8 +1076,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt25e0032ef3fc7f35/69864fc3ad4e7e82dabe3ec6/Domina_Panopticon_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt19f5d9f906081224/6981752222008435766c8be5/Panoticon.png"
     },
     {
      "id": "efficient-design",
@@ -1189,8 +1211,9 @@
      "icon": "images/abilities/doomfist/hand-cannon.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8e7684afa314c1b9/6333ca4eb8dbde69f5279848/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistHandCannon_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltae94ff59aaa777d2/6333ca588537f87bfbcdc346/DOOMFIST_HAND_CANNON.jpg"
     },
     {
      "id": "rocket-punch",
@@ -1201,8 +1224,9 @@
      "icon": "images/abilities/doomfist/rocket-punch.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf7300bd00826cf40/6333ca4eec7e18758be50faa/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistRocketPunch_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8ea5af5b37e763c2/6333ca58da1d806602f83e34/DOOMFIST_ROCKET_PUNCH.jpg"
     },
     {
      "id": "seismic-slam",
@@ -1213,8 +1237,9 @@
      "icon": "images/abilities/doomfist/seismic-slam.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt94b2e6f3ff702414/6333ca4e64fe5a7d44819f88/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistSeismicSlam_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0c6a436618b3b097/6333ca581ccd046877c0e43d/DOOMFIST_SEISMIC_SLAM.jpg"
     },
     {
      "id": "power-block",
@@ -1225,8 +1250,9 @@
      "icon": "images/abilities/doomfist/power-block.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf7dd7c9c8b678216/6333ca4e2dc7636608cc707e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistPowerBlock_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7179803a3d9eb22e/6333ca58ed7dcc6a002802f2/DOOMFIST_POWER_BLOCK.jpg"
     },
     {
      "id": "meteor-strike",
@@ -1237,8 +1263,9 @@
      "icon": "images/abilities/doomfist/meteor-strike.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7f3376107d1fd1ba/6333ca4e425ea374105b60ab/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistMeteorStrike_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9d1617251c712eeb/6333ca58399a07678557c0b1/DOOMFIST_METEOR_STRIKE.jpg"
     },
     {
      "id": "one-two",
@@ -1531,8 +1558,9 @@
      "icon": "images/abilities/ramattra/void-accelerator-omnic-form.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt731a0c1a491ee36f/637da407a4a28e10bf84d70e/1110_001_OVR_Hero-36-Abilities_PrimaryFire_1P_4K_ZA_02.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6b7020e2121d54e1/6388f1abe5d09810cdaff6b1/Void_Accelerator.jpg"
     },
     {
      "id": "void-barrier-omnic-form",
@@ -1543,8 +1571,9 @@
      "icon": "images/abilities/ramattra/void-barrier-omnic-form.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte4a23b7ec51fb243/637da40746a48b0e063e4ab1/1110_004_OVR_Hero-36-Abilities_Shield_3P_4K_ZA_03.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfcb93047ee3bf605/6388f1ab6663180e7cbbcf9f/Void_Barrier.jpg"
     },
     {
      "id": "pummel-nemesis-form",
@@ -1555,8 +1584,9 @@
      "icon": "images/abilities/ramattra/pummel-nemesis-form.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8a7fbb6f91cce91d/637da407e5d09810cdaff5c8/1110_007_OVR_Hero-36-Abilities_Nemesis-Mode_1P_4K_ZA_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt09a35e310ff15132/6388f1abbbfd340e8ad2e425/Pummel.jpg"
     },
     {
      "id": "ravenous-vortex",
@@ -1592,8 +1622,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta406f20e71c9f10b/637da4073cbefd11108110f3/1110_005_OVR_Hero-36-Abilities_Vortex_1P_4K_ZA_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcd74c42a0b3f958f/6388f1ab5148880e83ab70ed/Ravenous_Vortex.jpg"
     },
     {
      "id": "annihilation",
@@ -1625,8 +1656,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9314d5fbcb9d7ab8/637da40832db130e11be7e45/1110_009_OVR_Hero-36-Abilities_Ultimate_1P_4K_ZA_02.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9428b7791e222ac9/6388f1aba86e5310c692c16f/Annihilation.jpg"
     },
     {
      "id": "relentless-form",
@@ -1900,8 +1932,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb055ffa5a18aa2cc/6333cb548537f87bfbcdc34a/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReinhardtRocketHammer_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt98187374c16f7b33/6333cb5f1ccd046877c0e445/REINHARDT_ROCKET_HAMMER.jpg"
     },
     {
      "id": "charge",
@@ -1937,8 +1970,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7e08fb0ce39e8303/6333cb533917977bfd986119/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReinhardtCharge_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbd7b9ce27cbfccd3/6333cb5fe3c2a2741688caf9/REINHARDT_CHARGE.jpg"
     },
     {
      "id": "fire-strike",
@@ -1966,8 +2000,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltacec5282bf8079ca/6333cb54f87c00687e8ef186/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReinhardtFireStrike_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3acd13c282146202/6333cb5fed7dcc6a00280300/REINHARDT_FIRE_STRIKE.jpg"
     },
     {
      "id": "barrier-field",
@@ -1987,8 +2022,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb23fb17003a56cba/6333cb53b8dbde69f527985c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReinhardtBarrierField_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt065ef6f056c618e3/6333cb5f7e84e17596f9c7f2/REINHARDT_BARRIER_FIELD.jpg"
     },
     {
      "id": "earthshatter",
@@ -2024,8 +2060,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt15ec31c0fa6f3843/6333cb54da1d806602f83e48/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReinhardtEarthshatter_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt835d0694f91f76b4/6333cb5f1a0b5e7d3d1ec4e5/REINHARDT_EARTHSHATTER.jpg"
     },
     {
      "id": "crusader-s-fire",
@@ -2395,8 +2432,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8550acccbd724c51/63390933ec7e18758be510a2/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WreckingBallQuadCannons_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt893d0f77a64b95f3/6339092eed7dcc6a002803f0/WRECKING_BALL_QUAD_CANNONS.jpg"
     },
     {
      "id": "grappling-claw",
@@ -2428,8 +2466,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3cc208a6502cd9d0/63390932da1d806602f83f30/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WreckingBallGrippingClaw_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8955b0114b1ce220/6339092ee3c2a2741688cbf5/WRECKING_GRAPPLING_CLAW.jpg"
     },
     {
      "id": "roll",
@@ -2449,8 +2488,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt507adf94eef22fb1/63390933e3c2a2741688cbf9/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WreckingBallRoll_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt533098281c56f09b/6339092e399a07678557c191/WRECKING_BALL_ROLL.jpg"
     },
     {
      "id": "piledriver",
@@ -2482,8 +2522,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfff134209e3db5fc/633909328537f87bfbcdc454/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WreckingBallPiledriver_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9fc3daa363f33190/6339092e3922a2677fc88d48/WRECKING_BALL_PILEDRIVER.jpg"
     },
     {
      "id": "adaptive-shield",
@@ -2507,8 +2548,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt45881a5a125be9bc/633909333922a2677fc88d4c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WreckingBallAdaptiveShield_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt980a1f09a7c90867/6339092e7e84e17596f9c8f4/WRECKING_BALL_ADAPTIVE_SHIELD.jpg"
     },
     {
      "id": "minefield",
@@ -2548,8 +2590,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt71ae9afb8614b744/63390932ed7dcc6a002803f4/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WreckingBallMinefield_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf2fcf75c952db4fa/6339092e8537f87bfbcdc450/WRECKING_BALL_MINEFIELD.jpg"
     },
     {
      "id": "pack-rat",
@@ -2818,8 +2861,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc3fb627c40ece157/6abad581dee8847a1fcbae48/260917_Roadhog_HeroRework_Broll_WEB_ScrapGun_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltddd33f6a4a78017a/6abad96e55641d39c9f3591c/scrapgun.png"
     },
     {
      "id": "trash-compactor",
@@ -2851,8 +2895,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte075a8f1798d31c9/6abad5812c05807ebd274156/260923_Roadhog_HeroRework_Broll_WEB_TrashCompactor_02.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt50b7f1ef7dc62017/6abad96e3f72c309b327f96a/trashcompactor.png"
     },
     {
      "id": "chain-hook",
@@ -2888,8 +2933,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3df99dd28299ec68/6abad581ad9209340e562ae6/260917_Roadhog_HeroRework_Broll_WEB_ChainHook_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt725b885deae940dc/6abad96e32e6023e0ec0e036/chainhook.png"
     },
     {
      "id": "take-a-breather",
@@ -2917,8 +2963,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltebe82cdccb2a3f83/6594a7fb21f6601fa5478a1d/OW2_RoadhogUpdate_HRZ_60_TakeABreather.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4f4f04152fd51a7c/6339084eb8dbde69f5279928/ROADHOG_TAKEABREATHER.jpg"
     },
     {
      "id": "whole-hog",
@@ -2954,8 +3001,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc0a4979550855fbe/6594a7fbbb381a639a8a545a/OW2_RoadhogUpdate_HRZ_60_WholeHog.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3215e23e3bae1f31/6339084e64fe5a7d4481a0a0/ROADHOG_WHOLEHOG.jpg"
     },
     {
      "id": "scrap-hook",
@@ -3238,8 +3286,9 @@
      "icon": "images/abilities/mauga/overrun.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt199be676979d5b38/69fe1aec07ef1abf6c666fb3/Overrun_mp4.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt77c770a7ee58b22b/6568cbc4f2f234a79edad409/Overrun.png"
     },
     {
      "id": "cardiac-overdrive",
@@ -3250,8 +3299,9 @@
      "icon": "images/abilities/mauga/cardiac-overdrive.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte5921758f98e9000/69fe1aec9add2226fc91b068/Cardiac_Overdrive_mp4.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1e5307de2082f1ec/6568ca89829ea66ab12cc7f9/Cardiac.png"
     },
     {
      "id": "berserker",
@@ -3267,8 +3317,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9ee2b1b1c907729f/69fe1aec1a27c1f179d913a1/Berserker_mp4.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte7721c0cf5551946/6568cadcf38596f90225a52b/Berserker.png"
     },
     {
      "id": "cage-fight",
@@ -3279,8 +3330,9 @@
      "icon": "images/abilities/mauga/cage-fight.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2dce29d3f6483de6/69fe1aecd002eead02eb588f/Cage_Fight_mp4.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd3fb7472515e4b30/6568cc06ce06a361e2328ad8/Cage_fight.png"
     },
     {
      "id": "kinetic-bandolier",
@@ -3498,8 +3550,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta9f6d233e99cbdd3/6339087864fe5a7d4481a0a4/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SigmaHyperspheres_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfd4c42b29ab4816c/63390872425ea374105b6187/SIGMA_HYPHERSPHERES.jpg"
     },
     {
      "id": "kinetic-grasp",
@@ -3527,8 +3580,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9fa6ce462efbcaba/63390878f87c00687e8ef25c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SigmaKineticGrasp_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcdb154b35feb27ff/633908723922a2677fc88d30/SIGMA_KINETICGRASP.jpg"
     },
     {
      "id": "accretion",
@@ -3564,8 +3618,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt60d6dc8bb9978634/63390878ec7e18758be5108a/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SigmaAccretion_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7be05e0ea7d946c5/63390872b8dbde69f5279930/SIGMA_ACCERTION.jpg"
     },
     {
      "id": "experimental-barrier",
@@ -3597,8 +3652,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8302f9e4ee6b14da/633908787e84e17596f9c8d8/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SigmaExperimentalBarrier_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1dfcec57827b6a83/633908722dc7636608cc7144/SIGMA_EXPERIMENTALBARRIER.jpg"
     },
     {
      "id": "gravitic-flux",
@@ -3634,8 +3690,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0b7ebce3a7a4369a/63390878ed7dcc6a002803e0/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SigmaGravaticFlux_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt65a4f4cc009d1e1e/633908721a0b5e7d3d1ec5dd/SIGMA_GRAVITYFLUX.jpg"
     },
     {
      "id": "kinetic-cycle",
@@ -3924,8 +3981,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt87743cdfe117aaa0/6333cb241a0b5e7d3d1ec4e1/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_OrisaAugmentedFusionDriver_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7c7bf5a6c2239eae/6333cb2c425ea374105b60bb/ORISA_AUGMENTED_FUSION_DRIVER.jpg"
     },
     {
      "id": "energy-javelin",
@@ -3957,8 +4015,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdf0ad8a141da5a41/6333cb233922a2677fc88c54/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_OrisaEnergyJavelin_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfd46219d0d56af3f/6333cb2ce3c2a2741688caf5/ORISA_ENERGY_JAVELIN.jpg"
     },
     {
      "id": "fortify",
@@ -3978,8 +4037,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt49de759a7771b080/6333cb24399a07678557c0c3/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_OrisaFortify_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt38f7b6774a1cbc88/6333cb2c2dc7636608cc7086/ORISA_FORTIFY.jpg"
     },
     {
      "id": "javelin-spin",
@@ -4015,8 +4075,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt966c19d1f5dd11b7/6333cb24ec7e18758be50fb8/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_OrisaJavelinStep_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt676315ba40697832/6333cb2c7e84e17596f9c7ec/ORISA_JAVELIN_SPIN.jpg"
     },
     {
      "id": "terra-surge",
@@ -4048,8 +4109,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt601d18bd37bde4c3/6333cb247e84e17596f9c7e8/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_OrisaTerraSurge_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt45a006fb5c132024/6333cb2cda1d806602f83e44/ORISA_TERRA_SPIN.jpg"
     },
     {
      "id": "defense-protocol",
@@ -4339,8 +4401,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1778afbdeda3212c/63390916399a07678557c18d/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WinstonTeslaCannon_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt44b8db388a800702/63390912425ea374105b61a9/WINSTON_TESLACANNON.jpg"
     },
     {
      "id": "jump-pack",
@@ -4364,8 +4427,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt38c61b8d6278933f/63390916425ea374105b61ad/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WinstonJumpPack_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9421ca4b9d01a8e5/6339091264fe5a7d4481a0c2/WINSTON_JUMPPACK.jpg"
     },
     {
      "id": "barrier-projector",
@@ -4389,8 +4453,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdd317c5c6e708da7/633909173917977bfd9861fb/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WinstonBarrierProjector_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta32bfb22a9132de6/633909121ccd046877c0e52b/WINSTON_PROJECTEDBARRIER.jpg"
     },
     {
      "id": "primal-rage",
@@ -4434,8 +4499,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blteb7e41ad4b9f58ce/633909161ccd046877c0e52f/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WinstonPrimalRage_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3904084c286f0d76/633909123917977bfd9861f7/WINSTON_PRIMALRAGE.jpg"
     },
     {
      "id": "electric-charge",
@@ -4700,8 +4766,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt71554b573c7f2fc7/6339094bec7e18758be510a6/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZaryaParticleCannon_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt178fde2fd9c050d0/633909468537f87bfbcdc458/ZARYA_PARTICLECANNON.jpg"
     },
     {
      "id": "particle-barrier",
@@ -4725,8 +4792,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5b884ae54928f9d3/6339094b399a07678557c199/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZaryaParticleBarrier_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt924907669563adc1/63390946425ea374105b61b5/ZARYA_PARTICLEBARRIER.jpg"
     },
     {
      "id": "projected-barrier",
@@ -4758,8 +4826,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4edb7cb6bfccd8f3/6339094b64fe5a7d4481a0c8/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZaryaProjectedBarrier_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta32bfb22a9132de6/633909121ccd046877c0e52b/WINSTON_PROJECTEDBARRIER.jpg"
     },
     {
      "id": "graviton-surge",
@@ -4795,8 +4864,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2e87fc7317b756d1/6339094bf87c00687e8ef270/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZaryaGravitonSurge_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8d73a5e30b5931d3/633909463922a2677fc88d50/ZARYA_GRAVITONSURGE.jpg"
     },
     {
      "id": "energy",
@@ -4807,8 +4877,9 @@
      "icon": "images/abilities/zarya/energy.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt040a5ea898321b4e/6339094bda1d806602f83f34/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZaryaEnergy_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt861cc5beb5d9a6fe/63390946e3c2a2741688cbfd/ZARYA_ENERGY.jpg"
     },
     {
      "id": "jump-ups",
@@ -5113,8 +5184,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltef053a9e981dfe1a/6333ca87f87c00687e8ef17e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkerQueenScattergun_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltece9bfecdb438291/6333ca913922a2677fc88c48/JUNKER_QUEEN_SCATTERGUN.jpg"
     },
     {
      "id": "commanding-shout",
@@ -5142,8 +5214,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1f73211d1195a166/6333ca867e84e17596f9c7dc/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkerQueenCommandingShout_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbf86e7b2c16375d1/6333ca917e84e17596f9c7e0/JUNKER_QUEEN_COMMANDING_SHOUT.jpg"
     },
     {
      "id": "carnage",
@@ -5179,8 +5252,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc85135c2707bbff1/6333ca8664fe5a7d44819f8c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkerQueenCarnage_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltff4a19fb4b385829/6333ca911a0b5e7d3d1ec4dd/JUNKER_QUEEN_CARNAGE.jpg"
     },
     {
      "id": "rampage",
@@ -5224,8 +5298,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc5fbe16ef7821f05/6333ca873917977bfd986107/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkerQueenRampage_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt795d48e30622248c/6333ca9164fe5a7d44819f90/JUNKER_QUEEN_RAMPAGE.jpg"
     },
     {
      "id": "adrenaline-rush",
@@ -5241,8 +5316,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta8b8e22823cca4e9/6333ca86e3c2a2741688cae5/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkerQueenAdrenalineRush_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4dbb863428d58db4/6333ca91ec7e18758be50fae/JUNKER_QUEEN_ADRENALINE_RUSH.jpg"
     },
     {
      "id": "rampant-charge",
@@ -5455,8 +5531,9 @@
      "icon": "images/abilities/hazard/bonespur.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0e9d5b927f005bda/67290f0511bdee5105cfd4e8/Bone_Spur.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1f14058743fa6ba2/67290f1bd3259117649e76ad/Hazard_Bone_Spur.jpg"
     },
     {
      "id": "spike-guard",
@@ -5467,8 +5544,9 @@
      "icon": "images/abilities/hazard/spike-guard.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3980a71cb082fd28/67290f2dd3be0829248e0f66/Spikeguard.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb03785e961c9e320/67290f39d265fa1e378a5fe3/Hazard_Spike.jpg"
     },
     {
      "id": "violent-leap",
@@ -5479,8 +5557,9 @@
      "icon": "images/abilities/hazard/violent-leap.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb73b791a8b87668d/67290f4d8a2e268f1bf02c1a/Violent_leap.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt051337564a9bb1ab/67290f590cf888644e32be6e/Hazard_Violent_Leap.jpg"
     },
     {
      "id": "jagged-wall",
@@ -5491,8 +5570,9 @@
      "icon": "images/abilities/hazard/jagged-wall.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1184a1df192cdae4/67290f6a7e4dc14eb12fcddc/Jagged_Wall.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2b798ecfb65baa24/67290f7335c092184d350aa7/Hazard_Jagged_Wall.jpg"
     },
     {
      "id": "downpour",
@@ -5503,8 +5583,9 @@
      "icon": "images/abilities/hazard/downpour.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt33255905ae6d2382/67290f847c61fd20ee46885c/Down_Pour.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt182bf800c9b68905/67290f8c7c61fd459d468860/Hazard_Down_Pour.jpg"
     },
     {
      "id": "vault",
@@ -5515,8 +5596,9 @@
      "icon": "images/abilities/hazard/vault.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf2104f60f2b0e2c0/67290fa011bdee4e89cfd4ec/Vault.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcf66a75d75042d8e/67290fab1dee4744360cdd53/Hazard_Vault.jpg"
     },
     {
      "id": "reconstitution",
@@ -5695,8 +5777,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd0e67eec15977faa/633905b22dc7636608cc7126/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_GenjiShuriken_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2ffbd1e3f3d91182/633905b7b8dbde69f5279908/GENJI_Shuriken.jpg"
     },
     {
      "id": "deflect",
@@ -5720,8 +5803,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd9e4e8d3515fc62c/633905b23922a2677fc88d14/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_GenjiDeflect_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf541e9dda0d39a2f/633905b73922a2677fc88d18/GENJI_Deflect.jpg"
     },
     {
      "id": "swift-strike",
@@ -5749,8 +5833,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf9ec83bd4fdf4c15/633905b2da1d806602f83efa/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_GenjiSwiftStrike_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb3d8a560f70e2fdb/633905b78537f87bfbcdc410/GENJI_Swift_Strike.jpg"
     },
     {
      "id": "dragonblade",
@@ -5790,8 +5875,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7f884f211708603c/633905b2e3c2a2741688cbb5/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_GenjiDragonStrike_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt49e2ae40d11634b2/633905b7ec7e18758be51056/GENJI_Dragon_Blade.jpg"
     },
     {
      "id": "cyber-agility",
@@ -5807,8 +5893,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcd332e750b2cf892/633905b27e84e17596f9c8ae/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_GenjiCyberAgility_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd950d931d47255cb/633905b71ccd046877c0e4f3/GENJI_Cyber_Agility.jpg"
     },
     {
      "id": "swift-cuts",
@@ -6223,8 +6310,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7d3eac76aa4db8ba/6339077f64fe5a7d4481a094/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReaperHellfireShotguns_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt45364385b8df30e9/63390785ec7e18758be5107a/REAPER_HELLFIRE_SHOTGUNS.jpg"
     },
     {
      "id": "shadow-step",
@@ -6252,8 +6340,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte19c829418ec44a6/6339077f1ccd046877c0e511/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReaperShadowStep_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd368298c18bd8cea/633907857e84e17596f9c8cc/REAPER_SHADOWSTEEP.jpg"
     },
     {
      "id": "wraith-form",
@@ -6285,8 +6374,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1bf44e779512b204/633907808537f87bfbcdc434/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReaperWraithForm_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcff50ae16ddc1149/633907853917977bfd9861d7/REAPER_WRAITHFORM.jpg"
     },
     {
      "id": "death-blossom",
@@ -6314,8 +6404,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt513d53ac5ecb9b67/6339077ff87c00687e8ef250/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReaperDeathBlossom_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt355991693716ef1f/63390785e3c2a2741688cbd1/REAPER_DEATH_BLOSSOM.jpg"
     },
     {
      "id": "the-reaping",
@@ -6331,8 +6422,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfad36772876f40a6/63390780da1d806602f83f1a/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ReaperTheReaping_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8f62fcdc91d241dd/633907858537f87bfbcdc438/REAPER_THE_REAPING.jpg"
     },
     {
      "id": "soul-reaving",
@@ -6729,8 +6821,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blted01316e2c5da07c/63390692ed7dcc6a002803c6/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MeiEndothermicBlaster_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta29067f204f35854/6339068d7e84e17596f9c8bc/MEI_ENDOTHERMICBLAST.jpg"
     },
     {
      "id": "cryo-freeze",
@@ -6754,8 +6847,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt47b48ba47ca78fb4/633906923917977bfd9861cb/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MeiCryoFreeze_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8f4b8c7864187294/6339068d1ccd046877c0e501/MEI_CRYOFREEZE.jpg"
     },
     {
      "id": "ice-wall",
@@ -6783,8 +6877,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt04b477be78f821d7/63390692ec7e18758be5106e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MeiIceWall_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt57f7de21edf67a89/6339068d8537f87bfbcdc424/MEI_ICEWALL.jpg"
     },
     {
      "id": "blizzard",
@@ -6820,8 +6915,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte72ad00ed6a5c44b/63390692da1d806602f83f0a/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MeiBlizzard_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb6626f95df928fef/6339068d425ea374105b616f/MEI_BLIZZARD.jpg"
     },
     {
      "id": "skating-rink",
@@ -7167,8 +7263,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt46bc8c9dc2698970/6333a4ee1a0b5e7d3d1ec4c5/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BastionConfiguration-Assault_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8cd68d463a5bf298/6333a53b2dc7636608cc706a/BASTION_CONFIGURATION_ASSAULT..jpg"
     },
     {
      "id": "configuration-recon",
@@ -7196,8 +7293,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc0373b0376e6ec7f/6333a4eeda1d806602f83e1e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BastionConfiguration-Recon_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta3c77a41e16ff4a1/6333a53bed7dcc6a002802de/BASTION_CONFIGURATION_RECON.jpg"
     },
     {
      "id": "a-36-tactical-grenade",
@@ -7233,8 +7331,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb77cf584adf8abfa/6333a4ee8537f87bfbcdc332/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BastionA36TacticalGrenade_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt893e380a1af62213/6333a53bf87c00687e8ef16c/BASTION_TACTICAL_GERNADE.jpg"
     },
     {
      "id": "reconfigure",
@@ -7258,8 +7357,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc478ba44a6f9f5e9/6333a4eeed7dcc6a002802da/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BastionReconfigure_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd72fcf89eb0611ba/6333a53bb8dbde69f527983c/BASTION_RECONFIGURE.jpg"
     },
     {
      "id": "configuration-artillery",
@@ -7295,8 +7395,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdc21331e66e4ef13/6333a4ee425ea374105b6097/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BastionConfiguration-Artillery_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt09c2c4d1fce0eacc/6333a53b399a07678557c0a3/BASTION_ARTILLERY.jpg"
     },
     {
      "id": "smart-bomb",
@@ -7601,8 +7702,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9e8abe92f3e83263/6930c13d521fe601da2450a4/251022_WebAbility_Palatine_Fang_SH01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd489b2d0032f7f29/6930c1f5872f3d5925c60e7d/PalatineFang.png"
     },
     {
      "id": "warding-stance",
@@ -7622,8 +7724,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltec5f2b10b4307679/6938410af4fa3f854e01a059/edit251023_TECB_WebAbility_2_Warding_Stance_SH01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltff590d75b45c9e58/6930c2650f2be2e5b6ffc4e4/Warding_Stance.png"
     },
     {
      "id": "whirlwind-dash",
@@ -7663,8 +7766,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt67600adaaca32a0e/6930c2c2627d444e6c5eb5a0/251023_TECB_WebAbility_3_Whirlwind_SH01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt31ad98f679f3b86a/6930c2e82575e11d19416227/Whirlwind.png"
     },
     {
      "id": "soaring-slice",
@@ -7700,8 +7804,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd3de541837ade979/6930c316521fe668272450a8/1023_VENDETTA_Web_SoaringSlice_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb284f7f1bf7e4a24/6930c3360f2be26850ffc4e8/SoaringSlice.png"
     },
     {
      "id": "projected-edge",
@@ -7725,8 +7830,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt978ccffe2e246fe0/6930c34f6a1a56599e4f0347/1023_VENDETTA_Web_ProjectedEdge_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt76380adf43724e01/6930c3e1d1e07df580e7aeb8/ProjectedEdge.png"
     },
     {
      "id": "sundering-blade",
@@ -7762,8 +7868,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8ddd27898b969746/6930c40b0f2be267edffc4ec/1023_VENDETTA_Web_SunderBlade_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3549da0266d24c51/6930c43515c04e380db7fe6d/SunderBlade.png"
     },
     {
      "id": "extra-edge",
@@ -7906,8 +8013,9 @@
      "icon": "images/abilities/venture/smart-excavator.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3334d2fce85164f0/66060f305c53c24c15275be6/0208_VENTURE_PrimaryFire_1P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3f66ad07398a5754/660613650b9c8285965adbcc/Primary_Fire.png"
     },
     {
      "id": "drill-dash",
@@ -7918,8 +8026,9 @@
      "icon": "images/abilities/venture/drill-dash.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta5e155ccfa612060/66060f1b022c720b2987feda/0208_VENTURE_DrillDash_1P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1d750c94b740c787/660613720b9c82f22a5adbd0/Dash.png"
     },
     {
      "id": "burrow",
@@ -7930,8 +8039,9 @@
      "icon": "images/abilities/venture/burrow.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt873e0caae783f695/66060f132829dd3ab1e9cfea/0208_VENTURE_BurrowDash_1P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9d886e18230e6630/6606138e4db0eebd5bfe16c5/Burrow.png"
     },
     {
      "id": "tectonic-shock",
@@ -7942,8 +8052,9 @@
      "icon": "images/abilities/venture/tectonic-shock.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt873ea303e8626efc/660611072829dde5c2e9cfee/0208_VENTURE_Ult_1P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc2d5be58fd6f6eec/660613845c53c244c3275bf9/Ult.png"
     },
     {
      "id": "deep-burrow",
@@ -8191,8 +8302,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt15f5b35456cfbb70/6333cb8bec7e18758be50fc0/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SojoiurnRailgun_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb8bc8ed5e44dabde/6333cb97da1d806602f83e50/SOJOURN_RAILGUN.jpg"
     },
     {
      "id": "power-slide",
@@ -8220,8 +8332,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc0588de8da86e2d1/6333cb8b8537f87bfbcdc34e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SojournPowerSlide_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7d1a9cf7fab233f6/6333cb977e84e17596f9c7f8/SOJOURN_POWERSLIDE.jpg"
     },
     {
      "id": "disruptor-shot",
@@ -8257,8 +8370,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt98dca631361d8463/6333cb8b425ea374105b60c3/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SojoiurnDisruptorShot_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcac61082162bf65b/6333cb97ed7dcc6a00280308/SOJOURN_DISRUPTOR_SHOT.jpg"
     },
     {
      "id": "overclock",
@@ -8282,8 +8396,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8b22c7e57d716ac9/6333cb8bda1d806602f83e4c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SojoiurnOverclock_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5744f622eeb8f20b/6333cb982dc7636608cc708c/SOJOURN_OVERCLOCK.jpg"
     },
     {
      "id": "overcharged",
@@ -8523,8 +8638,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt261970a870f0154b/63390898399a07678557c175/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_Soldier76HeavyPulseRifle_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1b07ff0fa9c82c0a/63390893425ea374105b618d/SOLDIER76_Heavy_Pulse_Rifle.jpg"
     },
     {
      "id": "sprint",
@@ -8544,8 +8660,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8eab5d6609de7c51/63390899f87c00687e8ef264/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_Soldier76Sprint_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb7ab357e8d9dca60/633908937e84e17596f9c8dc/SOLDIER76_Sprint.jpg"
     },
     {
      "id": "biotic-field",
@@ -8577,8 +8694,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf0082b2806a67b1c/633908981ccd046877c0e51d/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_Soldier76BioticField_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt186595f5d6bc1dc7/63390893399a07678557c171/SOLDIER76_Biotic_Field.jpg"
     },
     {
      "id": "helix-rockets",
@@ -8610,8 +8728,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb4be2f7947112247/633908981a0b5e7d3d1ec5e1/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_Soldier76HelixRockets_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7b433e0fd1053ce2/63390893ec7e18758be5108e/SOLDIER76_Helix_Rockets.jpg"
     },
     {
      "id": "tactical-visor",
@@ -8643,8 +8762,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt523a030c6808fc57/6339089964fe5a7d4481a0a8/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_Soldier76TacticalVisor_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1859d0e873547c6c/63390893da1d806602f83f26/SOLDIER76_Tactical_Visor.jpg"
     },
     {
      "id": "helix-propulsion",
@@ -9018,8 +9138,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf48c695ed58f7543/633908b2ec7e18758be51092/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SymmetraPhotonProjector_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfcfbbcd966074c12/633908ae399a07678557c179/SYMMETRA_PHOTON_PROJECTOR.jpg"
     },
     {
      "id": "sentry-turret",
@@ -9059,8 +9180,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb18749f1e09bc590/633908b2b8dbde69f5279938/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SymmetraSentryTurret_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6d0274ecaf5bf81d/633908ae1ccd046877c0e521/SYMMETRA_SENTRY_TURRET.jpg"
     },
     {
      "id": "teleporter",
@@ -9096,8 +9218,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt514f9c628dd121fa/633908b2f87c00687e8ef268/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SymmetraTeleporter_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1b8a1d681e6e3a37/633908ae1a0b5e7d3d1ec5e5/SYMMETRA_TELEPORTER.jpg"
     },
     {
      "id": "photon-barrier",
@@ -9121,8 +9244,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb3459557fd7b085f/633908b22dc7636608cc7148/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SymmetraPhotonBarrier_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt57a644ef9bbc6722/633908ae64fe5a7d4481a0ac/SYMMETRA_PHOTON_BARRIER.jpg"
     },
     {
      "id": "sentry-capacity",
@@ -9430,8 +9554,9 @@
      "icon": "images/abilities/sierra/helix-rifle.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt984c2c835013a2dd/69d6daded973a158f23b4cd3/helix_rifle.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf811f55c5723cef5/69d6daeffaafc818a3c9223e/helix_rifle.png"
     },
     {
      "id": "tracking-shot",
@@ -9442,8 +9567,9 @@
      "icon": "images/abilities/sierra/tracking-shot.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt239b22de2ef87734/69d6db794e3b55fd0645b556/tracking_shot.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt71fa823e0ba74b54/69d6db9a025c8c821b6ae521/tracking_shot.png"
     },
     {
      "id": "tremor-charge",
@@ -9454,8 +9580,9 @@
      "icon": "images/abilities/sierra/tremor-charge.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9526f3380fc1b5b5/69d6dbad369d006e857d8cca/tremor_charge.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt94a9ca8cc888a193/69d6dbbde5cd9672aeea8ddc/tremor_charge.png"
     },
     {
      "id": "anchor-drone",
@@ -9466,8 +9593,9 @@
      "icon": "images/abilities/sierra/anchor-drone.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf30e5a277ee32cf1/69d6dbcd8d465d350a4c5e96/anchor_drone.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9be84618972942eb/69d6dbe428a69c3db20f5c29/anchor_drone.png"
     },
     {
      "id": "trailblazer",
@@ -9478,8 +9606,9 @@
      "icon": "images/abilities/sierra/trailblazer.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltebd3a23f77b73991/69d6dc00d973a1eadd3b4cd7/trailblazer.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc18ac3d80f527640/69d6dc17ab998e83f0136949/trailblazer.png"
     },
     {
      "id": "full-flight",
@@ -9622,8 +9751,9 @@
      "icon": "images/abilities/shion/kira-pistols.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0bfa6a7184fdac37/6a28acdd799ece0b1bda23e5/pistol.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt83fdfd84455bde45/6a28acf4799ece6e00da23e9/pistol.png"
     },
     {
      "id": "execution",
@@ -9634,8 +9764,9 @@
      "icon": "images/abilities/shion/execution.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltaf20e95fa71b8681/6a28ad4bab7fcd758a5d1a7b/execute.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1e0657b85e2aed89/6a28ad5dbf5303644a1d93f1/execute.png"
     },
     {
      "id": "joyride",
@@ -9646,8 +9777,9 @@
      "icon": "images/abilities/shion/joyride.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5c4b8cf54ba924f7/6a28ada1aafc971efe6ac5ca/joyride.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt39c1f55620566737/6a28adb3c0a86344cc1b4ba2/joyride.png"
     },
     {
      "id": "evade",
@@ -9658,8 +9790,9 @@
      "icon": "images/abilities/shion/evade.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt58393c38dd3b3d3f/6a28adc2aafc9775f26ac5ce/evade.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltab1fdba753aabb0a/6a28adcebf5303708a1d93fb/evade.png"
     },
     {
      "id": "satsuriku-spree",
@@ -9670,8 +9803,9 @@
      "icon": "images/abilities/shion/satsuriku-spree.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt422ebcc3d75d60b0/6a28addea64c7a4ce474dbc1/spree.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9359de6c35b16728/6a28adeaaafc9711266ac5d2/spree.png"
     },
     {
      "id": "survival-instinct",
@@ -9815,8 +9949,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt73593a834a518afe/69864da59fc491c9959a165f/Anran_ZhuqueFans_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt91dec916fce10891/698174c2b521c4021d7390bc/ZhuqueFans.png"
     },
     {
      "id": "fan-the-flames",
@@ -9852,8 +9987,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3ca63db2f7af1e46/69864db44b9b35afc54c77b3/Anran_FanTheFlames_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb74377ee1dcdbe11/698174c2a3d43b34c51f6cb3/FanTheFlames.png"
     },
     {
      "id": "dancing-blaze",
@@ -9889,8 +10025,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt48406755e253151c/69864dd31279404accd2c82d/Anran_DancingBlaze_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2be849a9f3ec5d92/698174c21966247983aefd79/DancingBlaze.png"
     },
     {
      "id": "inferno-rush",
@@ -9922,8 +10059,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt86079a0909bbf64c/69864dc83101f38ef55613aa/Anran_InfernoRush_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7c9bca0a468999c8/698174c37a4244979668c877/InfernoRush.png"
     },
     {
      "id": "vermillion-ascent",
@@ -9959,8 +10097,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb123915a4cddc0cd/69864d9befc72d1cca137602/Anran_VermillionAscent_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2115a13b35e2aa68/698174c2e36e661cbdc1a542/VermillionAscent.png"
     },
     {
      "id": "vermillion-revival",
@@ -9988,8 +10127,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3c407aa44c71e406/69864d927c6e2ca98d5e0b06/Anran_VermillionRevival_MP4_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1fd77f77129c77bb/698174c2f50df30a22469407/VermillionRevival.png"
     },
     {
      "id": "ignition",
@@ -10009,8 +10149,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt797235297f8d43b5/69864121f2d218edf88ef92c/0204_S21-HeroWebAbilityPage_ANRAN_Passive-Ignition_100_4K_PRHQ_LIVE_BEST_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5d221d0eb4fb16ba/6986416e3101f347885613a2/Ignition.png"
     },
     {
      "id": "smoulder",
@@ -10170,8 +10311,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0392f13ed7cbaad5/633904ba7e84e17596f9c8a0/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_AsheTheViper_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltde449a1db082c1a1/633904ac64fe5a7d4481a060/ASHE_THE_VIPER.jpg"
     },
     {
      "id": "coach-gun",
@@ -10199,8 +10341,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5824af9c9f779680/633904bada1d806602f83ef2/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_AsheCoachGun_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0f6057298d1c0012/633904ac3922a2677fc88cfe/ASHE_COACH_GUN.jpg"
     },
     {
      "id": "dynamite",
@@ -10236,8 +10379,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt47d653f314da6451/633904ba3917977bfd9861a3/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_AsheDynamite_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbbcb722a61594c10/633904acf87c00687e8ef226/ASHE_DYNAMITE.jpg"
     },
     {
      "id": "b-o-b",
@@ -10277,8 +10421,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt92f7f37e3c25be11/633904ba2dc7636608cc711e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_AsheBOB_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt171114cdbf544989/633904aced7dcc6a002803a0/ASHE_BOB.jpg"
     },
     {
      "id": "remote-detonator",
@@ -10627,8 +10772,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcaf5b2477a335e99/633905901a0b5e7d3d1ec5a9/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_EchoTriShot_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt483dfef9ae2ea15a/633905961a0b5e7d3d1ec5ad/ECHO_Tri-Shot.jpg"
     },
     {
      "id": "sticky-bombs",
@@ -10664,8 +10810,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6d5acb4869cfaa99/633905908537f87bfbcdc408/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_EchoStickyBombs_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd8b127e3e4bf8db1/63390596425ea374105b6155/ECHO_Sticky_Bombs.jpg"
     },
     {
      "id": "flight",
@@ -10685,8 +10832,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltad8ca5c9cc7e51a4/6339058f399a07678557c14f/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_EchoFlight_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt975cdb345edec6c5/633905961ccd046877c0e4ef/ECHO_Flight.jpg"
     },
     {
      "id": "focusing-beam",
@@ -10718,8 +10866,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte22dd259fbe97030/6339058f3922a2677fc88d10/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_EchoFocusingBem_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt817d398a8afd5d18/633905968537f87bfbcdc40c/ECHO_Focusing_Beam.jpg"
     },
     {
      "id": "duplicate",
@@ -10747,8 +10896,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4c146a6ef581377c/6339058fed7dcc6a002803b0/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_EchoDuplicate_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfaa1b8967761184f/63390596e3c2a2741688cbb1/ECHO_Duplicate.jpg"
     },
     {
      "id": "glide",
@@ -10764,8 +10914,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltee8e8e2994e4e62c/63390590425ea374105b6151/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_EchoGlide_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt108f249c92064ee1/63390596ed7dcc6a002803b4/ECHO_Glide.jpg"
     },
     {
      "id": "aerial-munitions",
@@ -11033,8 +11184,9 @@
      "icon": "images/abilities/emre/synthetic-burst-rifle.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte385c1bd5b0b4066/6986515b37210908b637c728/EMRE_SyntheticBurstRifle_100_LIVE_BEST_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt968c38eb066809ed/6981753746798a3db035fce6/SyntheticBurstRifle.png"
     },
     {
      "id": "cyber-frag",
@@ -11045,8 +11197,9 @@
      "icon": "images/abilities/emre/cyber-frag.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8663a3b51a3cd214/6986515af2d21830898ef938/EMRE_CyberFrag_100_LIVE_BEST_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3d1c3a95fa893ca9/69817536f50df31652469413/CyberFrag.png"
     },
     {
      "id": "override-protocol",
@@ -11057,8 +11210,9 @@
      "icon": "images/abilities/emre/override-protocol.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7ffea4e967314acd/6986515cfec92e74d19a7320/EMRE_OverrideProtocol_100_LIVE_BEST_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd867fa1a0a869415/698175367a4244538c68c87d/OverrideProtocol.png"
     },
     {
      "id": "altered-vitals",
@@ -11069,8 +11223,9 @@
      "icon": "images/abilities/emre/altered-vitals.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc1ad92289ea253c9/6986515d4fae0a2bf0fb627b/EMRE_AlteredVitals_100_4K_PRHQ_LIVE_BEST_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltee558c4c4dee200c/69817536e36e66d33fc1a546/AlteredVitals.png"
     },
     {
      "id": "suppressive-security",
@@ -11225,8 +11380,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt864e1946c7c062a6/633908fe7e84e17596f9c8f0/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WidowmakerWidowsKiss_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd16ea6ebb8505f00/633908f92dc7636608cc714c/WIDOWMAKER_WIDOWSKISS.jpg"
     },
     {
      "id": "grappling-hook",
@@ -11246,8 +11402,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf2da867bada3b8d0/633908fd3922a2677fc88d40/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WidowmakerGrapplingHook_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8955b0114b1ce220/6339092ee3c2a2741688cbf5/WRECKING_GRAPPLING_CLAW.jpg"
     },
     {
      "id": "venom-mine",
@@ -11287,8 +11444,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6b6900f10706f11b/633908fe8537f87bfbcdc448/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WidowmakerVenomMine_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7d577bd3f76a485b/633908f9e3c2a2741688cbe9/WIDOWMAKER_VENOMMINE.jpg"
     },
     {
      "id": "infra-sight",
@@ -11316,8 +11474,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt83a22859723cff1a/633908fd64fe5a7d4481a0be/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_WidowmakerInfraSight_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt539d7a76eb48e312/633908f9da1d806602f83f2a/WIDOWMAKER_INFRASIGHT.jpg"
     },
     {
      "id": "scoped-efficiency",
@@ -11720,8 +11879,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta0872dd53caba116/633905ee425ea374105b6165/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkratFragLauncher_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt485872852c208b6b/633905e964fe5a7d4481a07c/JUNKRAT_FRAG_LAUNCHER.jpg"
     },
     {
      "id": "concussion-mine",
@@ -11761,8 +11921,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte873111671177925/633905ef3917977bfd9861c1/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkratConcussionMine_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3ee407761d4d55db/633905e9f87c00687e8ef236/JUNKRAT_CONCUSSION_MINE.jpg"
     },
     {
      "id": "steel-trap",
@@ -11802,8 +11963,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt71cfa5dcc7b2104b/633905eeec7e18758be51062/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkratSteelTrap_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt69cdebf6b2c087d5/633905e9ed7dcc6a002803bc/JUNKRAT_STEEL_TRAP.jpg"
     },
     {
      "id": "rip-tire",
@@ -11839,8 +12001,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0f774acdda4bf7c4/633905ee7e84e17596f9c8b4/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkratRipTire_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt63f67cf9d4138a49/633905e9ec7e18758be5105e/JUNKRAT_RIPTIRE.jpg"
     },
     {
      "id": "total-mayhem",
@@ -11864,8 +12027,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta4a8791f7dbba756/633905ef64fe5a7d4481a080/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_JunkratTotalMayhem_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt186c10c3432b192e/633905e93917977bfd9861bd/JUNKRAT_TOTAL_MAYHEM.jpg"
     },
     {
      "id": "nitro-boost",
@@ -12170,8 +12334,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt71688da0f7834fed/6333c9882dc7636608cc7078/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_CassidyPeacekeeper_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltad592207b277a59f/6333c97e64fe5a7d44819f80/CASSIDY_PEACEKEEPER.jpg"
     },
     {
      "id": "combat-roll",
@@ -12195,8 +12360,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcb332b1f5f88e253/6333c987f87c00687e8ef17a/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_CassidyCombatRoll_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt08db01a1d84b0c3b/6333c97e3922a2677fc88c3c/CASSIDY_COMBAT_ROLL.jpg"
     },
     {
      "id": "flashbang",
@@ -12236,8 +12402,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltca3e361b745ea644/6afb9f438c850d96fac50996/1113_Cassidy_Flasbang_AA_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0e91ce4d8daacef0/6afb9ef7079ae35ba58f47c3/flashbang.png"
     },
     {
      "id": "deadeye",
@@ -12273,8 +12440,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blteae98b44ea71a51f/6333c987da1d806602f83e2c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_CassidyDeadeye_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd408205e877eff06/6333c97e425ea374105b60a7/CASSIDY_DEADEYE.jpg"
     },
     {
      "id": "bang-bang",
@@ -12623,8 +12791,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfd9c03952d0e843f/633908cd1a0b5e7d3d1ec5ef/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TorbjornRivetGun_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt100f42515de441fa/633908c81a0b5e7d3d1ec5eb/TORBJORN_RIVETGUN.jpg"
     },
     {
      "id": "forge-hammer",
@@ -12660,8 +12829,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt54cd3b5a923b2b21/633908cdb8dbde69f527993c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TorbjornForgeHammer_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltafdbed2aa0455487/633908c8425ea374105b6197/TORJBORN_FORGEHAMMER.jpg"
     },
     {
      "id": "deploy-turret",
@@ -12701,8 +12871,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb17ec1ff6835cd8a/633908cde3c2a2741688cbe3/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TorbjornDeployTurret_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd1a8fc82661c7ce2/633908c83922a2677fc88d38/TORBJORN_DEPLOYTURRET.jpg"
     },
     {
      "id": "overload",
@@ -12738,8 +12909,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc0f8bd509b8ccc96/633908cd8537f87bfbcdc444/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TorbjornOverlord_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt036a58ba836875d0/633908c8e3c2a2741688cbdf/TORBJORN_OVERLOAD.jpg"
     },
     {
      "id": "molten-core",
@@ -12783,8 +12955,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2cf65acfe04222e8/633908cd399a07678557c181/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TorbjornMoltenCore_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb9638f825efe6747/633908c8ed7dcc6a002803e8/TORBJORN_MOLTENCORE.jpg"
     },
     {
      "id": "hammer-time",
@@ -13074,8 +13247,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3d9f62312a65af08/633908e77e84e17596f9c8ec/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TracerPulsePistols_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7b18b8b552cc68fa/633908e3b8dbde69f5279940/TRACER_PISTOLS.jpg"
     },
     {
      "id": "blink",
@@ -13099,8 +13273,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt03e0c217f57dfbf9/633908e7425ea374105b619f/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TracerBlink_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt56badc72c9e867ba/633908e37e84e17596f9c8e8/TRACER_BLINK.jpg"
     },
     {
      "id": "recall",
@@ -13120,8 +13295,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt90c2d86712cbac66/633908e7ed7dcc6a002803ec/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TracerRecall_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta8bd64af6cbf8c06/633908e3399a07678557c185/TRACER_RECALL.jpg"
     },
     {
      "id": "pulse-bomb",
@@ -13157,8 +13333,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9f44ddeeae8e80c8/633908e7b8dbde69f5279944/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_TracerPulseBomb_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt39cb8c264fd8dee4/633908e31a0b5e7d3d1ec5f3/TRACER_PULSEBOMB.jpg"
     },
     {
      "id": "temporal-regen",
@@ -13541,8 +13718,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt919c9df25bae0c5e/633907a08537f87bfbcdc43c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_PharahRocketLauncher_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0e1af55d379358a9/633907a9425ea374105b617f/PHARAH_Rocket_Launcher.jpg"
     },
     {
      "id": "jet-dash",
@@ -13562,8 +13740,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2d7b5f567fb54fab/65b94a6e653c68a16699eeaf/0110_Pharah_Jet_Dash_AA_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt10bdd79c221645c0/65b94fa6b3fe31448cb541e0/Pharah_Dash.jpg"
     },
     {
      "id": "jump-jet",
@@ -13587,8 +13766,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltea6a1c0b64676b44/633907a01ccd046877c0e515/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_PharahJumpJet_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdcf3ed5da80b5191/633907a964fe5a7d4481a09c/PHARAH_Jump_Jet.jpg"
     },
     {
      "id": "concussive-blast",
@@ -13620,8 +13800,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0bafdc5ec9b69294/633907a0ec7e18758be51080/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_PharahConcusiveBlast_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta21245fa883c3a63/633907a9ec7e18758be51084/PHARAH_Concussive_Blast.jpg"
     },
     {
      "id": "barrage",
@@ -13657,8 +13838,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt079ff627ff7da109/633907a03917977bfd9861db/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_PharahBarrage_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt234b09786ea0740b/633907a91a0b5e7d3d1ec5d1/PHARAH_Barrage.jpg"
     },
     {
      "id": "hover-jets",
@@ -13678,8 +13860,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf5a193a57612e0c6/633907a07e84e17596f9c8d0/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_PharahHoverJets_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7c4e6d0881254f7c/633907a9e3c2a2741688cbd5/PHARAH_Hover_Jets.jpg"
     },
     {
      "id": "concussive-force",
@@ -13977,8 +14160,9 @@
      "icon": "images/abilities/freja/bola-shot.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0f46a91401108ecd/67ec70cad23f495772d031d0/0319_FREJA_BolaShot_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9316183ce5fec442/67ec70e31affd3cb75e39b62/bola-shot.png"
     },
     {
      "id": "quick-dash",
@@ -13989,8 +14173,9 @@
      "icon": "images/abilities/freja/quick-dash.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt25c7adba6c3c4900/67ec70f901d5d20677c7fd5b/0319_FREJA_QuickDash_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8dadf20a4cb80d40/67ec71442e6176dd93496057/quick-dash.png"
     },
     {
      "id": "take-aim",
@@ -14001,8 +14186,9 @@
      "icon": "images/abilities/freja/take-aim.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7b5ecd11efd68e4c/67ec715cd23f49622cd031d4/0319_FREJA_TakeAim_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt37a0802041619a51/67ec717940df826a8a850192/take-aim.png"
     },
     {
      "id": "updraft",
@@ -14013,8 +14199,9 @@
      "icon": "images/abilities/freja/updraft.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2bd5bb87284ba1bb/67ec719e2e61760ada49605b/0319_FREJA_Updraft_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt51bd3be685c6eef8/67ec71c75ed0a1ae8f6a9a3a/updraft.png"
     },
     {
      "id": "relentless-barrage",
@@ -14209,8 +14396,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5554fe947fa16d90/633905d0e3c2a2741688cbb9/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_HanzoStormBow_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt449c98c3bd71efd8/633905cb3922a2677fc88d1c/HANZO_Storm_Bow.jpg"
     },
     {
      "id": "storm-arrows",
@@ -14250,8 +14438,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt186fa987572fd569/633905d01a0b5e7d3d1ec5b5/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_HanzoStormArrows_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt843b744bd2953b50/633905cb8537f87bfbcdc414/HANZO_Storm_Arrows.jpg"
     },
     {
      "id": "sonic-arrow",
@@ -14275,8 +14464,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4521852c919cc620/633905cfda1d806602f83efe/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_HanzoSonicArrow_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf83b42c3a6146e21/633905cb399a07678557c155/HANZO_Sonic_Arrow.jpg"
     },
     {
      "id": "lunge",
@@ -14287,8 +14477,9 @@
      "icon": "images/abilities/hanzo/lunge.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf7b0ff73bee6a832/633905cf1ccd046877c0e4fd/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_HanzoLunge_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcb871472ad6883f3/633905cbb8dbde69f527990c/HANZO_Lunge.jpg"
     },
     {
      "id": "dragonstrike",
@@ -14328,8 +14519,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt20f460e62302d659/633905d0ec7e18758be5105a/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_HanzoDragonstrike_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt191fb834251e517d/633905cb1ccd046877c0e4f9/HANZO_Dragon_Strike.jpg"
     },
     {
      "id": "wall-climb",
@@ -14345,8 +14537,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt67a20bf90a6bab06/633905d03922a2677fc88d20/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_HanzoWallClimb_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcfa983ace320e2e5/633905cb425ea374105b615d/HANZO_Wall_Climb.jpg"
     },
     {
      "id": "sonic-disruption",
@@ -14674,8 +14867,9 @@
      "icon": "images/abilities/hudson/stakeout.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd9cc44aff2521bf9/6b10bce6be9b10e2c900661a/CLUEWEB_1P_Stakeout_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt80fe3f150de62356/6b10bcfd4d7d16ad9a0a9cc6/stakeout.png"
     },
     {
      "id": "interrogator",
@@ -14686,8 +14880,9 @@
      "icon": "images/abilities/hudson/interrogator.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt430df9100a11d283/6b10bd12018bdf13edec5519/CLUEWEB_1P_Interrogator_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc1e4e9571086ccf2/6b10bd22018bdf8111ec551d/interrogator.png"
     },
     {
      "id": "weatherproof",
@@ -14698,8 +14893,9 @@
      "icon": "images/abilities/hudson/weatherproof.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4f461efb03b57d54/6b10bd33c0659c22d44cf249/CLUEWEB_1P_WeatherProof_03.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3cd31866bc895e4c/6b10bd4db9047b37e9a01235/weatherproof.png"
     },
     {
      "id": "roughhouse",
@@ -14710,8 +14906,9 @@
      "icon": "images/abilities/hudson/roughhouse.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9235b156349a712c/6b10bd61018bdf62a5ec5521/CLUEWEB_1P_Roughhouse_Punch_vsReaper_DoTKill_KG_V1.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcd7b481c7cc4b98f/6b10bdb9808b19b25ebb2767/roughhouse.png"
     },
     {
      "id": "high-line",
@@ -14722,8 +14919,9 @@
      "icon": "images/abilities/hudson/high-line.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9aa17530c41228a5/6b10bdd74d7d167a6e0a9cca/CLUEWEB_1P_HighLine_GrapplingHook_vsRamattra_HallwaySwing_KG_V1.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt05655a1103152bfd/6b10bdea4d7d160fa90a9cce/highline.png"
     },
     {
      "id": "lights-out",
@@ -14734,8 +14932,9 @@
      "icon": "images/abilities/hudson/lights-out.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt885218071d62722f/6b10be108a374a48a96c3430/CLUEWEB_1P_LightsOut_Ultimate_vsRamMoiraVamp_WithUI_KG_V1.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb03bd9a0854773f0/6b10be2a03215fbc5537e7fa/lightsout.png"
     },
     {
      "id": "storm-protection",
@@ -14827,8 +15026,9 @@
      "icon": "images/abilities/doctrine/eternal-scepter.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd50b42a15181ea63/6abad5532c05800fce27414c/Ability_01_PrimaryFire_AndInfusedPrimary_1P_InfuseAndHealthBarUI_KG_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt84b9e78afbc7b5ab/6abae532f8f1243313bcbd45/primaryfire.png"
     },
     {
      "id": "infuse",
@@ -14839,8 +15039,9 @@
      "icon": "images/abilities/doctrine/infuse.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9be939c44d57142a/6abad55132e602c8b7c0e01c/Ability_02_Infuse_1P_InfuseUI_KG_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4788d9339f0aeaf1/6abae533f8f1249f25bcbd4d/infuse.png"
     },
     {
      "id": "invigorating-drones",
@@ -14851,8 +15052,9 @@
      "icon": "images/abilities/doctrine/invigorating-drones.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb1d2d61d8dc2f2be/6abad5542c0580dd56274150/Ability_03_InvigoratingDrones_AndInfusedDrones_1P_InfuseAndTeamHealUI_KG_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt91bc2a04d12eb707/6abae533f8f1246c65bcbd49/invigoratingdrones.png"
     },
     {
      "id": "shrouded-momentum",
@@ -14863,8 +15065,9 @@
      "icon": "images/abilities/doctrine/shrouded-momentum.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbd987e855ee31458/6abad5543f72c3750827f952/Ability_04_ShroudedMomentum_AndInfusedDashFlight_1P_InfuseUI_KG_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4b460cbb4542b5b0/6abae5324b66aab6b291d600/shroudedmomentum.png"
     },
     {
      "id": "deliverance",
@@ -14875,8 +15078,9 @@
      "icon": "images/abilities/doctrine/deliverance.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0ae0caabe54e31e0/6abae53232e60238f0c0e040/Ultimate_Deliverance_1P_HealthBarUI_KG_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt566c738efd2882d0/6abae53232e6027d61c0e03c/deliverance.png"
     },
     {
      "id": "saving-grace",
@@ -14993,8 +15197,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfaa169541fa428c5/6413b36f4c740e6b39ed8609/0224_Lifeweaver-Ability_Heal_1P_4K_ZA_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltacd72265beeaa478/6413b37fac3a6d53dc6398be/Lifeweaver_Heal_1P.jpg"
     },
     {
      "id": "thorn-volley",
@@ -15026,8 +15231,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5ac76c9b204d0a26/6413b36f3df55e65c02aa545/0308_Lifeweaver-Ability_Attack_1P_4K_ZA_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7453f87857bd285f/6413b37f68c5766288a16b19/Lifeweaver_Ability_Attack_1P.jpg"
     },
     {
      "id": "petal-platform",
@@ -15059,8 +15265,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt21ec274ddc0dc148/6413b36eac3a6d53dc6398b6/0224_Lifeweaver-Ability_Platform_1P_4K_ZA_02.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1f2990796b84c76d/6413b37f4c740e6b39ed860d/Lifeweaver_Ability_Platform_1P.jpg"
     },
     {
      "id": "rejuvenating-dash",
@@ -15092,8 +15299,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt714dbb4693b5bb78/6413b36fad9e38554653fd75/0308_Lifeweaver-Ability_Dash_1P_4K_ZA_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcfe3ff54c1278025/6413b37ff7e2e96287bd3bbd/Lifeweaver_Ability_Dash_1P.jpg"
     },
     {
      "id": "life-grip",
@@ -15117,8 +15325,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltee37e74a3a8687a7/65821702619a8e4f245d67e2/Life_Grip.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf7fcdf77458b0687/6413b37fad9e38554653fd79/Lifeweaver_Ability_Grip_3P.jpg"
     },
     {
      "id": "tree-of-life",
@@ -15158,8 +15367,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8f3b004094dfc211/6413b36e1839f965bff267d6/0224_Lifeweaver-Ability_Ultimate_3P_4K_ZA_02.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3106de238d97bacd/6413b3801e040260dfbee36f/Lifeweaver_Ability_Ultimate_3P.jpg"
     },
     {
      "id": "petal-protection",
@@ -15453,8 +15663,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte5e664ff4652ac8b/6339062d3922a2677fc88d28/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_LucioSonicAmplifier_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbde6a2d6309787fe/6339061b8537f87bfbcdc41c/LUCIO_SONICAMPLIFIER.jpg"
     },
     {
      "id": "crossfade",
@@ -15482,8 +15693,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt642dcdcfecc06ce2/6339062df87c00687e8ef23e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_LucioCrossfade_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2712e96ab60dd641/6339061be3c2a2741688cbc1/LUCIO_CROSSFADE.jpg"
     },
     {
      "id": "amp-it-up",
@@ -15519,8 +15731,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1d7e9742beb7f300/6339062eed7dcc6a002803c0/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_LucioAmpItUp_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7d05a87eccd212dd/6339061bec7e18758be51066/LUCIO_AMPITUP.jpg"
     },
     {
      "id": "soundwave",
@@ -15548,8 +15761,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt787f7cad43154387/6339062d425ea374105b6169/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_LucioSoundwave_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8e3d993c6ed7f02f/6339061b64fe5a7d4481a084/LUCIO_SOUNDWAVE.jpg"
     },
     {
      "id": "sound-barrier",
@@ -15577,8 +15791,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt286461dc60c11e54/6339062d2dc7636608cc712e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_LucioSoundBarrier_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2772fe015f499d3f/6339061b1a0b5e7d3d1ec5b9/LUCIO_SOUNDBARRIER.jpg"
     },
     {
      "id": "wall-ride",
@@ -15598,8 +15813,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9f3301e5544ab2af/6339062e1a0b5e7d3d1ec5bd/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_LucioWallRide_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4e512a5e8b75d3b1/6339061b3917977bfd9861c7/LUCIO_WALLRIDE.jpg"
     },
     {
      "id": "soundwave-rider",
@@ -15941,8 +16157,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt685f2ac42336c059/633906b2e3c2a2741688cbc9/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MercyCaduceusStaff_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt691c91d2837ca9a5/633906ad399a07678557c163/MERCY_CADCEUSSTAFF.jpg"
     },
     {
      "id": "caduceus-blaster",
@@ -15974,8 +16191,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt262b2d3dd32a99f3/633906b28537f87bfbcdc428/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MercyCaduceusBlaster_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt013bfa18497716c7/633906ad2dc7636608cc7134/MERCY_CADCEUSBLASTER.jpg"
     },
     {
      "id": "guardian-angel",
@@ -15995,8 +16213,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb9424a0c1c11a1af/633906b2ec7e18758be51072/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MercyGuardianAngel_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt81c699fcaeb9c7a8/633906ac7e84e17596f9c8c4/MERCY_GUARDIANANGEL.jpg"
     },
     {
      "id": "resurrect",
@@ -16024,8 +16243,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfeb95d1eea0d6edc/633906b2da1d806602f83f12/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MercyResurrect_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt04796884c8aa0f4f/633906adda1d806602f83f0e/MERCY_RESSURECT.jpg"
     },
     {
      "id": "angelic-descent",
@@ -16041,8 +16261,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt27ed6b923a1776c3/633906b2399a07678557c167/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MercyAngelicDescent_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8bf0bcb9ea8defeb/633906ad1ccd046877c0e505/MERCY_ANGELICDESCENT.jpg"
     },
     {
      "id": "valkyrie",
@@ -16090,8 +16311,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1b7c40dbdd353330/633906b38537f87bfbcdc42c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MercyValkyrie_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte7f6f43143fc689f/633906ad425ea374105b6173/MERCY_VALKYRIE.jpg"
     },
     {
      "id": "angelic-resurrection",
@@ -16560,8 +16782,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2268414e45819910/6339074d1ccd046877c0e50d/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MoiraBioticGrasp_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0c39365a8ddae53c/633907567e84e17596f9c8c8/MOIRA_BIOTICGRASP.jpg"
     },
     {
      "id": "biotic-orb",
@@ -16601,8 +16824,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7180386149f4ff1e/6339074e1a0b5e7d3d1ec5c5/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MoiraBioticOrb_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt732b0fe7ce36033c/63390756da1d806602f83f16/MOIRA_BIOTICORB.jpg"
     },
     {
      "id": "fade",
@@ -16630,8 +16854,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb5fd43d4fda6eb2a/6339074e2dc7636608cc7138/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MoiraFade_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0723be6ebf6d74af/63390756ec7e18758be51076/MOIRA_FADE.jpg"
     },
     {
      "id": "coalescence",
@@ -16671,8 +16896,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcac610222c1c1c52/6339074d425ea374105b617b/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_MoiraCoalescence_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4a982c259fb5b491/633907561a0b5e7d3d1ec5c9/MOIRA_COALESCENCE.jpg"
     },
     {
      "id": "destruction-s-divide",
@@ -16970,8 +17196,9 @@
      "icon": "images/abilities/mizuki/spirit-glaive.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt35990bba02708828/698651b9f2d21813ca8ef944/Mizuki_SpiritGlaive_100_4K_PRHQ_LIVE_BEST_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte2f77effa3e82874/698175677c6e2c57515e093d/SpiritGlaive.png"
     },
     {
      "id": "healing-kasa",
@@ -16982,8 +17209,9 @@
      "icon": "images/abilities/mizuki/healing-kasa.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt27f43ded94f61e59/698651b7efc72dce2313760e/Mizuki_HealingKasa_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc7bfc3441a20abb7/698175661279406729d2c653/HealingKasa.png"
     },
     {
      "id": "binding-chain",
@@ -16994,8 +17222,9 @@
      "icon": "images/abilities/mizuki/binding-chain.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1a778629c5c4d679/698651b6f50df364a8469617/Mizuki_BindingChain_100_4K_PRHQ_LIVE_BEST_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcbb0a4aded709f3d/698175653101f3c04c5611c3/BindingChain.png"
     },
     {
      "id": "katashiro-return",
@@ -17006,8 +17235,9 @@
      "icon": "images/abilities/mizuki/katashiro-return.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0c819a826d336706/698651b9a3d43b98aa1f6e55/Mizuki_KatashiroReturn_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5b50dd31c8d00188/6981756646798a8a5935fcea/KatashiroReturn.png"
     },
     {
      "id": "kekkai-sanctuary",
@@ -17018,8 +17248,9 @@
      "icon": "images/abilities/mizuki/kekkai-sanctuary.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt51f3ba9a72f9dda6/698651bafec92eda199a732c/Mizuki_KekkaiSanctuary_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7eca70a6f9510832/698175679fc491eed69a1498/KekkaiSanctuary.png"
     },
     {
      "id": "remedy-aura",
@@ -17030,8 +17261,9 @@
      "icon": "images/abilities/mizuki/remedy-aura.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt52f22025c5a7d4b0/698651baa3d43b559b1f6e59/Mizuki_RemedyAura_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt43fcf33947335f13/6981756722008499216c8be9/RemedyAura.png"
     },
     {
      "id": "wellspring",
@@ -17171,8 +17403,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0c786abfa0ef398d/633904ee1a0b5e7d3d1ec59d/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BaptisteBioticLauncher_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfe7bc5ebcfbe41bd/633904e2b8dbde69f52798f2/BAPTISTE_BIOTICLAUNCHER.jpg"
     },
     {
      "id": "regenerative-burst",
@@ -17204,8 +17437,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2bbbabccafe51441/633904ee3922a2677fc88d02/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BaptisteRegenerativeBurst_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc2d6e2857e85b7d9/633b1cdeb8dbde69f527995a/BAPTISTE_REGENERATION_02.jpg"
     },
     {
      "id": "immortality-field",
@@ -17245,8 +17479,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltaec02ac633712587/633904ee8537f87bfbcdc3fc/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BaptisteImmortalityField_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6dee6bdf2c41f320/633904e2f87c00687e8ef22a/BAPTISTE_IMMORTALITY.jpg"
     },
     {
      "id": "amplification-matrix",
@@ -17274,8 +17509,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdf2b82610edff945/633904ee64fe5a7d4481a068/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BaptisteAmplificationMatrix_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfd0c1f6a90105e33/633904e2ed7dcc6a002803a4/BAPTISTE_AMPLICATIONFIELD.jpg"
     },
     {
      "id": "exo-boots",
@@ -17291,8 +17527,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd31df8514f1511fd/633904eeed7dcc6a002803a8/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BaptisteExoBoots_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt75da886522eaedc9/633b1cdeed7dcc6a00280400/BAPTISTE_EXOJUMP_02.jpg"
     },
     {
      "id": "expanded-field",
@@ -17535,8 +17772,9 @@
      "icon": "images/abilities/brigitte/rocket-flail.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt060fa3c1944738ff/6333c831425ea374105b609f/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteRocketFail_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4a2cb6d9049cd42a/6333c83f2dc7636608cc7074/BRIGITTE_ROCKET_FLAIL.jpg"
     },
     {
      "id": "repair-pack",
@@ -17547,8 +17785,9 @@
      "icon": "images/abilities/brigitte/repair-pack.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5b35fc5856a41b59/6333c8313922a2677fc88c38/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteRepairPack_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta340c81dd7511bdf/6333c83f1a0b5e7d3d1ec4d1/BRIGITTE_REPAIR_PACK.jpg"
     },
     {
      "id": "whip-shot",
@@ -17559,8 +17798,9 @@
      "icon": "images/abilities/brigitte/whip-shot.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdbbb68302836697b/6333c831f87c00687e8ef176/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteWhipShot_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6c43820df8889bad/6333c83fda1d806602f83e28/BRIGITTE_WHIP_SHOT.jpg"
     },
     {
      "id": "barrier-shield",
@@ -17571,8 +17811,9 @@
      "icon": "images/abilities/brigitte/barrier-shield.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfb9e05630de99dbe/6333c8318537f87bfbcdc33c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteBarrierShield_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte8e0a1875df37e43/6333c83fed7dcc6a002802e6/BRIGITTE_BARRIER_SHIELD.jpg"
     },
     {
      "id": "shield-bash",
@@ -17583,8 +17824,9 @@
      "icon": "images/abilities/brigitte/shield-bash.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt996643d4bdf5b792/6333c831399a07678557c0a7/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteShieldBash_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt090bd55fb021ee4d/6333c83fec7e18758be50fa4/BRIGITTE_SHIELD_BASH.jpg"
     },
     {
      "id": "rally",
@@ -17595,8 +17837,9 @@
      "icon": "images/abilities/brigitte/rally.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte03bc4623339406a/643079a40a35fd6e61e9c39a/Brig_Reworked_Ult.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3f08d5c25b3701e8/6333c83f425ea374105b60a3/BRIGITTE_RALLY.jpg"
     },
     {
      "id": "inspire",
@@ -17607,8 +17850,9 @@
      "icon": "images/abilities/brigitte/inspire.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt50c1e85c6e9e3ee1/6333c8311ccd046877c0e435/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteInspire_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt145b9f490b0d4535/6333c83fe3c2a2741688cae1/BRIGITTE_INSPIRE.jpg"
     },
     {
      "id": "combat-medic",
@@ -17928,8 +18172,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8b74781f1f6c2bf8/6333cbb58537f87bfbcdc356/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SombraMachinePistol_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4b2a2ed1bdae253a/6333cbbe64fe5a7d44819fa8/SOMBRA_MACHINE_PISTOL.jpg"
     },
     {
      "id": "hotfix",
@@ -17940,8 +18185,9 @@
      "icon": "images/abilities/sombra/hotfix.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt231cdfdbb7226d7f/6abad59455641d73e6f35912/260917_Sombra_HeroRework_Broll_WEB_Hotfix_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt83d64cf8748c8844/6abad9843f72c3257427f96e/hotfix.png"
     },
     {
      "id": "cyberspace",
@@ -17952,8 +18198,9 @@
      "icon": "images/abilities/sombra/cyberspace.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt66cccd8c1662b0ba/6abad59355641d61d6f3590e/260917_Sombra_HeroRework_Broll_WEB_Cyberspace_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9bd83b656a8f8198/6abad9847ec8fe49920009a4/cyberspace.png"
     },
     {
      "id": "translocator",
@@ -17989,8 +18236,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt38fd610131372699/6abad59532e602f7e0c0e028/260923_Sombra_HeroRework_Broll_WEB_Translocator_02_1.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt20818c7d575b5f62/6abad984ad92093333562af2/translocator.png"
     },
     {
      "id": "emp",
@@ -18022,8 +18270,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt121cf30640f319f8/6333cbb41a0b5e7d3d1ec4eb/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_SombraEMP_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1683335edc9e6d8a/6333cbbe1a0b5e7d3d1ec4ef/SOMBRA_EMP.jpg"
     },
     {
      "id": "life-hack",
@@ -18380,8 +18629,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7f91fa726d903e78/6339047ee3c2a2741688cb9f/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_AnaBioticRifle_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc56d4d9789a018d0/63390487ed7dcc6a0028039c/ANA_BIOTICRIFLE.jpg"
     },
     {
      "id": "sleep-dart",
@@ -18413,8 +18663,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt35fa57c9d35027cf/6339047eed7dcc6a00280398/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_AnaSleepDart_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb27e2783f517c7fe/63390487e3c2a2741688cba3/ANA_SLEEPDART.jpg"
     },
     {
      "id": "biotic-grenade",
@@ -18454,8 +18705,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt808b8a165c19d2e6/6339047eb8dbde69f52798e8/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_AnaBioticGrenade_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcd66dcc6eb196187/633904873922a2677fc88cfa/ANA_BIOTICGRENADE.jpg"
     },
     {
      "id": "nano-boost",
@@ -18487,8 +18739,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta81ab58fade9b59b/6339047e8537f87bfbcdc3f8/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_AnaNanoBoost_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5901c5f790bb82f9/63390487da1d806602f83eee/ANA_NANOBOOST.jpg"
     },
     {
      "id": "local-anesthetic",
@@ -18871,8 +19124,9 @@
      "icon": "images/abilities/wuyang/xuanwu-staff.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blteb86b4ffe73dfa28/689bab34a317900111445b2f/OVR19757_Aqua_Web_Ability_Page_HRZ_60_XuanwuStaff_MASTER.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltde7342b70a65ab24/689baf306fc22c3abfeda6ff/xuanwu-staff.png"
     },
     {
      "id": "restorative-stream",
@@ -18883,8 +19137,9 @@
      "icon": "images/abilities/wuyang/restorative-stream.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1fb804728ee30ab1/689babc8ad861a7bf77201c7/OVR19757_Aqua_Web_Ability_Page_HRZ_60_RestorativeStream_MASTER.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2f59adec14b9f47e/689baf1ceed2553039bb451b/restorative-stream.png"
     },
     {
      "id": "rushing-torrent",
@@ -18895,8 +19150,9 @@
      "icon": "images/abilities/wuyang/rushing-torrent.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt093193c24c2415d7/689bac65eed2556ef3bb4513/OVR19757_Aqua_Web_Ability_Page_HRZ_60_RushingTorrent_MASTER.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt643dff5177fd6df9/689baf3fbcf9fcef997a71f5/rushing-torrent.png"
     },
     {
      "id": "tidal-blast",
@@ -18907,8 +19163,9 @@
      "icon": "images/abilities/wuyang/tidal-blast.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3f0fbf7682c292e1/689bb33184578d6c72f5f29e/OVR19757_Aqua_Web_Ability_Page_HRZ_60_TidalBlast_MASTER.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0e626f229e27a80e/689bb493acf3ac55434b9ee6/tidal-blast.png"
     },
     {
      "id": "guardian-wave",
@@ -18919,8 +19176,9 @@
      "icon": "images/abilities/wuyang/guardian-wave.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte2b0f818a7e25979/689bb51d84578d06e7f5f2a2/OVR19757_Aqua_Web_Ability_Page_HRZ_60_GuardianWave_MASTER.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt116fc97c40e4e16a/689bb54beed25596b0bb4521/guardian-wave.png"
     },
     {
      "id": "overflow",
@@ -19124,8 +19382,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt10004f8540ed414f/64c41d64a4648bfd6376cdcd/OVR17920_Solar_Primary_Fire_1p.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta09c11a1f6189a2f/64c420fee052523f75ff6a81/Illari_Solar_Primary_Fire.jpg"
     },
     {
      "id": "captive-sun",
@@ -19169,8 +19428,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2e88ef5a5bcc627a/64c41d64a73ec54cd6ddc441/OVR17920_Solar_Ult_1p_1.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltaaf19f88de7f18a0/64c420fec08cca746e9b2a9a/Illari_Solar_Ult.jpg"
     },
     {
      "id": "healing-pylon",
@@ -19214,8 +19474,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt91f5386d0244ed97/64c41d63eb99927655cf1905/OVR17920_Solar_Heal_Pylon_1p.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfcee701b77c7f9d7/64d52cdc42011f0e79393bf8/Illari_Solor_Heal_Pylon.png"
     },
     {
      "id": "outburst",
@@ -19243,8 +19504,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd231b40de9476dab/64c41d6344252fe5e30bea04/OVR17920_Solar_Outburst_Skill_1p.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb3f660e129f1ac8d/64c420fea73ec581c5ddc445/Illari_Solar_Outburst.jpg"
     },
     {
      "id": "rapid-construction",
@@ -19472,8 +19734,9 @@
      "icon": "images/abilities/jetpack-cat/biotic-pawjectiles.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8b732af1b7f88a6b/6986518ef2d218747e8ef940/JCAT_Paws_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3694a0b03f1ebb1c/6981754ae7959c0ff9bb348f/Paws.png"
     },
     {
      "id": "frenetic-flight",
@@ -19484,8 +19747,9 @@
      "icon": "images/abilities/jetpack-cat/frenetic-flight.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf1a098f0fe04f474/6986518dad4e7ecc6abe3eca/JCAT_FreneticFlight_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4d3f517f1430a499/6981754a24148fdc48d1fd0f/FreneticFlight.png"
     },
     {
      "id": "lifeline",
@@ -19496,8 +19760,9 @@
      "icon": "images/abilities/jetpack-cat/lifeline.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt174410cd4dac00e9/6986518fe36e6633b9c1a714/JCAT_Lifeline_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6d8cdf47beda096e/6981754a4b9b3576534c75c8/Lifeline.png"
     },
     {
      "id": "purr",
@@ -19508,8 +19773,9 @@
      "icon": "images/abilities/jetpack-cat/purr.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt256e09e7ee5729c6/6986518eefc72d8816137606/JCAT_Purr_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte2e9b58f9f1fa93e/6981754b7a424411f368c885/Purr.png"
     },
     {
      "id": "catnapper",
@@ -19520,8 +19786,9 @@
      "icon": "images/abilities/jetpack-cat/catnapper.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5d61cf024d5f964a/6986518f4b9b354f354c77bb/JCAT_Pounce_100_4K_PRHQ_LIVE_1_MZ.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3b2143113f73561a/6981754b7a4244d48b68c881/Pounce.png"
     },
     {
      "id": "ulterior-motive",
@@ -19675,8 +19942,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd9227ef525908348/63390962e3c2a2741688cc05/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZenyattaOrbOfDestruction_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltce0cddf1da9e9016/6339095c8537f87bfbcdc460/ZENYATTA_ORBSOFDESTURUCTION.jpg"
     },
     {
      "id": "orb-of-discord",
@@ -19700,8 +19968,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt04e856f721532601/633909613922a2677fc88d54/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZenyattaOrbOfDiscord_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf496d2b0c02b181a/6339095c399a07678557c19d/ZENYATTA_ORBOFDISCORD.jpg"
     },
     {
      "id": "orb-of-harmony",
@@ -19729,8 +19998,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4204709d5485ca5e/63390961da1d806602f83f3a/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZenyattaOrbOfHarmony_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3f1cb50ae5da0445/6339095ce3c2a2741688cc01/ZENYATTA_ORBOFHARMONY.jpg"
     },
     {
      "id": "transcendence",
@@ -19762,8 +20032,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt38b590dbe88afd4f/63390961f87c00687e8ef274/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZenyattaTranscendence_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt460b2cf3b8d5ee90/6339095c7e84e17596f9c8fe/ZENYATTA_TRANSENDENCE.jpg"
     },
     {
      "id": "snap-kick",
@@ -19779,8 +20050,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte2a3d01087405967/6339096164fe5a7d4481a0d0/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_ZenyattaSnapKick_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf2a00f9288331c00/6339095c64fe5a7d4481a0cc/ZENYATTA_SNAPKICK.jpg"
     },
     {
      "id": "discordant-repair",
@@ -20088,8 +20360,9 @@
      "icon": "images/abilities/juno/mediblaster.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfce97035c980a93c/668d8123b4b9eb25c0f7c5f8/0627_JUNOWeb_PrimaryFire_1P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt231070003d976045/668d81991e272f9846381564/Juno_Primary_Fire.jpg"
     },
     {
      "id": "pulsar-torpedoes",
@@ -20100,8 +20373,9 @@
      "icon": "images/abilities/juno/pulsar-torpedoes.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd13dda36a3612bd5/66a2cdd2b68e88a355f7e04b/0627_JUNOWeb_PulsarTorpedoes_1P_GH_02.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf31d7e0e1695b4bd/66a3ef28e79fa5a9b1bd706c/Juno_Pulsar.jpg"
     },
     {
      "id": "orbital-ray",
@@ -20112,8 +20386,9 @@
      "icon": "images/abilities/juno/orbital-ray.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt82c2c5bbd8f05398/668d833f2cc7b07365135413/0627_JUNOWeb_Ultimate_1P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1de62a85e37e85fc/668d83342cc7b039de13540f/Juno_Ultimate.jpg"
     },
     {
      "id": "hyper-ring",
@@ -20124,8 +20399,9 @@
      "icon": "images/abilities/juno/hyper-ring.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf0d1d0aafe65454f/668d83bee6bd3b3943df25ff/0627_JUNOWeb_HyperRing_1P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte4052cd8191d79d2/668d83f4ce31f7448d7d0eed/Juno_Hyper_Ring.jpg"
     },
     {
      "id": "glide-boost",
@@ -20136,8 +20412,9 @@
      "icon": "images/abilities/juno/glide-boost.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt52e0e82349609097/668d84522cc7b0fd58135417/0627_JUNOWeb_GlideBoost_1P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb309dba2af1eb7f1/668d8446e6bd3b8512df2603/Juno_Glide_Boost.jpg"
     },
     {
      "id": "martian-overboots",
@@ -20148,8 +20425,9 @@
      "icon": "images/abilities/juno/martian-overboots.webp",
      "stats": [],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcdbcace87ca439e1/66a2daad6978d0586305d02e/0627_JUNOWeb_GlideBoost_3P_GH_01.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt531575ccda3720af/66a2db1742eacbad42a24c30/Juno_Martian.jpg"
     },
     {
      "id": "familiar-vitals",
@@ -20402,8 +20680,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7669c2e66554a1d2/6333cab6399a07678557c0b9/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_KirikoHealingOfuda_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta9a73179b9759022/6333cac3b8dbde69f5279858/KIRIKO_HEALING_OFUDA.jpg"
     },
     {
      "id": "kunai",
@@ -20435,8 +20714,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfd922b446782a8c4/6333cab664fe5a7d44819f94/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_KirikoKunai_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt980a3b592aec4ecd/6333cac3399a07678557c0bd/KIRIKO_KUNAI.jpg"
     },
     {
      "id": "swift-step",
@@ -20460,8 +20740,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7e6111d3c7827bd0/6333cab6f87c00687e8ef182/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_KirikoSwiftStep_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdba7de53dfdf8ff8/6333cac3da1d806602f83e40/KIRIKO_SWIFT_STEP.jpg"
     },
     {
      "id": "protection-suzu",
@@ -20493,8 +20774,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte8fc68c16da8830e/6333cab72dc7636608cc7082/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_KirikoProtectionSuzu_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt683a2b73f84ea062/6333cac33917977bfd98610f/KIRIKO_PROTECTION_SUZU.jpg"
     },
     {
      "id": "kitsune-rush",
@@ -20522,8 +20804,9 @@
       }
      ],
      "tip": "",
-     "video": "",
-     "changedAt": null
+     "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltba2fc92d54a2fe05/6333cab67e84e17596f9c7e4/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_KirikoKitsuneRush_WEB_16x9_1920x1080p30_H264.mp4",
+     "changedAt": null,
+     "poster": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4eada67801d9383f/6333cac3e3c2a2741688caed/KIRIKO_KITSUN_RUSH.jpg"
     },
     {
      "id": "urgent-care",

@@ -205,9 +205,13 @@
   function openTip(h, a, from) {
     const { data } = state;
     lastFocus = from;
+    // Clips play like a GIF: muted, looping, inline. Reduced-motion users get a play button instead.
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const media = a.video
-      ? (/\.(mp4|webm)$/i.test(a.video) ? `<video src="${esc(a.video)}" controls muted playsinline loop></video>` : `<img src="${esc(a.video)}" alt="${esc(a.name)} 시연">`)
-      : '스킬 시연 영상 / GIF — 아직 없어요';
+      ? (/\.(mp4|webm)(\?|$)/i.test(a.video)
+        ? `<video src="${esc(a.video)}"${a.poster ? ` poster="${esc(a.poster)}"` : ''} ${still ? 'controls' : 'autoplay'} muted loop playsinline preload="metadata" aria-label="${esc(a.name)} 시연 영상"></video>`
+        : `<img src="${esc(a.video)}" alt="${esc(a.name)} 시연">`)
+      : '<span style="padding:30px">스킬 시연 영상 / GIF — 아직 없어요</span>';
     tip.innerHTML = `<div class="tip-card" role="dialog" aria-modal="true" aria-labelledby="tipTitle">
       <div class="tip-head">
         <span class="ico"><img src="${esc(a.icon)}" alt=""></span>
@@ -216,10 +220,10 @@
         <button class="close" id="tipClose" aria-label="닫기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
       </div>
       <div class="tip-body">
+        <div class="media">${media}</div>
         <p class="ab-desc" style="font-size:16px">${esc(a.description)}</p>
         ${a.stats && a.stats.length ? `<table class="tip-table"><caption class="t">수치 정보</caption><tbody>${a.stats.map((s) => `<tr><th scope="row">${esc(s.label)}</th><td>${esc(s.value)}${s.unit ? ' ' + esc(s.unit) : ''}${s.prev && s.prev !== s.value ? ` <span style="color:#FFC27A;font-weight:500">(이전 ${esc(s.prev)})</span>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}
         <div class="tip-box"><span class="tag t">활용 팁</span><p>${a.tip ? esc(a.tip) : '아직 등록된 팁이 없어요.'}</p></div>
-        <div class="media">${media}</div>
         ${a.changedAt ? `<p class="hint">최근 변경: ${esc(a.changedAt)}</p>` : ''}
         <p class="hint">바깥을 탭하거나 Esc를 누르면 닫혀요.</p>
       </div></div>`;

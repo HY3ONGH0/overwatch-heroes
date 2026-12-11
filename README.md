@@ -46,7 +46,7 @@ It keeps what the admin added (tips, keys, matchups, stat history) and only down
 images that are missing.
 
 Sources:
-- [OverFast API](https://github.com/TeKrop/overfast-api) — hero list, profiles, abilities, perks, icons
+- [OverFast API](https://github.com/TeKrop/overfast-api) — hero list, profiles, abilities, perks, icons, official ability clips (played from Blizzard's CDN, muted and looping like a GIF)
 - [Overwatch Wiki (Fandom)](https://overwatch.fandom.com) — ability stats, skin lists and renders (text under CC BY-SA)
 
 ## Admin

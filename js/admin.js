@@ -229,7 +229,8 @@
           <button class="btn small danger" data-delstat="${i}" aria-label="항목 삭제">×</button>`).join('')}
       </div><button class="btn small" id="addStat" style="margin-top:8px">+ 수치 추가</button></div>
       ${field('활용 팁', 'tip', a.tip, 'textarea', ' full')}
-      ${field('시연 영상 · GIF 경로 (선택)', 'video', a.video)}
+      ${field('시연 영상 · GIF 주소 (mp4/webm/gif)', 'video', a.video)}
+      ${field('영상 미리보기 이미지 주소', 'poster', a.poster)}
       <label class="f">최근 변경일 (패치 날짜)<input type="date" data-path="changedAt" value="${esc(a.changedAt || '')}"></label>
       <div class="full" style="display:flex;justify-content:flex-end"><button class="btn danger" id="delAb">스킬 삭제</button></div>
     </div>` : ''}`;

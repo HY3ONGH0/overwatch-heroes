@@ -253,7 +253,8 @@ img { display: block; }
 .tip-box .tag { flex: 0 0 auto; background: var(--sky); color: var(--navy-800); font-weight: 800; font-size: 13px; padding: 2px 8px; }
 .tip-box p { margin: 0; font-size: 14px; line-height: 1.55; color: #E6EEF8; }
 .media { border: 2px dashed var(--navy-400); min-height: 120px; display: grid; place-items: center; color: var(--muted); font-size: 13px; text-align: center; }
-.media video, .media img { width: 100%; height: auto; }
+.media video, .media img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--navy-900); display: block; }
+.media:has(video), .media:has(img) { border: 0; box-shadow: 0 0 0 1px var(--line); min-height: 0; }
 
 /* ---------- admin ---------- */
 .admin { display: flex; flex-wrap: wrap; min-height: calc(100vh - 68px); }
