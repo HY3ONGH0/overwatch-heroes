@@ -50,7 +50,7 @@ Sources:
 - [Overwatch Wiki (Fandom)](https://overwatch.fandom.com) — ability stats, skin lists and renders (text under CC BY-SA)
 
 ## Admin
-- Default password (기본 비밀번호): `overwatch-admin`. Change it in `js/config.js` (instructions inside).
+- The admin password is set by the site owner (only its hash is stored). Change it in `js/config.js` (instructions inside).
   On a static site the password only hides the screen; the real protection is that changes
   go live only when someone with GitHub access commits `data/heroes.json`.
 - Edits are saved as a draft in your browser and shown in a live preview.
