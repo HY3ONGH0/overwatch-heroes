@@ -76,10 +76,12 @@ def resolve_files(titles, width):
 # ---------- wiki text helpers ----------
 def template_blocks(text, name):
     blocks, i = [], 0
+    pat = re.compile(r"\{\{\s*" + re.escape(name).replace("_", "[ _]"), re.I)
     while True:
-        i = text.find("{{" + name, i)
-        if i < 0:
+        m = pat.search(text, i)
+        if not m:
             return blocks
+        i = m.start()
         depth, j = 0, i
         while j < len(text):
             if text.startswith("{{", j):
@@ -204,6 +206,17 @@ def wiki_abilities(hero_name):
     return out
 
 
+def clean_name(v):
+    """Skin/emote name from wiki markup: drop {{templates}}, invisible spacing and leftover price brackets."""
+    for _ in range(3):
+        v = re.sub(r"\{\{[^{}]*\}\}", "", v)
+    v = re.sub(r"\{\{.*$", "", v)  # template cut off by the line end
+    v = re.sub(r"[\u200b-\u200f\u3164\u00a0]", " ", v)
+    v = re.sub(r"\(\s*[\d,]*\s*\)", "", v)
+    v = v.replace("{", "").replace("}", "")
+    return re.sub(r"\s+", " ", v).strip(" -")
+
+
 def wiki_skins(hero_name):
     try:
         text = wiki(action="parse", page="Template:%s Skins" % hero_name, prop="wikitext", redirects=1)["parse"]["wikitext"]["*"]
@@ -215,10 +228,11 @@ def wiki_skins(hero_name):
             m = re.search(r"\{\{rl\|(\w)", line)
             cur = RAR.get(m.group(1), "일반") if m else "일반"
         elif line.startswith("{{CPB"):
-            h = re.search(r"\|h=([^|}]+)", line); n = re.search(r"\|n=([^|}]+)", line); l = re.search(r"\|l=([^|}]+)", line)
-            if h and n:
-                out.append({"name": n.group(1).strip(), "rarity": cur,
-                            "file": "File:%s %s.png" % (h.group(1).strip(), (l or n).group(1).strip())})
+            p = params(line.strip())
+            name = clean_name(p.get("n", ""))
+            if p.get("h") and name:
+                out.append({"name": name, "rarity": cur,
+                            "file": "File:%s %s.png" % (clean_name(p["h"]), clean_name(p.get("l") or p["n"]))})
     return out
 
 
@@ -228,11 +242,14 @@ def wiki_default_video(hero_name, kind):
         text = wiki(action="parse", page="Template:%s %s" % (hero_name, kind), prop="wikitext", redirects=1)["parse"]["wikitext"]["*"]
     except Exception:
         return None
-    m = re.search(r"\{\{CVB\|h=([^|}]+)\|n=([^|}]+)", text)
+    m = re.search(r"\{\{CVB\|[^\n]*", text)
     if not m:
         return None
-    name = m.group(2).strip()
-    base = "File:%s %s" % (m.group(1).strip(), name)
+    p = params(m.group(0).strip())
+    name = clean_name(p.get("l") or p.get("n", ""))
+    if not p.get("h") or not name:
+        return None
+    base = "File:%s %s" % (clean_name(p["h"]), name)
     for ext in (".webm", ".mp4"):
         try:
             d = wiki(action="query", titles=base + ext, prop="imageinfo", iiprop="url")
@@ -263,8 +280,28 @@ def save_clip(url, path, poster):
     return True
 
 
+def match_ability(wa, name):
+    """Wiki entry for an ability; tolerates suffixes like ' (Omnic Form)'."""
+    if name.lower() in wa:
+        return wa[name.lower()]
+    base = re.sub(r"\s*\(.*\)\s*$", "", name).lower()
+    return wa.get(base) or next((v for k, v in wa.items() if slug(k) == slug(base)), {})
+
+
+def key_from_type(at):
+    if "ultimate" in at:
+        return "Q"
+    if "secondary fire" in at:
+        return "우클릭"
+    if "primary fire" in at or at.startswith("weapon"):
+        return "좌클릭"
+    if "passive" in at:
+        return "패시브"
+    return ""
+
+
 def ability_type(i, n, wiki_type, key):
-    if wiki_type == "weapon" or (i == 0 and not wiki_type):
+    if (wiki_type.startswith("weapon") and "secondary" not in wiki_type) or (i == 0 and not wiki_type):
         return "weapon"
     if "ultimate" in wiki_type or (i == n - 1 and not wiki_type):
         return "ultimate"
@@ -328,10 +365,10 @@ def main():
         prev_ab = {a["id"]: a for a in prev.get("abilities", [])}
         for i, a in enumerate(items):
             a_en = items_en[i] if i < len(items_en) else a
-            w = wa.get(a_en["name"].lower(), {})
+            w = match_ability(wa, a_en["name"])
             at = w.get("atype", "")
-            key = w.get("key", "") or ("좌클릭" if at == "weapon" or (i == 0 and not at) else
-                                       ("Q" if "ultimate" in at or (i == len(items) - 1 and not at) else ""))
+            key = w.get("key", "") or key_from_type(at) or ("좌클릭" if i == 0 and not at else
+                                                            ("Q" if i == len(items) - 1 and not at else ""))
             aid = slug(a_en["name"])
             ab = {
                 "id": aid, "name": a["name"], "type": ability_type(i, len(items), at, key),

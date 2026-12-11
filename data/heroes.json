@@ -117,7 +117,28 @@
      "key": "좌클릭",
      "description": "빠른 에너지 근접 무기입니다.",
      "icon": "images/abilities/dmon/plasma-saber.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "60"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.2초 (판정 유지)"
+      },
+      {
+       "label": "사거리",
+       "value": "4mhttps://esports.gg/interviews/overwatch/overwatch-d-mon-interview-building-d-mons-kit-personality-and-mecha-fantasy/"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1.54 swings/sec"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.05초 + ; 0.32초(첫 번째 휘두르기); 0.47초(두 번째 휘두르기)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9fb75ef73b9da025/6a73e7e1458124d58ae14a7c/01_260727_DMon_WebAbilities_1P_PlasmaSaber_KG_0001.mp4",
@@ -127,11 +148,24 @@
     {
      "id": "portable-fusion-repeater",
      "name": "휴대용 융합 연발총",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "중기관총입니다.",
      "icon": "images/abilities/dmon/portable-fusion-repeater.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "12"
+      },
+      {
+       "label": "공격 속도",
+       "value": "7.813 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "30"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt11990a45ae54707f/6a73e7f845429f0ff7530af9/02_260727_DMon_WebAbilities_1P_PortableFusionRepeater_KG_0001.mp4",
@@ -141,11 +175,20 @@
     {
      "id": "power-barrier",
      "name": "파워 배리어",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "를 누르고 있으면 전방에 에너지 방벽을 전개합니다.",
      "icon": "images/abilities/dmon/power-barrier.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "5초 (Destroyed)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.3초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt331b79d8cd27bf93/6a73e8281bb9c5c97c6bc68a/3a_3b_260727_DMon_WebAbilities_1P_3P_PowerBarrier_0001.mp4",
@@ -156,10 +199,23 @@
      "id": "surging-strike",
      "name": "돌진 강타",
      "type": "ability",
-     "key": "",
+     "key": "좌클릭",
      "description": "파워 배리어 전개 중 전방으로 공격해 피해를 주고 적을 밀쳐냅니다.",
      "icon": "images/abilities/dmon/surging-strike.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "70"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "5초"
+      },
+      {
+       "label": "사거리",
+       "value": "5m (AoE) ; 10m (Dash)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt599f88125181e340/6a73e8b9e8b07f75e9474af0/3a_3b_260727_DMon_WebAbilities_1P_3P_SurgingStrike_KG_0001.mp4",
@@ -170,10 +226,27 @@
      "id": "fusion-repeater",
      "name": "융합 연발총",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "고속 발사 기관총을 활성화합니다.",
      "icon": "images/abilities/dmon/fusion-repeater.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "16"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "4초"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초 (최대)https://www.reddit.com/r/Competitiveoverwatch/comments/1viqfj1/dmons_live_demo_at_the_shooting_range_onsite_at/"
+      },
+      {
+       "label": "공격 속도",
+       "value": "9 발/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt767a9c4c85d25884/6a73e8d9a571b0709ad18c8c/05_260727_DMon_WebAbilities_1P_FusionRepeater_Boosting_KG_0001.mp4",
@@ -184,10 +257,23 @@
      "id": "propulsors",
      "name": "추진기",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "연료를 소모해 아무 수평 방향으로 돌진합니다.",
      "icon": "images/abilities/dmon/propulsors.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "1초"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초 최대"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+70%"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8ad9b0701563dd51/6a73e8f36a019179e71552e2/04_260727_DMon_WebAbilities_1P_Propulsors_KG_0001.mp4",
@@ -211,11 +297,28 @@
     {
      "id": "limit-break",
      "name": "한계 돌파",
-     "type": "ability",
-     "key": "",
+     "type": "ultimate",
+     "key": "Q",
      "description": "휩쓸어 벱니다. 자신에게 추가 생명력을 부여하고 적이 받는 피해를 증폭합니다.",
      "icon": "images/abilities/dmon/limit-break.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "125"
+      },
+      {
+       "label": "지속시간",
+       "value": "3초 (overhealth decay delay); 5초 (Dmg amp 지속시간)"
+      },
+      {
+       "label": "사거리",
+       "value": "20m"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2000점"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0bba41984e177a1c/6a73e925a7362534d7c8a654/0727_DMON_AbilityVideos_Ultimate1P_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -335,8 +438,8 @@
     {
      "id": "fusion-cannons",
      "name": "융합포",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "근거리에 방사 피해를 주는 연발포입니다.",
      "icon": "images/abilities/dva/fusion-cannons.webp",
      "stats": [
@@ -362,8 +465,8 @@
     {
      "id": "light-gun",
      "name": "광선총",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "자동 권총입니다.",
      "icon": "images/abilities/dva/light-gun.webp",
      "stats": [
@@ -573,7 +676,7 @@
      "id": "eject",
      "name": "비상탈출!",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "메카가 파괴되면 메카에서 탈출합니다.",
      "icon": "images/abilities/dva/eject.webp",
      "stats": [
@@ -769,10 +872,10 @@
      "image": "images/skins/dva/black-cat.webp"
     },
     {
-     "name": "Officer {{Locked",
-     "nameEn": "Officer {{Locked",
+     "name": "Officer",
+     "nameEn": "Officer",
      "rarity": "전설",
-     "image": "images/skins/dva/officer-locked.webp"
+     "image": "images/skins/dva/officer.webp"
     },
     {
      "name": "Palanquin",
@@ -1327,7 +1430,28 @@
      "key": "좌클릭",
      "description": "방사 피해를 주는 근거리 무기입니다. 자동으로 재장전됩니다.",
      "icon": "images/abilities/doomfist/hand-cannon.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "5 – 1.5 (/발); 55 – 16.5 (일제 사격당)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "3 회/초; 1.2 회/초 (continuous fire of 마지막 shot)"
+      },
+      {
+       "label": "장탄수",
+       "value": "4"
+      },
+      {
+       "label": "재장전",
+       "value": "0.5초 (/발); 2초 (from empty)"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "80 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8e7684afa314c1b9/6333ca4eb8dbde69f5279848/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistHandCannon_WEB_16x9_1920x1080p30_H264.mp4",
@@ -1337,11 +1461,36 @@
     {
      "id": "rocket-punch",
      "name": "로켓 펀치",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "누르고 있다가 떼면 전방으로 돌진하고 적을 가격하여 뒤로 밀쳐냅니다. 벽에 충돌한 적은 추가 피해를 받습니다.",
      "icon": "images/abilities/doomfist/rocket-punch.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "25 - 75 (기본, 충돌 damage); 10 - 40 (기본, wall slam); 38 - 113 (empowered, 충돌 damage); 15 - 60 (empowered, wall slam)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "4초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.5초 (최대. travel time); 0.5초 (기절, punch 충돌); 0.15초 (기절, wall slam); 0.15 - 0.6초 (기절, empowered wall slam); 20초 (Empowered Rocket Punch 최대 지속시간)"
+      },
+      {
+       "label": "사거리",
+       "value": "6.3 - 19.7m (자신); 9.3 - 29.4m (자신, empowered); 5.5 - 13.2m (knockback)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+700% (normal punch); +1100% (empowered punch)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.2초 (최소); 1초 (full 충전); 1.6초 (최대); 0.4초 (fire 후딜레이)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf7300bd00826cf40/6333ca4eec7e18758be50faa/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistRocketPunch_WEB_16x9_1920x1080p30_H264.mp4",
@@ -1352,10 +1501,23 @@
      "id": "seismic-slam",
      "name": "지진 강타",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "도약하고 지면을 강타합니다.",
      "icon": "images/abilities/doomfist/seismic-slam.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "60"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "6.5초"
+      },
+      {
+       "label": "범위",
+       "value": "15m"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt94b2e6f3ff702414/6333ca4e64fe5a7d44819f88/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistSeismicSlam_WEB_16x9_1920x1080p30_H264.mp4",
@@ -1366,10 +1528,19 @@
      "id": "power-block",
      "name": "파워 블락",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "전방 공격으로부터 자신을 방어합니다. 큰 피해를 막으면 로켓 펀치가 강화됩니다.",
      "icon": "images/abilities/doomfist/power-block.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "7초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.34초 (최소) ; 2.5초 (최대)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf7dd7c9c8b678216/6333ca4e2dc7636608cc707e/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistPowerBlock_WEB_16x9_1920x1080p30_H264.mp4",
@@ -1383,7 +1554,36 @@
      "key": "Q",
      "description": "공중으로 뛰어오르고 목표 지점에 일격을 가합니다. (도약: Q, 착지: 기술 3) 목표 지점을 조정할 수 있습니다.",
      "icon": "images/abilities/doomfist/meteor-strike.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "300 (안쪽 sphere); 100 – 50 (바깥쪽 sphere)"
+      },
+      {
+       "label": "치유량",
+       "value": "초당 90 (while 조준)"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초 (조준, 최대) ; 3초 (slow)"
+      },
+      {
+       "label": "범위",
+       "value": "2m (안쪽 sphere); 8m (바깥쪽 sphere)"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "1975점"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+200%"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.5초 (처음 발동); 1 + 0.8초 (landing)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7f3376107d1fd1ba/6333ca4e425ea374105b60ab/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_DoomfistMeteorStrike_WEB_16x9_1920x1080p30_H264.mp4",
@@ -1734,7 +1934,28 @@
      "key": "좌클릭",
      "description": "일정한 형태로 나아가는 투사체를 발사합니다.",
      "icon": "images/abilities/ramattra/void-accelerator-omnic-form.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "5"
+      },
+      {
+       "label": "공격 속도",
+       "value": "25 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "125"
+      },
+      {
+       "label": "재장전",
+       "value": "1초"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "80 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt731a0c1a491ee36f/637da407a4a28e10bf84d70e/1110_001_OVR_Hero-36-Abilities_PrimaryFire_1P_4K_ZA_02.mp4",
@@ -1744,11 +1965,28 @@
     {
      "id": "void-barrier-omnic-form",
      "name": "공허 방벽 (옴닉 형태)",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "대상 위치에 방벽을 생성합니다.",
      "icon": "images/abilities/ramattra/void-barrier-omnic-form.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "12초"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초"
+      },
+      {
+       "label": "사거리",
+       "value": "35m"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.03 + 0.5초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte4a23b7ec51fb243/637da40746a48b0e063e4ab1/1110_004_OVR_Hero-36-Abilities_Shield_3P_4K_ZA_03.mp4",
@@ -1758,11 +1996,32 @@
     {
      "id": "pummel-nemesis-form",
      "name": "응징 (네메시스 형태)",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "주먹을 내지릅니다. 주먹을 내지를 때마다 충격파가 발생합니다.",
      "icon": "images/abilities/ramattra/pummel-nemesis-form.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "65"
+      },
+      {
+       "label": "사거리",
+       "value": "10m"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1.67 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "무제한"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "105 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8a7fbb6f91cce91d/637da407e5d09810cdaff5c8/1110_007_OVR_Hero-36-Abilities_Nemesis-Mode_1P_4K_ZA_01.mp4",
@@ -2392,10 +2651,10 @@
      "image": "images/skins/reinhardt/bundeswehr.webp"
     },
     {
-     "name": "Paragon‎ ‎ ‎ {{Locked",
-     "nameEn": "Paragon‎ ‎ ‎ {{Locked",
+     "name": "Paragon",
+     "nameEn": "Paragon",
      "rarity": "영웅",
-     "image": "images/skins/reinhardt/paragon-locked.webp"
+     "image": "images/skins/reinhardt/paragon.webp"
     },
     {
      "name": "Lieutenant Wilhelm",
@@ -2807,7 +3066,7 @@
      "id": "piledriver",
      "name": "파일드라이버",
      "type": "ability",
-     "key": "",
+     "key": "Ctrl",
      "description": "지면으로 낙하하여 피해를 주고 적들을 공중으로 띄웁니다.",
      "icon": "images/abilities/wrecking-ball/piledriver.webp",
      "stats": [
@@ -3194,8 +3453,8 @@
     {
      "id": "scrap-gun",
      "name": "고철 총",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "2연발로 발사하는 근거리 산탄총입니다.",
      "icon": "images/abilities/roadhog/scrap-gun.webp",
      "stats": [
@@ -3481,10 +3740,10 @@
      "image": "images/skins/roadhog/rudolph.webp"
     },
     {
-     "name": "Frosty‎ ‎ ‎ {{Locked",
-     "nameEn": "Frosty‎ ‎ ‎ {{Locked",
+     "name": "Frosty",
+     "nameEn": "Frosty",
      "rarity": "영웅",
-     "image": "images/skins/roadhog/frosty-locked.webp"
+     "image": "images/skins/roadhog/frosty.webp"
     },
     {
      "name": "Decennium",
@@ -3704,11 +3963,44 @@
     {
      "id": "overrun",
      "name": "돌파",
-     "type": "weapon",
+     "type": "ability",
      "key": "좌클릭",
      "description": "전방으로 돌진한 뒤 발을 굴러 적을 공중으로 띄웁니다. 돌진 중에는 저지 불가 상태가 됩니다.",
      "icon": "images/abilities/mauga/overrun.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "30 (collision); 75 (stomp, 바깥쪽 반경); 150 (stomp, 안쪽 반경)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "6초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.32초 (충전, 최소); 2초 (충전, 최대); 0.6초 (stomp) ; 1초 (넘어뜨림)"
+      },
+      {
+       "label": "범위",
+       "value": "7m (stomp, 최대); 2m (stomp, 치명타)"
+      },
+      {
+       "label": "사거리",
+       "value": "4.4m (충전, 최소); 28m (충전, 최대); 6.5m (stomp)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+165% (충전 and stomp)"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "30 m/초 (shockwave)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.21 + 0.50초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt199be676979d5b38/69fe1aec07ef1abf6c666fb3/Overrun_mp4.mp4",
@@ -3719,10 +4011,27 @@
      "id": "cardiac-overdrive",
      "name": "터질 듯한 심장",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "피해 감소를 얻고, 주위 아군이 적에게 피해를 주면 스스로를 치유합니다.",
      "icon": "images/abilities/mauga/cardiac-overdrive.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "100% of damage dealt (자신); 50% of damage dealt (아군)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "12초"
+      },
+      {
+       "label": "지속시간",
+       "value": "3초"
+      },
+      {
+       "label": "범위",
+       "value": "10.5m 반경"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte5921758f98e9000/69fe1aec9add2226fc91b068/Cardiac_Overdrive_mp4.mp4",
@@ -3733,7 +4042,7 @@
      "id": "berserker",
      "name": "광전사",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "치명타 피해를 주면 일시적으로 생명력이 증가합니다.",
      "icon": "images/abilities/mauga/berserker.webp",
      "stats": [
@@ -3755,7 +4064,20 @@
      "key": "Q",
      "description": "자신과 적을 가두는 방벽을 배치합니다.",
      "icon": "images/abilities/mauga/cage-fight.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "지속시간",
+       "value": "8초"
+      },
+      {
+       "label": "범위",
+       "value": "7.2m"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2700점"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2dce29d3f6483de6/69fe1aecd002eead02eb588f/Cage_Fight_mp4.mp4",
@@ -4958,8 +5280,8 @@
     {
      "id": "tesla-cannon",
      "name": "테슬라 캐논",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "전방에 원뿔 형태로 전기를 방출합니다.  눌러서 충전하고, 떼서 충전된 전류를 발사합니다.",
      "icon": "images/abilities/winston/tesla-cannon.webp",
      "stats": [
@@ -5385,8 +5707,8 @@
     {
      "id": "particle-cannon",
      "name": "입자포",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "근거리에 에너지 광선을 방출합니다.  입자탄을 발사합니다.",
      "icon": "images/abilities/zarya/particle-cannon.webp",
      "stats": [
@@ -5518,7 +5840,7 @@
      "id": "energy",
      "name": "에너지",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "방벽으로 막은 피해만큼 입자포의 공격력이 증가합니다.",
      "icon": "images/abilities/zarya/energy.webp",
      "stats": [],
@@ -5723,10 +6045,10 @@
      "image": "images/skins/zarya/workout.webp"
     },
     {
-     "name": "Polyanitsa‎ ‎ ‎ {{Locked",
-     "nameEn": "Polyanitsa‎ ‎ ‎ {{Locked",
+     "name": "Polyanitsa",
+     "nameEn": "Polyanitsa",
      "rarity": "전설",
-     "image": "images/skins/zarya/polyanitsa-locked.webp"
+     "image": "images/skins/zarya/polyanitsa.webp"
     },
     {
      "name": "Cyberian",
@@ -6011,7 +6333,7 @@
      "id": "adrenaline-rush",
      "name": "아드레날린 촉진",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "적에게 부상을 입혀 준 지속 피해에 비례하여 생명력을 회복합니다.",
      "icon": "images/abilities/junker-queen/adrenaline-rush.webp",
      "stats": [
@@ -6179,10 +6501,10 @@
      "image": "images/skins/junker-queen/gladiator-queen.webp"
     },
     {
-     "name": "Heavy Metal {{Locked",
-     "nameEn": "Heavy Metal {{Locked",
+     "name": "Heavy Metal",
+     "nameEn": "Heavy Metal",
      "rarity": "전설",
-     "image": "images/skins/junker-queen/heavy-metal-locked.webp"
+     "image": "images/skins/junker-queen/heavy-metal.webp"
     },
     {
      "name": "Qilin",
@@ -6274,7 +6596,28 @@
      "key": "좌클릭",
      "description": "가시 다발을 발사합니다.",
      "icon": "images/abilities/hazard/bonespur.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "7 - 2.1 (/발); 70 - 21 (일제 사격당)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1.75 회/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "8"
+      },
+      {
+       "label": "재장전",
+       "value": "1.75초"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "140 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0e9d5b927f005bda/67290f0511bdee5105cfd4e8/Bone_Spur.mp4",
@@ -6284,11 +6627,36 @@
     {
      "id": "spike-guard",
      "name": "날카로운 저항",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "전방 공격으로부터 스스로를 보호하며 주위 적들에게 유도 가시를 날리고 탄약을 장전합니다.",
      "icon": "images/abilities/hazard/spike-guard.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "11.67 투사체당; 175 maximum"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.3초 (최소); 2.5초 (최대)"
+      },
+      {
+       "label": "범위",
+       "value": "7m (조준)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "6 발/초"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "20 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.29초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3980a71cb082fd28/67290f2dd3be0829248e0f66/Spikeguard.mp4",
@@ -6299,10 +6667,27 @@
      "id": "violent-leap",
      "name": "덤벼들기",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "앞으로 달려듭니다. 다시 활성화하면 적을 베어 밀쳐냅니다.",
      "icon": "images/abilities/hazard/violent-leap.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "70 (slash)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "5.5초"
+      },
+      {
+       "label": "사거리",
+       "value": "14m (leap, aimed up) - 15m (leap, along ground); 5.4m (slash)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.18초 (leap); 0.05 + 0.5초 (slash)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb73b791a8b87668d/67290f4d8a2e268f1bf02c1a/Violent_leap.mp4",
@@ -6313,10 +6698,39 @@
      "id": "jagged-wall",
      "name": "가시벽",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "주위 적들에게 피해를 주고 밀쳐내는 가시 박힌 벽을 발사합니다.",
      "icon": "images/abilities/hazard/jagged-wall.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "50"
+      },
+      {
+       "label": "생명력",
+       "value": "400"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "12초"
+      },
+      {
+       "label": "지속시간",
+       "value": "10초 (projectile); 0.5초 (wall, 최소); 6초 (wall, 최대)"
+      },
+      {
+       "label": "사거리",
+       "value": "무제한 (projectile); 5m length (wall)"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "60 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.14 + 0.4초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1184a1df192cdae4/67290f6a7e4dc14eb12fcddc/Jagged_Wall.mp4",
@@ -6326,11 +6740,32 @@
     {
      "id": "downpour",
      "name": "가시 소나기",
-     "type": "ability",
-     "key": "",
+     "type": "ultimate",
+     "key": "Q",
      "description": "가시를 거세게 퍼부어 적을 이동 불가 상태로 만듭니다.",
      "icon": "images/abilities/hazard/downpour.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "90 0.3초"
+      },
+      {
+       "label": "지속시간",
+       "value": "2.8초 (trap)"
+      },
+      {
+       "label": "사거리",
+       "value": "30m"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2150점"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.59 + 0.3초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt33255905ae6d2382/67290f847c61fd20ee46885c/Down_Pour.mp4",
@@ -6340,11 +6775,16 @@
     {
      "id": "vault",
      "name": "벽 넘기",
-     "type": "ultimate",
+     "type": "passive",
      "key": "Q",
      "description": "낮은 벽을 넘고 턱을 붙잡습니다.",
      "icon": "images/abilities/hazard/vault.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "지속시간",
+       "value": "최대 0.2초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf2104f60f2b0e2c0/67290fa011bdee4e89cfd4ec/Vault.mp4",
@@ -6529,8 +6969,8 @@
     {
      "id": "shuriken",
      "name": "수리검",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "투사체 3개를 연달아 던집니다.  투사체 3개를 부채꼴로 던집니다.",
      "icon": "images/abilities/genji/shuriken.webp",
      "stats": [
@@ -6666,7 +7106,7 @@
      "id": "cyber-agility",
      "name": "사이보그의 날렵함",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "벽을 오르고 2번 뛰어오를 수 있습니다.",
      "icon": "images/abilities/genji/cyber-agility.webp",
      "stats": [
@@ -6768,10 +7208,10 @@
      "image": "images/skins/genji/ochre.webp"
     },
     {
-     "name": "Carbon Fiber {{Locked",
-     "nameEn": "Carbon Fiber {{Locked",
+     "name": "Carbon Fiber",
+     "nameEn": "Carbon Fiber",
      "rarity": "영웅",
-     "image": "images/skins/genji/carbon-fiber-locked.webp"
+     "image": "images/skins/genji/carbon-fiber.webp"
     },
     {
      "name": "Chrome",
@@ -6858,10 +7298,10 @@
      "image": "images/skins/genji/nomad.webp"
     },
     {
-     "name": "Oni {{Locked",
-     "nameEn": "Oni {{Locked",
+     "name": "Oni",
+     "nameEn": "Oni",
      "rarity": "전설",
-     "image": "images/skins/genji/oni-locked.webp"
+     "image": "images/skins/genji/oni.webp"
     },
     {
      "name": "Baihu",
@@ -7288,7 +7728,7 @@
      "id": "the-reaping",
      "name": "영혼 수확",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "피해를 주면 생명력을 회복합니다.",
      "icon": "images/abilities/reaper/the-reaping.webp",
      "stats": [
@@ -7745,8 +8185,8 @@
     {
      "id": "endothermic-blaster",
      "name": "냉각총",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "적을 느려지게 하는 근거리 분사 무기입니다.  원거리에 고드름을 발사합니다.",
      "icon": "images/abilities/mei/endothermic-blaster.webp",
      "stats": [
@@ -8667,10 +9107,10 @@
      "image": "images/skins/bastion/rikimaru-ramen.webp"
     },
     {
-     "name": "Gingerbread ({{Coins",
-     "nameEn": "Gingerbread ({{Coins",
+     "name": "Gingerbread",
+     "nameEn": "Gingerbread",
      "rarity": "전설",
-     "image": "images/skins/bastion/gingerbread-coins.webp"
+     "image": "images/skins/bastion/gingerbread.webp"
     },
     {
      "name": "Fire Engine",
@@ -9132,7 +9572,36 @@
      "key": "좌클릭",
      "description": "지진 충전물을 발사합니다. 충전물은 짧은 거리를 날아간 뒤 폭발합니다.",
      "icon": "images/abilities/venture/smart-excavator.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "35 (직격 추가); 40 - 12 (폭발)"
+      },
+      {
+       "label": "범위",
+       "value": "2m"
+      },
+      {
+       "label": "사거리",
+       "value": "16m"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1.67 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "8"
+      },
+      {
+       "label": "재장전",
+       "value": "1.75초"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "50 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3334d2fce85164f0/66060f305c53c24c15275be6/0208_VENTURE_PrimaryFire_1P_GH_01.mp4",
@@ -9142,11 +9611,36 @@
     {
      "id": "drill-dash",
      "name": "드릴 돌진",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "지상 또는 지하에서 앞으로 돌진해 적을 뒤로 밀쳐냅니다. 잠복이 활성화되어 있는 동안 재사용 대기시간이 더 빨리 감소합니다.",
      "icon": "images/abilities/venture/drill-dash.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "30 (first hit); 60 0.4초 (subsequent hits); 5 (during Burrow)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "8초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.45초 (unburrowed); 0.9초 (burrowed)"
+      },
+      {
+       "label": "범위",
+       "value": "2.0m"
+      },
+      {
+       "label": "사거리",
+       "value": "10m (regular); 15m (burrowed)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.3초 (unburrowed); 없음 (burrowed)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blta5e155ccfa612060/66060f1b022c720b2987feda/0208_VENTURE_DrillDash_1P_GH_01.mp4",
@@ -9157,10 +9651,35 @@
      "id": "burrow",
      "name": "잠복",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "땅 속으로 이동하며 피해에 면역이 됩니다. 좌Shift 키를 누르거나 길게 누르면 땅 위로 솟구쳐 적에게 피해를 줍니다.",
      "icon": "images/abilities/venture/burrow.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "110 - 75 (최대 충전); 55 - 37.5 (최소 충전)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "8초"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초 (burrowed); 0.2초 (emerging, 최소 충전); 0.65초 (emerging, 최대 충전); 1.3초 (emerging, 최대 delay))"
+      },
+      {
+       "label": "범위",
+       "value": "2 - 7m (최대 충전, falloff start - 최대); 1 - 3.5m (최소 충전, falloff start - 최대)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+40% (burrowed)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.7 + 0초 (burrowing); 0 + 0.6초 (emerging)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt873e0caae783f695/66060f132829dd3ab1e9cfea/0208_VENTURE_BurrowDash_1P_GH_01.mp4",
@@ -9174,7 +9693,40 @@
      "key": "Q",
      "description": "피해를 주는 충격파를 발사합니다.",
      "icon": "images/abilities/venture/tectonic-shock.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "130"
+      },
+      {
+       "label": "지속시간",
+       "value": "7초"
+      },
+      {
+       "label": "범위",
+       "value": "25m"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1.11 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "4"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "1950점"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "35 m/초 (shockwave)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.8 + 0.3초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt873ea303e8626efc/660611072829dde5c2e9cfee/0208_VENTURE_Ult_1P_GH_01.mp4",
@@ -9443,8 +9995,8 @@
     {
      "id": "railgun",
      "name": "레일건",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "빠르게 연사하며 에너지를 생성할 수 있는 전자포입니다.  저장된 에너지를 소모하여 적을 꿰뚫는 강력한 사격을 가합니다.",
      "icon": "images/abilities/sojourn/railgun.webp",
      "stats": [
@@ -10400,8 +10952,8 @@
     {
      "id": "photon-projector",
      "name": "광자 발사기",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "점점 더 강해지는 근거리 광선을 발사합니다.  눌러서 충전하고, 떼서 폭발성 구체를 방출합니다.",
      "icon": "images/abilities/symmetra/photon-projector.webp",
      "stats": [
@@ -10890,7 +11442,28 @@
      "key": "좌클릭",
      "description": "전자동 돌격 소총입니다. 탄이 나선형으로 퍼지며, 계속 사격할수록 정확도가 높아집니다.",
      "icon": "images/abilities/sierra/helix-rifle.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "8.5 (/펠릿); 17 (일제 사격당)"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.75초 (time to reach 최소 spread)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "11 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "80"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "120 m/초 (기본); 30m (seeking)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt984c2c835013a2dd/69d6daded973a158f23b4cd3/helix_rifle.mp4",
@@ -10900,11 +11473,32 @@
     {
      "id": "tracking-shot",
      "name": "추적 사격",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "적에게 징표를 찍습니다. 헬릭스 소총 사격이 징표가 찍힌 적을 자동으로 추적합니다.",
      "icon": "images/abilities/sierra/tracking-shot.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "35"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "10초"
+      },
+      {
+       "label": "지속시간",
+       "value": "3초 (tracking)"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "200 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.3 + 0.4초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt239b22de2ef87734/69d6db794e3b55fd0645b556/tracking_shot.mp4",
@@ -10915,10 +11509,31 @@
      "id": "tremor-charge",
      "name": "진동 폭약",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "충돌 시 충격파를 생성하는 폭약을 던집니다.",
      "icon": "images/abilities/sierra/tremor-charge.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "100 (안쪽 shockwave); 60 (바깥쪽 shockwave)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "7초"
+      },
+      {
+       "label": "사거리",
+       "value": "12m"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "45 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.73 + 0초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9526f3380fc1b5b5/69d6dbad369d006e857d8cca/tremor_charge.mp4",
@@ -10929,10 +11544,27 @@
      "id": "anchor-drone",
      "name": "앵커 드론",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "앵커 드론을 발사합니다. 재사용하면 드론에 갈고리를 겁니다.",
      "icon": "images/abilities/sierra/anchor-drone.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "생명력",
+       "value": "125"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "11초"
+      },
+      {
+       "label": "지속시간",
+       "value": "9초"
+      },
+      {
+       "label": "사거리",
+       "value": "16m (deploy range); 19m (grapple)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf30e5a277ee32cf1/69d6dbcd8d465d350a4c5e96/anchor_drone.mp4",
@@ -10946,7 +11578,32 @@
      "key": "Q",
      "description": "전방으로 날아가 폭발물을 투하하는 드론을 배치합니다.",
      "icon": "images/abilities/sierra/trailblazer.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "180 - 72 (범위 효과)"
+      },
+      {
+       "label": "지속시간",
+       "value": "1초 (폭발 지연)"
+      },
+      {
+       "label": "범위",
+       "value": "1 - 3m (per bomb)"
+      },
+      {
+       "label": "장탄수",
+       "value": "23 (합계 bombs)"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2350점"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.8 + 0초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltebd3a23f77b73991/69d6dc00d973a1eadd3b4cd7/trailblazer.mp4",
@@ -11052,10 +11709,10 @@
      "image": "images/skins/sierra/away-owcs.webp"
     },
     {
-     "name": "Painter {{Locked",
-     "nameEn": "Painter {{Locked",
+     "name": "Painter",
+     "nameEn": "Painter",
      "rarity": "전설",
-     "image": "images/skins/sierra/painter-locked.webp"
+     "image": "images/skins/sierra/painter.webp"
     },
     {
      "name": "Nyan Café",
@@ -11104,7 +11761,24 @@
      "key": "좌클릭",
      "description": "혼이 깃든 쌍권총을 속사합니다.",
      "icon": "images/abilities/shion/kira-pistols.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "38 - 11.4"
+      },
+      {
+       "label": "공격 속도",
+       "value": "4 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "18"
+      },
+      {
+       "label": "재장전",
+       "value": "1.5초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0bfa6a7184fdac37/6a28acdd799ece0b1bda23e5/pistol.mp4",
@@ -11114,11 +11788,28 @@
     {
      "id": "execution",
      "name": "처형",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "X자 형태로 일제 사격을 가합니다. 길게 누르면 집탄율이 증가합니다.",
      "icon": "images/abilities/shion/execution.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "10 - 3 (/발); 140 - 42 (합계)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "5초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.3초 (volley)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.1 + 0.3초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltaf20e95fa71b8681/6a28ad4bab7fcd758a5d1a7b/execute.mp4",
@@ -11129,10 +11820,35 @@
      "id": "joyride",
      "name": "조이라이드",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "엔진에 시동을 겁니다. 다시 활성화하면 바이크에서 내리고 앞으로 날려보냅니다.",
      "icon": "images/abilities/shion/joyride.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "30 (충돌 while riding); 130 (ground 발사 damage); 30 (air 발사 충돌 damage); 100 (air 발사 폭발 피해)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "15초"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초 (최대); 1.5초 (air 발사 조준); 1.5초 (reload time)"
+      },
+      {
+       "label": "범위",
+       "value": "1.5 - 4m"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+263.4%"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.38 + 0.4초 (riding/ground 발사); 0.56 + 0.37초 (aerial 발사)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5c4b8cf54ba924f7/6a28ada1aafc971efe6ac5ca/joyride.mp4",
@@ -11143,10 +11859,27 @@
      "id": "evade",
      "name": "피하기",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "질주하고 잠깐 동안 추가 생명력을 얻습니다.",
      "icon": "images/abilities/shion/evade.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "6초"
+      },
+      {
+       "label": "지속시간",
+       "value": "1.2초 (overhealth); 0.6초 (decay delay)"
+      },
+      {
+       "label": "사거리",
+       "value": "8m"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.48초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt58393c38dd3b3d3f/6a28adc2aafc9775f26ac5ce/evade.mp4",
@@ -11160,7 +11893,32 @@
      "key": "Q",
      "description": "포화 속에서 전방으로 3번 질주합니다.",
      "icon": "images/abilities/shion/satsuriku-spree.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "180 - 90"
+      },
+      {
+       "label": "지속시간",
+       "value": "6초 (최대); 0.4초 (burst); 0.53초 (Rush-Burst dash)"
+      },
+      {
+       "label": "범위",
+       "value": "5 - 7m"
+      },
+      {
+       "label": "사거리",
+       "value": "12m"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2400"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.4초 (발동); 0.03 + 0.16초 (Rush-Burst); 0.58 + 0.13초 (Burst)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt422ebcc3d75d60b0/6a28addea64c7a4ce474dbc1/spree.mp4",
@@ -11248,10 +12006,10 @@
      "image": "images/skins/shion/yokuai-gai.webp"
     },
     {
-     "name": "Cyber Biker {{Locked",
-     "nameEn": "Cyber Biker {{Locked",
+     "name": "Cyber Biker",
+     "nameEn": "Cyber Biker",
      "rarity": "전설",
-     "image": "images/skins/shion/cyber-biker-locked.webp"
+     "image": "images/skins/shion/cyber-biker.webp"
     }
    ],
    "matchups": {
@@ -11290,8 +12048,8 @@
     {
      "id": "zhuque-fans",
      "name": "주작의 부채",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "손부채로 불타는 투사체를 발사합니다.",
      "icon": "images/abilities/anran/zhuque-fans.webp",
      "stats": [
@@ -11509,7 +12267,7 @@
      "id": "ignition",
      "name": "점화",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "화염 공격으로 적에게 피해를 주고 불태웁니다.",
      "icon": "images/abilities/anran/ignition.webp",
      "stats": [
@@ -11700,8 +12458,8 @@
     {
      "id": "the-viper",
      "name": "바이퍼",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "반자동 소총입니다.  누르고 있으면 조준하며, 공격력과 정확도가 증가하지만 발사 속도가 감소합니다.",
      "icon": "images/abilities/ashe/the-viper.webp",
      "stats": [
@@ -12018,10 +12776,10 @@
      "image": "images/skins/ashe/tiger-huntress.webp"
     },
     {
-     "name": "Socialite {{Locked",
-     "nameEn": "Socialite {{Locked",
+     "name": "Socialite",
+     "nameEn": "Socialite",
      "rarity": "전설",
-     "image": "images/skins/ashe/socialite-locked.webp"
+     "image": "images/skins/ashe/socialite.webp"
     },
     {
      "name": "Poolside",
@@ -12387,7 +13145,7 @@
      "id": "glide",
      "name": "활공",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "점프 키를 계속 누르면 낙하 중에 활공합니다.",
      "icon": "images/abilities/echo/glide.webp",
      "stats": [
@@ -12703,7 +13461,24 @@
      "key": "좌클릭",
      "description": "3연발 무기를 발사합니다.  누르고 있으면 저격 모드로 전환해서 정확도와 유효 사거리가 증가합니다.",
      "icon": "images/abilities/emre/synthetic-burst-rifle.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "22 - 6.67 (/발); 66 - 20 (탄당)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "2.08 회/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "36"
+      },
+      {
+       "label": "재장전",
+       "value": "1.8초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte385c1bd5b0b4066/6986515b37210908b637c728/EMRE_SyntheticBurstRifle_100_LIVE_BEST_MZ.mp4",
@@ -12714,10 +13489,35 @@
      "id": "cyber-frag",
      "name": "사이버 파편 수류탄",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "튕긴 직후 폭발하는 수류탄을 던집니다.",
      "icon": "images/abilities/emre/cyber-frag.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "110 - 55 (범위 효과)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "9초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.5초 (폭발 지연)"
+      },
+      {
+       "label": "범위",
+       "value": "1.5 - 4m"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "35 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.2초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8663a3b51a3cd214/6986515af2d21830898ef938/EMRE_CyberFrag_100_LIVE_BEST_MZ.mp4",
@@ -12727,11 +13527,36 @@
     {
      "id": "override-protocol",
      "name": "오버라이드 프로토콜",
-     "type": "ability",
-     "key": "",
+     "type": "ultimate",
+     "key": "Q",
      "description": "오버라이드가 시작되어 생체 병기로 변신합니다.",
      "icon": "images/abilities/emre/override-protocol.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "45 (light round 직격); 30 - 9 (light round 범위 효과); 175 (heavy round 직격); 140 - 70 (heavy round 범위 효과)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "2.5초 (heavy round)"
+      },
+      {
+       "label": "지속시간",
+       "value": "8.8초"
+      },
+      {
+       "label": "범위",
+       "value": "1 - 2.3m (light round); 2 - 6m (heavy round)"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2750점"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "100 m/초 (light round); 70 m/초 (heavy round)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7ffea4e967314acd/6986515cfec92e74d19a7320/EMRE_OverrideProtocol_100_LIVE_BEST_MZ.mp4",
@@ -12741,11 +13566,20 @@
     {
      "id": "altered-vitals",
      "name": "생체 신호 변조",
-     "type": "ultimate",
+     "type": "passive",
      "key": "Q",
      "description": "생명력 재생 지속 능력이 더 일찍 발동하며 발동 즉시 생명력을 30 회복합니다.",
      "icon": "images/abilities/emre/altered-vitals.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "30"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초 (out-of-combat delay)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltc1ad92289ea253c9/6986515d4fae0a2bf0fb627b/EMRE_AlteredVitals_100_4K_PRHQ_LIVE_BEST_MZ.mp4",
@@ -12912,8 +13746,8 @@
     {
      "id": "widow-s-kiss",
      "name": "죽음의 입맞춤",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "전자동 돌격 소총입니다.  누르고 있으면 원거리에서 저격할 수 있습니다.",
      "icon": "images/abilities/widowmaker/widow-s-kiss.webp",
      "stats": [
@@ -13130,10 +13964,10 @@
      "image": "images/skins/widowmaker/patina.webp"
     },
     {
-     "name": "Winter‎ ‎ ‎ {{Locked",
-     "nameEn": "Winter‎ ‎ ‎ {{Locked",
+     "name": "Winter",
+     "nameEn": "Winter",
      "rarity": "영웅",
-     "image": "images/skins/widowmaker/winter-locked.webp"
+     "image": "images/skins/widowmaker/winter.webp"
     },
     {
      "name": "Electric",
@@ -13142,10 +13976,10 @@
      "image": "images/skins/widowmaker/electric.webp"
     },
     {
-     "name": "Fleur de Lis‎ ‎ ‎ {{Coins",
-     "nameEn": "Fleur de Lis‎ ‎ ‎ {{Coins",
+     "name": "Fleur de Lis 1000",
+     "nameEn": "Fleur de Lis 1000",
      "rarity": "영웅",
-     "image": "images/skins/widowmaker/fleur-de-lis-coins.webp"
+     "image": "images/skins/widowmaker/fleur-de-lis-1000.webp"
     },
     {
      "name": "Decennium",
@@ -13644,7 +14478,7 @@
      "id": "total-mayhem",
      "name": "완전 난장판",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "자신의 폭발물에는 피해를 받지 않습니다. 죽을 때 폭탄을 떨어뜨립니다.",
      "icon": "images/abilities/junkrat/total-mayhem.webp",
      "stats": [
@@ -13832,10 +14666,10 @@
      "image": "images/skins/junkrat/aviator.webp"
     },
     {
-     "name": "Fool‎ ‎ ‎ {{Coins",
-     "nameEn": "Fool‎ ‎ ‎ {{Coins",
+     "name": "Fool 1500",
+     "nameEn": "Fool 1500",
      "rarity": "전설",
-     "image": "images/skins/junkrat/fool-coins.webp"
+     "image": "images/skins/junkrat/fool-1500.webp"
     },
     {
      "name": "Jester",
@@ -14007,8 +14841,8 @@
     {
      "id": "peacekeeper",
      "name": "피스키퍼",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "강력하고 정확도 높은 리볼버입니다.  남은 총알을 빠르게 난사합니다.",
      "icon": "images/abilities/cassidy/peacekeeper.webp",
      "stats": [
@@ -14207,10 +15041,10 @@
      "image": "images/skins/cassidy/overwatch-2.webp"
     },
     {
-     "name": "Ebony {{Locked",
-     "nameEn": "Ebony {{Locked",
+     "name": "Ebony",
+     "nameEn": "Ebony",
      "rarity": "희귀",
-     "image": "images/skins/cassidy/ebony-locked.webp"
+     "image": "images/skins/cassidy/ebony.webp"
     },
     {
      "name": "Lake",
@@ -14327,10 +15161,10 @@
      "image": "images/skins/cassidy/riverboat.webp"
     },
     {
-     "name": "Mystery Man {{Locked",
-     "nameEn": "Mystery Man {{Locked",
+     "name": "Mystery Man",
+     "nameEn": "Mystery Man",
      "rarity": "전설",
-     "image": "images/skins/cassidy/mystery-man-locked.webp"
+     "image": "images/skins/cassidy/mystery-man.webp"
     },
     {
      "name": "Vigilante",
@@ -14381,10 +15215,10 @@
      "image": "images/skins/cassidy/mountain-man.webp"
     },
     {
-     "name": "Formalwear {{Locked",
-     "nameEn": "Formalwear {{Locked",
+     "name": "Formalwear",
+     "nameEn": "Formalwear",
      "rarity": "전설",
-     "image": "images/skins/cassidy/formalwear-locked.webp"
+     "image": "images/skins/cassidy/formalwear.webp"
     },
     {
      "name": "Frozen Mountaineer",
@@ -14532,8 +15366,8 @@
     {
      "id": "rivet-gun",
      "name": "대못 발사기",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "대못을 원거리에 발사합니다. 발사가 느립니다.  대못을 근거리에 발사합니다. 강력하지만 정확도가 떨어집니다.",
      "icon": "images/abilities/torbjorn/rivet-gun.webp",
      "stats": [
@@ -15765,7 +16599,7 @@
      "id": "hover-jets",
      "name": "호버 추진기",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "길게 누르면 공중에 머무릅니다. 연료가 떨어지면 천천히 낙하합니다. 연료는 지면에 있을 때만 재생됩니다.",
      "icon": "images/abilities/pharah/hover-jets.webp",
      "stats": [
@@ -16136,11 +16970,36 @@
     {
      "id": "bola-shot",
      "name": "올가미 사격",
-     "type": "weapon",
+     "type": "ultimate",
      "key": "좌클릭",
      "description": "폭발성 올가미를 발사합니다. 적중한 적을 감싸고 주위의 다른 적을 끌어옵니다.",
      "icon": "images/abilities/freja/bola-shot.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "25 (직격); 75 (지속); 100 - 60 (폭발, 적); 50 - 30 (폭발, 자신)"
+      },
+      {
+       "label": "지속시간",
+       "value": "1.4초"
+      },
+      {
+       "label": "범위",
+       "value": "2 - 5.5m (감소 시작 - 최대); 5m (pull)"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "1750점"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "70 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.64 + 0.4초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0f46a91401108ecd/67ec70cad23f495772d031d0/0319_FREJA_BolaShot_GH_01.mp4",
@@ -16151,10 +17010,15 @@
      "id": "quick-dash",
      "name": "재빠른 돌진",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "이동 중인 방향으로 벽을 넘으며 정조준을 초기화합니다.",
      "icon": "images/abilities/freja/quick-dash.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "4.5초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt25c7adba6c3c4900/67ec70f901d5d20677c7fd5b/0319_FREJA_QuickDash_GH_01.mp4",
@@ -16164,11 +17028,40 @@
     {
      "id": "take-aim",
      "name": "정조준",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "우클릭",
      "description": "속도를 늦춰 고속 폭발 화살을 조준합니다. 재빠른 돌진을 사용하면 정조준이 초기화됩니다.",
      "icon": "images/abilities/freja/take-aim.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "35 (직격); 75 - 30 (폭발, 적); 40 - 13.3 (폭발, 자신)"
+      },
+      {
+       "label": "지속시간",
+       "value": "1초 (slowdown); 0.8초 (폭발 지연)"
+      },
+      {
+       "label": "범위",
+       "value": "0.6 - 2.5m (감소 시작 - 최대)"
+      },
+      {
+       "label": "장탄수",
+       "value": "1"
+      },
+      {
+       "label": "재장전",
+       "value": "1.5초"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "125 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.192초 (scope in); 0 + 0.4초 (bolt fired); 0.112초 (scope out without shot)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt7b5ecd11efd68e4c/67ec715cd23f49622cd031d4/0319_FREJA_TakeAim_GH_01.mp4",
@@ -16178,11 +17071,16 @@
     {
      "id": "updraft",
      "name": "상승기류",
-     "type": "ultimate",
+     "type": "ability",
      "key": "Q",
      "description": "질풍을 타고 위로 솟아오릅니다.",
      "icon": "images/abilities/freja/updraft.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "10초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2bd5bb87284ba1bb/67ec719e2e61760ada49605b/0319_FREJA_Updraft_GH_01.mp4",
@@ -16493,10 +17391,19 @@
      "id": "lunge",
      "name": "이단뛰기",
      "type": "ability",
-     "key": "",
+     "key": "점프 (공중에서)",
      "description": "2번 뛰어오릅니다.",
      "icon": "images/abilities/hanzo/lunge.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "4초"
+      },
+      {
+       "label": "사거리",
+       "value": "7.85m"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf7b0ff73bee6a832/633905cf1ccd046877c0e4fd/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_HanzoLunge_WEB_16x9_1920x1080p30_H264.mp4",
@@ -16550,7 +17457,7 @@
      "id": "wall-climb",
      "name": "벽 오르기",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "벽을 향해 뛰어오르면 벽을 타고 오릅니다.",
      "icon": "images/abilities/hanzo/wall-climb.webp",
      "stats": [
@@ -16718,10 +17625,10 @@
      "image": "images/skins/hanzo/young-master.webp"
     },
     {
-     "name": "Okami {{Locked",
-     "nameEn": "Okami {{Locked",
+     "name": "Okami",
+     "nameEn": "Okami",
      "rarity": "전설",
-     "image": "images/skins/hanzo/okami-locked.webp"
+     "image": "images/skins/hanzo/okami.webp"
     },
     {
      "name": "Lone Wolf",
@@ -16940,7 +17847,7 @@
     {
      "id": "stakeout",
      "name": "잠복 수사",
-     "type": "weapon",
+     "type": "passive",
      "key": "좌클릭",
      "description": "거점을 점령 중이거나 격돌 중인 적이 드러납니다.",
      "icon": "images/abilities/hudson/stakeout.webp",
@@ -16954,11 +17861,28 @@
     {
      "id": "interrogator",
      "name": "심문관",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "네 발의 탄환을 동시에 발사하는 권총입니다.",
      "icon": "images/abilities/hudson/interrogator.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "68 (일제 사격당); 35 (center shot); 11 (per 바깥쪽 shot)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "2.33 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "10"
+      },
+      {
+       "label": "재장전",
+       "value": "1.5초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt430df9100a11d283/6b10bd12018bdf13edec5519/CLUEWEB_1P_Interrogator_01.mp4",
@@ -16968,11 +17892,28 @@
     {
      "id": "weatherproof",
      "name": "전천후 우산",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "파괴할 수 없는 우산을 펼쳐 적을 밀쳐내고 피해를 막아냅니다.",
      "icon": "images/abilities/hudson/weatherproof.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "10"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "8초"
+      },
+      {
+       "label": "지속시간",
+       "value": "2초"
+      },
+      {
+       "label": "사거리",
+       "value": "6m"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4f461efb03b57d54/6b10bd33c0659c22d44cf249/CLUEWEB_1P_WeatherProof_03.mp4",
@@ -16983,10 +17924,27 @@
      "id": "roughhouse",
      "name": "주먹다짐",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "앞으로 짧게 돌진해 적을 타격하고 둔화시킵니다.",
      "icon": "images/abilities/hudson/roughhouse.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "40 (처음 hit); 20(지속)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "6초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.75초 (immobilize); 2초 (effect)"
+      },
+      {
+       "label": "사거리",
+       "value": "3.5m"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9235b156349a712c/6b10bd61018bdf62a5ec5521/CLUEWEB_1P_Roughhouse_Punch_vsReaper_DoTKill_KG_V1.mp4",
@@ -16997,10 +17955,27 @@
      "id": "high-line",
      "name": "고공 이동",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "지형에 달라붙는 갈고리 손을 발사해 전방으로 날아갑니다.",
      "icon": "images/abilities/hudson/high-line.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "6초"
+      },
+      {
+       "label": "지속시간",
+       "value": "3초"
+      },
+      {
+       "label": "사거리",
+       "value": "22m"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+50 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9aa17530c41228a5/6b10bdd74d7d167a6e0a9cca/CLUEWEB_1P_HighLine_GrapplingHook_vsRamattra_HallwaySwing_KG_V1.mp4",
@@ -17014,7 +17989,36 @@
      "key": "Q",
      "description": "적을 어둠 속에 빠뜨려 시야를 제한하는 폭발탄을 발사합니다. 허드슨의 공격 속도와 이동 속도가 증가합니다.",
      "icon": "images/abilities/hudson/lights-out.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "50"
+      },
+      {
+       "label": "지속시간",
+       "value": "7.7초"
+      },
+      {
+       "label": "범위",
+       "value": "12m (폭발); 10m (view distance)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "+30% (자신)"
+      },
+      {
+       "label": "재장전",
+       "value": "+50% (자신)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "50% (Self)"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "35 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt885218071d62722f/6b10be108a374a48a96c3430/CLUEWEB_1P_LightsOut_Ultimate_vsRamMoiraVamp_WithUI_KG_V1.mp4",
@@ -17111,7 +18115,24 @@
      "key": "좌클릭",
      "description": "아군은 치유하고 적에게는 피해를 주는 중거리 무기입니다.  주입: 대형 관통 폭발파를 발사합니다.",
      "icon": "images/abilities/doctrine/eternal-scepter.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "60 - 18 (기본); 80 - 24 (infused)"
+      },
+      {
+       "label": "치유량",
+       "value": "55 - 17 (기본); 110 - 33 (infused)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1.54 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "18"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd50b42a15181ea63/6abad5532c05800fce27414c/Ability_01_PrimaryFire_AndInfusedPrimary_1P_InfuseAndHealthBarUI_KG_01.mp4",
@@ -17121,11 +18142,16 @@
     {
      "id": "infuse",
      "name": "주입",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "다음 기술에 강력한 효과를 추가합니다.",
      "icon": "images/abilities/doctrine/infuse.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "9 sec"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9be939c44d57142a/6abad55132e602c8b7c0e01c/Ability_02_Infuse_1P_InfuseUI_KG_01.mp4",
@@ -17139,7 +18165,32 @@
      "key": "",
      "description": "아군에게 드론을 배치해 공격 속도를 증가시키고 치유합니다.  주입: 자신에게도 드론을 배치합니다.",
      "icon": "images/abilities/doctrine/invigorating-drones.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "100 (지속)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "14 sec"
+      },
+      {
+       "label": "지속시간",
+       "value": "5 sec"
+      },
+      {
+       "label": "사거리",
+       "value": "30m (cast)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "+30% Attack Speed (ally)"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "80 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb1d2d61d8dc2f2be/6abad5542c0580dd56274150/Ability_03_InvigoratingDrones_AndInfusedDrones_1P_InfuseAndTeamHealUI_KG_01.mp4",
@@ -17153,7 +18204,16 @@
      "key": "",
      "description": "수평으로 돌진합니다. 받는 피해가 감소합니다.  주입: 자유롭게 비행합니다.",
      "icon": "images/abilities/doctrine/shrouded-momentum.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "8 sec"
+      },
+      {
+       "label": "지속시간",
+       "value": "1.5sec"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbd987e855ee31458/6abad5543f72c3750827f952/Ability_04_ShroudedMomentum_AndInfusedDashFlight_1P_InfuseUI_KG_01.mp4",
@@ -17167,7 +18227,36 @@
      "key": "Q",
      "description": "드론 무리를 날려 적의 최대 생명력을 감소시키고, 아군에게는 추가 생명력을 부여합니다.",
      "icon": "images/abilities/doctrine/deliverance.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "5 (per drone)"
+      },
+      {
+       "label": "치유량",
+       "value": "5 (per drone)"
+      },
+      {
+       "label": "지속시간",
+       "value": "6 sec (swarm); 6 sec (overhealth & debuff); 5 sec (overhealth & debuff decay)"
+      },
+      {
+       "label": "범위",
+       "value": "10m"
+      },
+      {
+       "label": "사거리",
+       "value": "10m (cast)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "5 drones/sec"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "3025"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0ae0caabe54e31e0/6abae53232e60238f0c0e040/Ultimate_Deliverance_1P_HealthBarUI_KG_01.mp4",
@@ -17273,8 +18362,8 @@
     {
      "id": "healing-blossom",
      "name": "치유의 꽃",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "누르고 있으면 치유 에너지를 모읍니다. 떼면 대상 아군을 치유합니다. 사용하지 않으면 느린 속도로 자동 충전됩니다.",
      "icon": "images/abilities/lifeweaver/healing-blossom.webp",
      "stats": [
@@ -17980,7 +19069,7 @@
      "id": "wall-ride",
      "name": "벽 타기",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "벽으로 뛰어오르면 벽을 타고 이동합니다.",
      "icon": "images/abilities/lucio/wall-ride.webp",
      "stats": [
@@ -18242,10 +19331,10 @@
      "image": "images/skins/lucio/striker.webp"
     },
     {
-     "name": "Tropical {{Locked",
-     "nameEn": "Tropical {{Locked",
+     "name": "Tropical",
+     "nameEn": "Tropical",
      "rarity": "전설",
-     "image": "images/skins/lucio/tropical-locked.webp"
+     "image": "images/skins/lucio/tropical.webp"
     },
     {
      "name": "Satyr",
@@ -18387,7 +19476,7 @@
     {
      "id": "caduceus-staff",
      "name": "카두세우스 지팡이",
-     "type": "ability",
+     "type": "weapon",
      "key": "좌클릭",
      "description": "누르고 있으면 아군을 치유합니다.  누르고 있으면 아군의 공격력을 증가시킵니다.",
      "icon": "images/abilities/mercy/caduceus-staff.webp",
@@ -18500,7 +19589,7 @@
      "id": "angelic-descent",
      "name": "천사 강림",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "매우 천천히 낙하합니다.",
      "icon": "images/abilities/mercy/angelic-descent.webp",
      "stats": [
@@ -18731,8 +19820,8 @@
      "image": "images/skins/mercy/sigr-n.webp"
     },
     {
-     "name": "Valkyrie‎",
-     "nameEn": "Valkyrie‎",
+     "name": "Valkyrie",
+     "nameEn": "Valkyrie",
      "rarity": "전설",
      "image": "images/skins/mercy/valkyrie.webp"
     },
@@ -19110,8 +20199,8 @@
     {
      "id": "biotic-grasp",
      "name": "생체 손아귀",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "전방의 모든 아군을 치유합니다. 생체 에너지를 소모합니다.  원거리에 광선을 발사합니다. 피해를 주면 자신을 치유하며, 생체 에너지를 채웁니다.",
      "icon": "images/abilities/moira/biotic-grasp.webp",
      "stats": [
@@ -19352,10 +20441,10 @@
      "image": "images/skins/moira/ornate.webp"
     },
     {
-     "name": "Pale‎ ‎ ‎ {{Locked",
-     "nameEn": "Pale‎ ‎ ‎ {{Locked",
+     "name": "Pale",
+     "nameEn": "Pale",
      "rarity": "영웅",
-     "image": "images/skins/moira/pale-locked.webp"
+     "image": "images/skins/moira/pale.webp"
     },
     {
      "name": "Éireannach",
@@ -19596,7 +20685,40 @@
      "key": "좌클릭",
      "description": "튕기면서 적에게 피해를 주는 투사체입니다.",
      "icon": "images/abilities/mizuki/spirit-glaive.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "30 (기본); 30 (합계 지속 피해)"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.5초 (지속 피해)"
+      },
+      {
+       "label": "사거리",
+       "value": "30m"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1.43 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "15"
+      },
+      {
+       "label": "재장전",
+       "value": "1.5초"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "60 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.025초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt35990bba02708828/698651b9f2d21813ca8ef944/Mizuki_SpiritGlaive_100_4K_PRHQ_LIVE_BEST_MZ.mp4",
@@ -19606,11 +20728,36 @@
     {
      "id": "healing-kasa",
      "name": "치유의 삿갓",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "모자를 던져 아군 사이에 튕기고 치유합니다.",
      "icon": "images/abilities/mizuki/healing-kasa.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "90 (1st bounce); 70 (2nd bounce); 50 (3rd bounce); 30 (자신)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "6초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.25초 (heal 지속 지속시간)"
+      },
+      {
+       "label": "사거리",
+       "value": "30m (처음 투척); 12m (bounce range from target)"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "40 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.27 + 0.26초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt27f43ded94f61e59/698651b7efc72dce2313760e/Mizuki_HealingKasa_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -19621,10 +20768,35 @@
      "id": "binding-chain",
      "name": "속박 사슬",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "사슬을 적에게 발사해 움직임을 방해합니다.",
      "icon": "images/abilities/mizuki/binding-chain.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "50"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "12초"
+      },
+      {
+       "label": "지속시간",
+       "value": "1.6초 (hinder, non-tanks); 1.2초 (hinder, tanks)"
+      },
+      {
+       "label": "사거리",
+       "value": "20m"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "60 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.24 + 0.43초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1a778629c5c4d679/698651b6f50df364a8469617/Mizuki_BindingChain_100_4K_PRHQ_LIVE_BEST_MZ.mp4",
@@ -19635,10 +20807,27 @@
      "id": "katashiro-return",
      "name": "종이 인형 분신술",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "앞으로 도약해 이동 속도가 증가합니다. 재사용하면 순간이동하여 돌아옵니다.",
      "icon": "images/abilities/mizuki/katashiro-return.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "12초"
+      },
+      {
+       "label": "지속시간",
+       "value": "5.5초 (paper doll); 0.25초 (무적); 0.17초 (leap)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+30% (during); +800% (leap)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.19초 (처음); 0 + 0.34초 (reactivation)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0c819a826d336706/698651b9a3d43b98aa1f6e55/Mizuki_KatashiroReturn_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -19648,11 +20837,28 @@
     {
      "id": "kekkai-sanctuary",
      "name": "결계 성역",
-     "type": "ability",
-     "key": "",
+     "type": "ultimate",
+     "key": "Q",
      "description": "내부에 있는 아군을 치유하고 결계를 통과하는 적 투사체를 흡수하는 성역을 만듭니다.",
      "icon": "images/abilities/mizuki/kekkai-sanctuary.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "100 (instant); 초당 40"
+      },
+      {
+       "label": "지속시간",
+       "value": "6초; 0.3초 (linger)"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "3100점"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.83초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt51f3ba9a72f9dda6/698651bafec92eda199a732c/Mizuki_KekkaiSanctuary_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -19662,11 +20868,24 @@
     {
      "id": "remedy-aura",
      "name": "회복 오라",
-     "type": "ultimate",
+     "type": "passive",
      "key": "Q",
      "description": "주위 아군을 치유합니다. 다른 대상에 피해를 주거나 치유하면 오라가 더 강해집니다.",
      "icon": "images/abilities/mizuki/remedy-aura.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "14 - 초당 3.5 (자신); 20 - 초당 5 (아군)"
+      },
+      {
+       "label": "지속시간",
+       "value": "1.75초 (aura decay delay)"
+      },
+      {
+       "label": "사거리",
+       "value": "12m"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt52f22025c5a7d4b0/698651baa3d43b559b1f6e59/Mizuki_RemedyAura_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -19833,8 +21052,8 @@
     {
      "id": "biotic-launcher",
      "name": "생체탄 발사기",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "3연발 총을 발사합니다.  폭발 범위 근처의 모든 아군을 치유하는 투사체를 발사합니다.",
      "icon": "images/abilities/baptiste/biotic-launcher.webp",
      "stats": [
@@ -19974,7 +21193,7 @@
      "id": "exo-boots",
      "name": "외골격 전투화",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "웅크리기를 길게 누르면 더 높이 점프합니다.",
      "icon": "images/abilities/baptiste/exo-boots.webp",
      "stats": [
@@ -20166,10 +21385,10 @@
      "image": "images/skins/baptiste/talon.webp"
     },
     {
-     "name": "Funky {{Locked",
-     "nameEn": "Funky {{Locked",
+     "name": "Funky",
+     "nameEn": "Funky",
      "rarity": "전설",
-     "image": "images/skins/baptiste/funky-locked.webp"
+     "image": "images/skins/baptiste/funky.webp"
     },
     {
      "name": "Arctic Ops",
@@ -20190,10 +21409,10 @@
      "image": "images/skins/baptiste/snowboarder.webp"
     },
     {
-     "name": "Formalwear {{Locked",
-     "nameEn": "Formalwear {{Locked",
+     "name": "Formalwear",
+     "nameEn": "Formalwear",
      "rarity": "전설",
-     "image": "images/skins/baptiste/formalwear-locked.webp"
+     "image": "images/skins/baptiste/formalwear.webp"
     },
     {
      "name": "Scorpion",
@@ -20273,7 +21492,28 @@
      "key": "좌클릭",
      "description": "사거리가 긴 근접 무기입니다.",
      "icon": "images/abilities/brigitte/rocket-flail.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "45"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.2초 (판정 유지)"
+      },
+      {
+       "label": "사거리",
+       "value": "6m"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1 휘두르기 per 0.6초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.22 + 0.18초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt060fa3c1944738ff/6333c831425ea374105b609f/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteRocketFail_WEB_16x9_1920x1080p30_H264.mp4",
@@ -20284,10 +21524,35 @@
      "id": "repair-pack",
      "name": "수리 팩",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "짧은 시간 동안 아군을 치유합니다.",
      "icon": "images/abilities/brigitte/repair-pack.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "25 (즉시); 100 2초 (지속)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "6초"
+      },
+      {
+       "label": "지속시간",
+       "value": "2초"
+      },
+      {
+       "label": "사거리",
+       "value": "25m"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "45 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.26초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5b35fc5856a41b59/6333c8313922a2677fc88c38/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteRepairPack_WEB_16x9_1920x1080p30_H264.mp4",
@@ -20298,10 +21563,35 @@
      "id": "whip-shot",
      "name": "도리깨 투척",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "전방으로 도리깨를 늘려 적을 밀쳐냅니다.",
      "icon": "images/abilities/brigitte/whip-shot.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "70"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "4초"
+      },
+      {
+       "label": "지속시간",
+       "value": "최대 0.43초 (travel time)"
+      },
+      {
+       "label": "사거리",
+       "value": "20m"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "80 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.19 + 0.18초 (< 6m); 0.19 + 0.3초 (≥ 6m)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdbbb68302836697b/6333c831f87c00687e8ef176/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteWhipShot_WEB_16x9_1920x1080p30_H264.mp4",
@@ -20311,11 +21601,16 @@
     {
      "id": "barrier-shield",
      "name": "방벽 방패",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "를 누르고 있으면 전방에 에너지 방벽을 전개합니다.",
      "icon": "images/abilities/brigitte/barrier-shield.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "5초;;파괴"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfb9e05630de99dbe/6333c8318537f87bfbcdc33c/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteBarrierShield_WEB_16x9_1920x1080p30_H264.mp4",
@@ -20326,10 +21621,39 @@
      "id": "shield-bash",
      "name": "방패 밀쳐내기",
      "type": "ability",
-     "key": "",
+     "key": "좌클릭",
      "description": "방벽 방패를 들고 있을 때 사용할 수 있습니다. 전방으로 짧게 돌진하여 적을 밀쳐냅니다.",
      "icon": "images/abilities/brigitte/shield-bash.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "70"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "5초"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.3초"
+      },
+      {
+       "label": "범위",
+       "value": "1.4m (hitbox)"
+      },
+      {
+       "label": "사거리",
+       "value": "8.5m (dash)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+400%"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.02 + 0.43초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt996643d4bdf5b792/6333c831399a07678557c0a7/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteShieldBash_WEB_16x9_1920x1080p30_H264.mp4",
@@ -20339,11 +21663,32 @@
     {
      "id": "rally",
      "name": "집결",
-     "type": "ability",
-     "key": "",
+     "type": "ultimate",
+     "key": "Q",
      "description": "방어력이 증가하고, 방벽 방패가 강화되며 주위 아군에게 추가 생명력을 제공합니다.",
      "icon": "images/abilities/brigitte/rally.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "지속시간",
+       "value": "10초 (Rally); 30초 (overhealth); 0.75초 (Shield Bash 기절)"
+      },
+      {
+       "label": "범위",
+       "value": "8m"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2700점"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+15% (자신)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.7초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte03bc4623339406a/643079a40a35fd6e61e9c39a/Brig_Reworked_Ult.mp4",
@@ -20353,11 +21698,24 @@
     {
      "id": "inspire",
      "name": "격려",
-     "type": "ultimate",
+     "type": "passive",
      "key": "Q",
      "description": "적에게 도리깨를 적중시키면 주위 아군을 치유합니다.",
      "icon": "images/abilities/brigitte/inspire.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "15(instant); 초당 11.25"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초"
+      },
+      {
+       "label": "범위",
+       "value": "20m"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt50c1e85c6e9e3ee1/6333c8311ccd046877c0e435/OVERWATCH_WEBSITE_CHARACTER_CAPTURE_BrigitteInspire_WEB_16x9_1920x1080p30_H264.mp4",
@@ -20747,11 +22105,32 @@
     {
      "id": "hotfix",
      "name": "긴급 패치",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "아군을 일정 생명력만큼 지속 치유합니다. 생명력 팩과 대부분의 적 배치 가능 물체를 자유롭게 해킹할 수도 있습니다.",
      "icon": "images/abilities/sombra/hotfix.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "65 (instant); 초당 30 (지속); 175 (capacity)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "8초 (아군); 6초 (health packs & deployables)"
+      },
+      {
+       "label": "지속시간",
+       "value": "10초 (최대 치유, 아군); 30초 (health packs); 10초 (disable, objects); 3초 (disable, B.O.B.)"
+      },
+      {
+       "label": "사거리",
+       "value": "17m"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.5 + 0.4초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt231cdfdbb7226d7f/6abad59455641d73e6f35912/260917_Sombra_HeroRework_Broll_WEB_Hotfix_01.mp4",
@@ -20762,10 +22141,39 @@
      "id": "cyberspace",
      "name": "사이버 스페이스",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "충돌 시 폭발하여 적을 약화시키고 아군을 치유하는 구역을 생성하는 투사체를 발사합니다.",
      "icon": "images/abilities/sombra/cyberspace.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "20 (폭발); 초당 25 (zone)"
+      },
+      {
+       "label": "치유량",
+       "value": "40 (폭발); 초당 30 (zone)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "13초"
+      },
+      {
+       "label": "지속시간",
+       "value": "3초 (zone); 0.25초(enemies lingering debuff); 0.75초 (아군 lingering buff)"
+      },
+      {
+       "label": "범위",
+       "value": "5m"
+      },
+      {
+       "label": "사거리",
+       "value": "30m"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "50 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt66cccd8c1662b0ba/6abad59355641d61d6f3590e/260917_Sombra_HeroRework_Broll_WEB_Cyberspace_01.mp4",
@@ -21113,10 +22521,10 @@
      "image": "images/skins/sombra/marioneta.webp"
     },
     {
-     "name": "Gilded Hunter {{Credits",
-     "nameEn": "Gilded Hunter {{Credits",
+     "name": "Gilded Hunter 3000",
+     "nameEn": "Gilded Hunter 3000",
      "rarity": "전설",
-     "image": "images/skins/sombra/gilded-hunter-credits.webp"
+     "image": "images/skins/sombra/gilded-hunter-3000.webp"
     },
     {
      "name": "Antifragile Slay Star",
@@ -21234,8 +22642,8 @@
     {
      "id": "biotic-rifle",
      "name": "생체 소총",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "아군은 치유하고 적에게는 피해를 주는 원거리 소총입니다.  누르고 있으면 저격 모드로 전환합니다.",
      "icon": "images/abilities/ana/biotic-rifle.webp",
      "stats": [
@@ -21832,7 +23240,32 @@
      "key": "좌클릭",
      "description": "피해를 주는 물의 구슬을 발사합니다. 누르고 있으면 궤적을 바꾸고 폭발력을 강화할 수 있습니다.",
      "icon": "images/abilities/wuyang/xuanwu-staff.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "10 (직격 bonus, uncharged); 20 (폭발, uncharged); 40 (직격 bonus, charged); 60 (폭발, charged)"
+      },
+      {
+       "label": "지속시간",
+       "value": "0.3초 (충전 시간); 2.5초 (최대 control time)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "3 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "20"
+      },
+      {
+       "label": "재장전",
+       "value": "1.5초"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "25 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blteb86b4ffe73dfa28/689bab34a317900111445b2f/OVR19757_Aqua_Web_Ability_Page_HRZ_60_XuanwuStaff_MASTER.mp4",
@@ -21842,11 +23275,24 @@
     {
      "id": "restorative-stream",
      "name": "회복의 물결",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "아군에게 지속되는 치유의 물결을 부여합니다. 대상을 계속 누르고 있으면 자원을 소모해 치유 속도가 증가합니다.",
      "icon": "images/abilities/wuyang/restorative-stream.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "(passive); 초당 55 (bonus manual 치유)"
+      },
+      {
+       "label": "지속시간",
+       "value": "3초 (LoS timeout, passive); 1초 (LoS timeout, manual); 2초 (recharge delay)"
+      },
+      {
+       "label": "사거리",
+       "value": "20m"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1fb804728ee30ab1/689babc8ad861a7bf77201c7/OVR19757_Aqua_Web_Ability_Page_HRZ_60_RestorativeStream_MASTER.mp4",
@@ -21857,10 +23303,27 @@
      "id": "rushing-torrent",
      "name": "격류",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "물에 올라타 더 빨리 이동하고 더 높이 점프합니다.",
      "icon": "images/abilities/wuyang/rushing-torrent.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "8초"
+      },
+      {
+       "label": "지속시간",
+       "value": "3.5초"
+      },
+      {
+       "label": "사거리",
+       "value": "3.7m (vertical)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+40%"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt093193c24c2415d7/689bac65eed2556ef3bb4513/OVR19757_Aqua_Web_Ability_Page_HRZ_60_RushingTorrent_MASTER.mp4",
@@ -21870,11 +23333,44 @@
     {
      "id": "tidal-blast",
      "name": "해일 폭발",
-     "type": "ability",
-     "key": "",
+     "type": "ultimate",
+     "key": "Q",
      "description": "짧은 시간 후 폭발하는 물로 자신 또는 아군을 보호합니다. 폭발은 적을 넘어뜨리고 보호 대상에게 강력한 치유 효과를 제공합니다.",
      "icon": "images/abilities/wuyang/tidal-blast.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "100"
+      },
+      {
+       "label": "치유량",
+       "value": "250"
+      },
+      {
+       "label": "지속시간",
+       "value": "3.5초 (폭발 지연); 1.5초 (넘어뜨림)"
+      },
+      {
+       "label": "범위",
+       "value": "7.5m"
+      },
+      {
+       "label": "사거리",
+       "value": "35m"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2800점"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+50% (first 3초); +20% (remaining 0.5초)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.5초 (ally); 0.6 + 0.56초 (자신)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3f0fbf7682c292e1/689bb33184578d6c72f5f29e/OVR19757_Aqua_Web_Ability_Page_HRZ_60_TidalBlast_MASTER.mp4",
@@ -21884,11 +23380,40 @@
     {
      "id": "guardian-wave",
      "name": "수호의 파도",
-     "type": "ultimate",
+     "type": "ability",
      "key": "Q",
      "description": "전방으로 물결을 보내 아군이 받는 치유량을 증가시키고 적을 밀쳐냅니다.",
      "icon": "images/abilities/wuyang/guardian-wave.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "80 - 40"
+      },
+      {
+       "label": "치유량",
+       "value": "80"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "14초"
+      },
+      {
+       "label": "지속시간",
+       "value": "3초 (치유 amplification)"
+      },
+      {
+       "label": "사거리",
+       "value": "30m"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "30 m/초"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.4 + 0.4초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte2b0f818a7e25979/689bb51d84578d06e7f5f2a2/OVR19757_Aqua_Web_Ability_Page_HRZ_60_GuardianWave_MASTER.mp4",
@@ -22109,8 +23634,8 @@
     {
      "id": "solar-rifle",
      "name": "태양 소총",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "장거리 자동 충전 소총입니다.  태양 에너지를 소모하는 중거리 치유 광선입니다.",
      "icon": "images/abilities/illari/solar-rifle.webp",
      "stats": [
@@ -22519,7 +24044,36 @@
      "key": "좌클릭",
      "description": "아군은 치유하고 적에게는 피해를 주는 중거리 투사체 산탄도입니다.",
      "icon": "images/abilities/jetpack-cat/biotic-pawjectiles.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "24 (일제 사격당); 8 (중앙 펠릿); 4 (per paw pellet)"
+      },
+      {
+       "label": "치유량",
+       "value": "24 (일제 사격당)"
+      },
+      {
+       "label": "사거리",
+       "value": "40m"
+      },
+      {
+       "label": "공격 속도",
+       "value": "4.48 회/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "24"
+      },
+      {
+       "label": "재장전",
+       "value": "1.25초"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "60 m/초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt8b732af1b7f88a6b/6986518ef2d218747e8ef940/JCAT_Paws_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -22529,11 +24083,20 @@
     {
      "id": "frenetic-flight",
      "name": "정신 없는 비행",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "이동 방향을 향해 가속합니다. 다른 플레이어를 운반하는 동안에는 연료 회복 속도가 느려집니다.",
      "icon": "images/abilities/jetpack-cat/frenetic-flight.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "지속시간",
+       "value": "0.75초 (regen delay)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+230.1% (최대)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf1a098f0fe04f474/6986518dad4e7ecc6abe3eca/JCAT_FreneticFlight_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -22544,10 +24107,27 @@
      "id": "lifeline",
      "name": "생명줄",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "운송 모드로 전환해 아군을 견인할 수 있습니다. 이동 속도가 증가하고 아군을 치유합니다.",
      "icon": "images/abilities/jetpack-cat/lifeline.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "초당 25 (ally)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "2초"
+      },
+      {
+       "label": "범위",
+       "value": "4m (tether length)"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+30%"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt174410cd4dac00e9/6986518fe36e6633b9c1a714/JCAT_Lifeline_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -22558,10 +24138,31 @@
      "id": "purr",
      "name": "골골대기",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "시간이 지날수록 빈도가 증가하는 파동 광역 치유입니다. 발동할 때 주위 적을 밀쳐냅니다.",
      "icon": "images/abilities/jetpack-cat/purr.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "30"
+      },
+      {
+       "label": "치유량",
+       "value": "30 (per pulse, 아군); 18 (per pulse, 자신)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "12초"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초 (합계); 0.95초 (치유 pulse rate)"
+      },
+      {
+       "label": "사거리",
+       "value": "10m (치유 and damage)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt256e09e7ee5729c6/6986518eefc72d8816137606/JCAT_Purr_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -22575,7 +24176,32 @@
      "key": "Q",
      "description": "지면으로 뛰어들어 적을 쓰러뜨리고 가장 가까운 적 하나를 속박합니다.",
      "icon": "images/abilities/jetpack-cat/catnapper.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "25"
+      },
+      {
+       "label": "치유량",
+       "value": "초당 30 (자신)"
+      },
+      {
+       "label": "지속시간",
+       "value": "1.5초 (기절); 4초 (최대 ultimate 지속시간)"
+      },
+      {
+       "label": "범위",
+       "value": "6m"
+      },
+      {
+       "label": "사거리",
+       "value": "25m"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2400점"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5d61cf024d5f964a/6986518f4b9b354f354c77bb/JCAT_Pounce_100_4K_PRHQ_LIVE_1_MZ.mp4",
@@ -22730,8 +24356,8 @@
     {
      "id": "orb-of-destruction",
      "name": "파괴의 구슬",
-     "type": "ability",
-     "key": "",
+     "type": "weapon",
+     "key": "좌클릭",
      "description": "에너지 투사체를 던집니다.  누르고 있다가 떼면 더 많은 투사체를 던집니다.",
      "icon": "images/abilities/zenyatta/orb-of-destruction.webp",
      "stats": [
@@ -22859,7 +24485,7 @@
      "id": "snap-kick",
      "name": "밀어차기",
      "type": "passive",
-     "key": "",
+     "key": "패시브",
      "description": "빠른 근접 공격의 공격력이 50% 증가하고, 뒤로 밀쳐내는 효과가 대폭 증가합니다.",
      "icon": "images/abilities/zenyatta/snap-kick.webp",
      "stats": [
@@ -23105,10 +24731,10 @@
      "image": "images/skins/zenyatta/nutcracker.webp"
     },
     {
-     "name": "Toybot‎ ‎ ‎ {{Locked",
-     "nameEn": "Toybot‎ ‎ ‎ {{Locked",
+     "name": "Toybot",
+     "nameEn": "Toybot",
      "rarity": "전설",
-     "image": "images/skins/zenyatta/toybot-locked.webp"
+     "image": "images/skins/zenyatta/toybot.webp"
     },
     {
      "name": "Clockwork",
@@ -23254,7 +24880,28 @@
      "key": "좌클릭",
      "description": "아군은 치유하고 적에게는 피해를 주는 점사 무기입니다.",
      "icon": "images/abilities/juno/mediblaster.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "7.5 - 2.25 (탄당); 90 - 27 (per burst)"
+      },
+      {
+       "label": "치유량",
+       "value": "6 - 1.8 (탄당); 72 - 21.6 (per burst)"
+      },
+      {
+       "label": "공격 속도",
+       "value": "1.29 발/초"
+      },
+      {
+       "label": "장탄수",
+       "value": "180"
+      },
+      {
+       "label": "재장전",
+       "value": "1.5초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfce97035c980a93c/668d8123b4b9eb25c0f7c5f8/0627_JUNOWeb_PrimaryFire_1P_GH_01.mp4",
@@ -23264,11 +24911,40 @@
     {
      "id": "pulsar-torpedoes",
      "name": "펄사 어뢰",
-     "type": "ability",
-     "key": "",
+     "type": "secondary",
+     "key": "우클릭",
      "description": "키로 대상을 포착한 뒤 보조 발사 키로 유도 투사체를 발사하여 아군은 일정 시간 동안 치유하고 적에게는 피해를 줍니다.",
      "icon": "images/abilities/juno/pulsar-torpedoes.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "피해량",
+       "value": "85"
+      },
+      {
+       "label": "치유량",
+       "value": "85 (직격); 50 (지속)"
+      },
+      {
+       "label": "재사용 대기시간",
+       "value": "10초;;lock on::2초;;no lock on"
+      },
+      {
+       "label": "지속시간",
+       "value": "2.5초 (HoT); 0.5 - 1초 (lock-on); 0.38 - 4초 (조준)"
+      },
+      {
+       "label": "사거리",
+       "value": "40m (조준)"
+      },
+      {
+       "label": "투사체 속도",
+       "value": "7 m/초 (enemies); 24 m/초 (아군)"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0 + 0.3초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd13dda36a3612bd5/66a2cdd2b68e88a355f7e04b/0627_JUNOWeb_PulsarTorpedoes_1P_GH_02.mp4",
@@ -23278,11 +24954,36 @@
     {
      "id": "orbital-ray",
      "name": "궤도 광선",
-     "type": "ability",
-     "key": "",
+     "type": "ultimate",
+     "key": "Q",
      "description": "전방으로 움직이는 광선을 호출해 아군을 치유하고 공격력을 증가시킵니다.",
      "icon": "images/abilities/juno/orbital-ray.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "치유량",
+       "value": "초당 85"
+      },
+      {
+       "label": "지속시간",
+       "value": "8초"
+      },
+      {
+       "label": "범위",
+       "value": "8m"
+      },
+      {
+       "label": "사거리",
+       "value": "20m"
+      },
+      {
+       "label": "궁극기 충전",
+       "value": "2900점"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.5 + 0.3초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt82c2c5bbd8f05398/668d833f2cc7b07365135413/0627_JUNOWeb_Ultimate_1P_GH_01.mp4",
@@ -23293,10 +24994,35 @@
      "id": "hyper-ring",
      "name": "하이퍼 링",
      "type": "ability",
-     "key": "",
+     "key": "E",
      "description": "통과하는 아군의 이동 속도를 증가시키는 고리를 배치합니다.",
      "icon": "images/abilities/juno/hyper-ring.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "14초"
+      },
+      {
+       "label": "지속시간",
+       "value": "6초 (ring); 3초 (speed boost)"
+      },
+      {
+       "label": "범위",
+       "value": "4m"
+      },
+      {
+       "label": "사거리",
+       "value": "17.5m"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+50%"
+      },
+      {
+       "label": "시전 시간",
+       "value": "0.24 + 0.3초"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf0d1d0aafe65454f/668d83bee6bd3b3943df25ff/0627_JUNOWeb_HyperRing_1P_GH_01.mp4",
@@ -23307,10 +25033,23 @@
      "id": "glide-boost",
      "name": "글라이드 부스터",
      "type": "ability",
-     "key": "",
+     "key": "Shift",
      "description": "수평으로 미끄러지듯 빠르게 이동합니다.",
      "icon": "images/abilities/juno/glide-boost.webp",
-     "stats": [],
+     "stats": [
+      {
+       "label": "재사용 대기시간",
+       "value": "6초"
+      },
+      {
+       "label": "지속시간",
+       "value": "4초"
+      },
+      {
+       "label": "이동 속도",
+       "value": "+247% (처음); +40% (lingering)"
+      }
+     ],
      "tip": "",
      "changedAt": null,
      "video": "https://blz-contentstack-assets.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt52e0e82349609097/668d84522cc7b0fd58135417/0627_JUNOWeb_GlideBoost_1P_GH_01.mp4",
@@ -23320,7 +25059,7 @@
     {
      "id": "martian-overboots",
      "name": "화성식 오버부츠",
-     "type": "ultimate",
+     "type": "passive",
      "key": "Q",
      "description": "공중에서 스페이스 바 키를 누르면 2단 점프를 하고, 스페이스 바 키를 길게 누르면 천천히 하강합니다.",
      "icon": "images/abilities/juno/martian-overboots.webp",
