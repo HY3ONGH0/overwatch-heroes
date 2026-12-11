@@ -84,6 +84,8 @@
  ],
  "heroes": [
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/D.Mon/Cosmetics",
    "id": "dmon",
    "name": "D.Mon",
    "nameEn": "D.Mon",
@@ -291,6 +293,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/dva/emote.webm",
+     "poster": "images/animations/dva/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/dva/intro.webm",
+     "poster": "images/animations/dva/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/D.Va/Cosmetics",
    "id": "dva",
    "name": "D.Va",
    "nameEn": "D.Va",
@@ -957,6 +974,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Domina/Cosmetics",
    "id": "domina",
    "name": "도미나",
    "nameEn": "Domina",
@@ -1262,6 +1281,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/doomfist/emote.webm",
+     "poster": "images/animations/doomfist/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/doomfist/intro.webm",
+     "poster": "images/animations/doomfist/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Doomfist/Cosmetics",
    "id": "doomfist",
    "name": "둠피스트",
    "nameEn": "Doomfist",
@@ -1654,6 +1688,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/ramattra/emote.webm",
+     "poster": "images/animations/ramattra/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/ramattra/intro.webm",
+     "poster": "images/animations/ramattra/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Ramattra/Cosmetics",
    "id": "ramattra",
    "name": "라마트라",
    "nameEn": "Ramattra",
@@ -2044,6 +2093,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/reinhardt/emote.webm",
+     "poster": "images/animations/reinhardt/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/reinhardt/intro.webm",
+     "poster": "images/animations/reinhardt/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Reinhardt/Cosmetics",
    "id": "reinhardt",
    "name": "라인하르트",
    "nameEn": "Reinhardt",
@@ -2611,6 +2675,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/wrecking-ball/emote.webm",
+     "poster": "images/animations/wrecking-ball/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/wrecking-ball/intro.webm",
+     "poster": "images/animations/wrecking-ball/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Wrecking_Ball/Cosmetics",
    "id": "wrecking-ball",
    "name": "레킹볼",
    "nameEn": "Wrecking Ball",
@@ -3073,6 +3152,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/roadhog/emote.webm",
+     "poster": "images/animations/roadhog/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/roadhog/intro.webm",
+     "poster": "images/animations/roadhog/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Roadhog/Cosmetics",
    "id": "roadhog",
    "name": "로드호그",
    "nameEn": "Roadhog",
@@ -3568,6 +3662,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/mauga/emote.webm",
+     "poster": "images/animations/mauga/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/mauga/intro.webm",
+     "poster": "images/animations/mauga/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Mauga/Cosmetics",
    "id": "mauga",
    "name": "마우가",
    "nameEn": "Mauga",
@@ -3831,6 +3940,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/sigma/emote.webm",
+     "poster": "images/animations/sigma/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/sigma/intro.webm",
+     "poster": "images/animations/sigma/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Sigma/Cosmetics",
    "id": "sigma",
    "name": "시그마",
    "nameEn": "Sigma",
@@ -4306,6 +4430,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/orisa/emote.webm",
+     "poster": "images/animations/orisa/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/orisa/intro.webm",
+     "poster": "images/animations/orisa/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Orisa/Cosmetics",
    "id": "orisa",
    "name": "오리사",
    "nameEn": "Orisa",
@@ -4777,6 +4916,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/winston/emote.webm",
+     "poster": "images/animations/winston/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/winston/intro.webm",
+     "poster": "images/animations/winston/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Winston/Cosmetics",
    "id": "winston",
    "name": "윈스턴",
    "nameEn": "Winston",
@@ -5189,6 +5343,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/zarya/emote.webm",
+     "poster": "images/animations/zarya/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/zarya/intro.webm",
+     "poster": "images/animations/zarya/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Zarya/Cosmetics",
    "id": "zarya",
    "name": "자리야",
    "nameEn": "Zarya",
@@ -5651,6 +5820,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/junker-queen/emote.webm",
+     "poster": "images/animations/junker-queen/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/junker-queen/intro.webm",
+     "poster": "images/animations/junker-queen/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Junker_Queen/Cosmetics",
    "id": "junker-queen",
    "name": "정커퀸",
    "nameEn": "Junker Queen",
@@ -6044,6 +6228,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/hazard/emote.webm",
+     "poster": "images/animations/hazard/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/hazard/intro.webm",
+     "poster": "images/animations/hazard/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Hazard/Cosmetics",
    "id": "hazard",
    "name": "해저드",
    "nameEn": "Hazard",
@@ -6288,6 +6487,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/genji/emote.webm",
+     "poster": "images/animations/genji/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/genji/intro.webm",
+     "poster": "images/animations/genji/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Genji/Cosmetics",
    "id": "genji",
    "name": "겐지",
    "nameEn": "Genji",
@@ -6903,6 +7117,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/reaper/emote.webm",
+     "poster": "images/animations/reaper/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/reaper/intro.webm",
+     "poster": "images/animations/reaper/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Reaper/Cosmetics",
    "id": "reaper",
    "name": "리퍼",
    "nameEn": "Reaper",
@@ -7474,6 +7703,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/mei/emote.webm",
+     "poster": "images/animations/mei/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/mei/intro.webm",
+     "poster": "images/animations/mei/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Mei/Cosmetics",
    "id": "mei",
    "name": "메이",
    "nameEn": "Mei",
@@ -7984,6 +8228,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/bastion/emote.webm",
+     "poster": "images/animations/bastion/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/bastion/intro.webm",
+     "poster": "images/animations/bastion/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Bastion/Cosmetics",
    "id": "bastion",
    "name": "바스티온",
    "nameEn": "Bastion",
@@ -8463,6 +8722,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Vendetta/Cosmetics",
    "id": "vendetta",
    "name": "벤데타",
    "nameEn": "Vendetta",
@@ -8825,6 +9086,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/venture/emote.webm",
+     "poster": "images/animations/venture/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/venture/intro.webm",
+     "poster": "images/animations/venture/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Venture/Cosmetics",
    "id": "venture",
    "name": "벤처",
    "nameEn": "Venture",
@@ -9125,6 +9401,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/sojourn/emote.webm",
+     "poster": "images/animations/sojourn/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/sojourn/intro.webm",
+     "poster": "images/animations/sojourn/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Sojourn/Cosmetics",
    "id": "sojourn",
    "name": "소전",
    "nameEn": "Sojourn",
@@ -9499,6 +9790,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/soldier-76/emote.webm",
+     "poster": "images/animations/soldier-76/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/soldier-76/intro.webm",
+     "poster": "images/animations/soldier-76/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Soldier%3A_76/Cosmetics",
    "id": "soldier-76",
    "name": "솔저: 76",
    "nameEn": "Soldier: 76",
@@ -10052,6 +10358,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/symmetra/emote.webm",
+     "poster": "images/animations/symmetra/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/symmetra/intro.webm",
+     "poster": "images/animations/symmetra/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Symmetra/Cosmetics",
    "id": "symmetra",
    "name": "시메트라",
    "nameEn": "Symmetra",
@@ -10536,6 +10857,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Sierra/Cosmetics",
    "id": "sierra",
    "name": "시에라",
    "nameEn": "Sierra",
@@ -10748,6 +11071,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Shion/Cosmetics",
    "id": "shion",
    "name": "시온",
    "nameEn": "Shion",
@@ -10936,6 +11261,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Anran/Cosmetics",
    "id": "anran",
    "name": "안란",
    "nameEn": "Anran",
@@ -11331,6 +11658,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/ashe/emote.webm",
+     "poster": "images/animations/ashe/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/ashe/intro.webm",
+     "poster": "images/animations/ashe/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Ashe/Cosmetics",
    "id": "ashe",
    "name": "애쉬",
    "nameEn": "Ashe",
@@ -11839,6 +12181,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/echo/emote.webm",
+     "poster": "images/animations/echo/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/echo/intro.webm",
+     "poster": "images/animations/echo/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Echo/Cosmetics",
    "id": "echo",
    "name": "에코",
    "nameEn": "Echo",
@@ -12313,6 +12670,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Emre/Cosmetics",
    "id": "emre",
    "name": "엠레",
    "nameEn": "Emre",
@@ -12511,6 +12870,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/widowmaker/emote.webm",
+     "poster": "images/animations/widowmaker/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/widowmaker/intro.webm",
+     "poster": "images/animations/widowmaker/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Widowmaker/Cosmetics",
    "id": "widowmaker",
    "name": "위도우메이커",
    "nameEn": "Widowmaker",
@@ -13063,6 +13437,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/junkrat/emote.webm",
+     "poster": "images/animations/junkrat/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/junkrat/intro.webm",
+     "poster": "images/animations/junkrat/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Junkrat/Cosmetics",
    "id": "junkrat",
    "name": "정크랫",
    "nameEn": "Junkrat",
@@ -13576,6 +13965,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/cassidy/emote.webm",
+     "poster": "images/animations/cassidy/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/cassidy/intro.webm",
+     "poster": "images/animations/cassidy/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Cassidy/Cosmetics",
    "id": "cassidy",
    "name": "캐서디",
    "nameEn": "Cassidy",
@@ -14086,6 +14490,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/torbjorn/emote.webm",
+     "poster": "images/animations/torbjorn/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/torbjorn/intro.webm",
+     "poster": "images/animations/torbjorn/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Torbj%C3%B6rn/Cosmetics",
    "id": "torbjorn",
    "name": "토르비욘",
    "nameEn": "Torbjörn",
@@ -14593,6 +15012,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/tracer/emote.webm",
+     "poster": "images/animations/tracer/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/tracer/intro.webm",
+     "poster": "images/animations/tracer/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Tracer/Cosmetics",
    "id": "tracer",
    "name": "트레이서",
    "nameEn": "Tracer",
@@ -15125,6 +15559,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/pharah/emote.webm",
+     "poster": "images/animations/pharah/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/pharah/intro.webm",
+     "poster": "images/animations/pharah/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Pharah/Cosmetics",
    "id": "pharah",
    "name": "파라",
    "nameEn": "Pharah",
@@ -15645,6 +16094,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/freja/emote.webm",
+     "poster": "images/animations/freja/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/freja/intro.webm",
+     "poster": "images/animations/freja/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Freja/Cosmetics",
    "id": "freja",
    "name": "프레야",
    "nameEn": "Freja",
@@ -15885,6 +16349,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/hanzo/emote.webm",
+     "poster": "images/animations/hanzo/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/hanzo/intro.webm",
+     "poster": "images/animations/hanzo/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Hanzo/Cosmetics",
    "id": "hanzo",
    "name": "한조",
    "nameEn": "Hanzo",
@@ -16432,6 +16911,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Hudson/Cosmetics",
    "id": "hudson",
    "name": "허드슨",
    "nameEn": "Hudson",
@@ -16597,6 +17078,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Doctrine/Cosmetics",
    "id": "doctrine",
    "name": "독트린",
    "nameEn": "Doctrine",
@@ -16748,6 +17231,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/lifeweaver/emote.webm",
+     "poster": "images/animations/lifeweaver/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/lifeweaver/intro.webm",
+     "poster": "images/animations/lifeweaver/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Lifeweaver/Cosmetics",
    "id": "lifeweaver",
    "name": "라이프위버",
    "nameEn": "Lifeweaver",
@@ -17272,6 +17770,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/lucio/emote.webm",
+     "poster": "images/animations/lucio/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/lucio/intro.webm",
+     "poster": "images/animations/lucio/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/L%C3%BAcio/Cosmetics",
    "id": "lucio",
    "name": "루시우",
    "nameEn": "Lúcio",
@@ -17832,6 +18345,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/mercy/emote.webm",
+     "poster": "images/animations/mercy/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/mercy/intro.webm",
+     "poster": "images/animations/mercy/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Mercy/Cosmetics",
    "id": "mercy",
    "name": "메르시",
    "nameEn": "Mercy",
@@ -18540,6 +19068,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/moira/emote.webm",
+     "poster": "images/animations/moira/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/moira/intro.webm",
+     "poster": "images/animations/moira/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Moira/Cosmetics",
    "id": "moira",
    "name": "모이라",
    "nameEn": "Moira",
@@ -19020,6 +19563,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Mizuki/Cosmetics",
    "id": "mizuki",
    "name": "미즈키",
    "nameEn": "Mizuki",
@@ -19246,6 +19791,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/baptiste/emote.webm",
+     "poster": "images/animations/baptiste/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/baptiste/intro.webm",
+     "poster": "images/animations/baptiste/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Baptiste/Cosmetics",
    "id": "baptiste",
    "name": "바티스트",
    "nameEn": "Baptiste",
@@ -19667,6 +20227,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/brigitte/emote.webm",
+     "poster": "images/animations/brigitte/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/brigitte/intro.webm",
+     "poster": "images/animations/brigitte/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Brigitte/Cosmetics",
    "id": "brigitte",
    "name": "브리기테",
    "nameEn": "Brigitte",
@@ -20099,6 +20674,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/sombra/emote.webm",
+     "poster": "images/animations/sombra/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/sombra/intro.webm",
+     "poster": "images/animations/sombra/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Sombra/Cosmetics",
    "id": "sombra",
    "name": "솜브라",
    "nameEn": "Sombra",
@@ -20602,6 +21192,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/ana/emote.webm",
+     "poster": "images/animations/ana/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/ana/intro.webm",
+     "poster": "images/animations/ana/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Ana/Cosmetics",
    "id": "ana",
    "name": "아나",
    "nameEn": "Ana",
@@ -21194,6 +21799,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Wuyang/Cosmetics",
    "id": "wuyang",
    "name": "우양",
    "nameEn": "Wuyang",
@@ -21460,6 +22067,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/illari/emote.webm",
+     "poster": "images/animations/illari/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/illari/intro.webm",
+     "poster": "images/animations/illari/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Illari/Cosmetics",
    "id": "illari",
    "name": "일리아리",
    "nameEn": "Illari",
@@ -21864,6 +22486,8 @@
    }
   },
   {
+   "animations": [],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Jetpack_Cat/Cosmetics",
    "id": "jetpack-cat",
    "name": "제트팩 캣",
    "nameEn": "Jetpack Cat",
@@ -22064,6 +22688,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/zenyatta/emote.webm",
+     "poster": "images/animations/zenyatta/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/zenyatta/intro.webm",
+     "poster": "images/animations/zenyatta/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Zenyatta/Cosmetics",
    "id": "zenyatta",
    "name": "젠야타",
    "nameEn": "Zenyatta",
@@ -22569,6 +23208,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/juno/emote.webm",
+     "poster": "images/animations/juno/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/juno/intro.webm",
+     "poster": "images/animations/juno/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Juno/Cosmetics",
    "id": "juno",
    "name": "주노",
    "nameEn": "Juno",
@@ -22897,6 +23551,21 @@
    }
   },
   {
+   "animations": [
+    {
+     "type": "emote",
+     "name": "Heroic",
+     "video": "images/animations/kiriko/emote.webm",
+     "poster": "images/animations/kiriko/emote.webp"
+    },
+    {
+     "type": "intro",
+     "name": "Heroic",
+     "video": "images/animations/kiriko/intro.webm",
+     "poster": "images/animations/kiriko/intro.webp"
+    }
+   ],
+   "cosmeticsUrl": "https://overwatch.fandom.com/wiki/Kiriko/Cosmetics",
    "id": "kiriko",
    "name": "키리코",
    "nameEn": "Kiriko",
