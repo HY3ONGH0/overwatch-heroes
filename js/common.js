@@ -36,12 +36,17 @@ const HA = (() => {
     return (hero.abilities || []).some((a) => daysSince(a.changedAt) <= RECENT_DAYS);
   }
 
-  // Korean initial-consonant search is not needed (English site) but we match name, role and subrole.
+  const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+  const chosung = (s) => [...String(s)].map((c) => { const k = c.charCodeAt(0) - 0xAC00; return k >= 0 && k < 11172 ? CHO[Math.floor(k / 588)] : ''; }).join('');
+  // 이름(한/영), 세부 역할, 초성으로 검색
   function matches(hero, q) {
     if (!q) return true;
-    const n = q.toLowerCase().replace(/[^a-z0-9]/g, '');
-    const hay = (hero.name + hero.id + hero.role + hero.subrole).toLowerCase().replace(/[^a-z0-9]/g, '');
-    return hay.includes(n);
+    const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9가-힣ㄱ-ㅎ]/g, '');
+    const n = norm(q); if (!n) return true;
+    const hay = norm(hero.name + hero.nameEn + hero.id + hero.subrole);
+    if (hay.includes(n)) return true;
+    // 초성 검색 (예: ㅌㄹㅇㅅ → 트레이서)
+    return /^[ㄱ-ㅎ]+$/.test(n) && chosung(hero.name).includes(n);
   }
 
   function rarityColor(data, id) { return (data.rarities.find((r) => r.id === id) || {}).color || '#C9D3DE'; }
@@ -51,10 +56,10 @@ const HA = (() => {
 
   const shortKey = (a) => {
     const k = (a.key || '').toLowerCase();
-    if (k === 'left click') return 'LMB';
-    if (k === 'right click') return 'RMB';
-    if (isPerk(a)) return 'Perk';
-    if (a.type === 'passive') return 'Pass';
+    if (k === 'left click' || k === '좌클릭') return 'LMB';
+    if (k === 'right click' || k === '우클릭') return 'RMB';
+    if (isPerk(a)) return '특전';
+    if (a.type === 'passive') return '패시브';
     return (a.key || '').slice(0, 6) || '—';
   };
 

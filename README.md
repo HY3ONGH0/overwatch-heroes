@@ -1,5 +1,7 @@
 # Hero Archive
 
+오버워치 영웅 도감 팬 사이트 (한국어). 영웅·스킬 설명은 블리자드 공식 한국어 정보(OverFast API), 수치·스킨은 Overwatch Wiki에서 가져왔어요.
+
 An Overwatch fan site: every hero with their story, abilities, stats, perks and skins,
 in a hero-select style UI. Works on desktop, tablet and phone (swipe for skins, tap for
 ability details).
@@ -48,7 +50,7 @@ Sources:
 - [Overwatch Wiki (Fandom)](https://overwatch.fandom.com) — ability stats, skin lists and renders (text under CC BY-SA)
 
 ## Admin
-- Default password: `overwatch-admin`. Change it in `js/config.js` (instructions inside).
+- Default password (기본 비밀번호): `overwatch-admin`. Change it in `js/config.js` (instructions inside).
   On a static site the password only hides the screen; the real protection is that changes
   go live only when someone with GitHub access commits `data/heroes.json`.
 - Edits are saved as a draft in your browser and shown in a live preview.

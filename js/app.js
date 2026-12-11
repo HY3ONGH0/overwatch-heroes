@@ -33,9 +33,9 @@
   /* ---------------- hero select ---------------- */
   function renderSelect() {
     const { data } = state;
-    document.title = 'Hero Archive';
+    document.title = 'Hero Archive · 오버워치 영웅 도감';
     const list = data.heroes.filter((h) => (state.role === 'all' || h.role === state.role) && HA.matches(h, state.query));
-    const tabs = [{ id: 'all', name: 'All' }, ...data.roles].map((r) => {
+    const tabs = [{ id: 'all', name: '전체' }, ...data.roles].map((r) => {
       const count = r.id === 'all' ? data.heroes.length : data.heroes.filter((h) => h.role === r.id).length;
       return `<button class="role-tab" data-role="${esc(r.id)}" aria-pressed="${state.role === r.id}">
         <span>${ROLE_ICONS[r.id] || ''}<b>${esc(r.name)}</b><small>${count}</small></span></button>`;
@@ -48,16 +48,16 @@
         <span class="tint" aria-hidden="true"></span><span class="fade" aria-hidden="true"></span>
         <span class="stripe" style="background:${esc(r.color)}" aria-hidden="true"></span>
         <span class="no t" aria-hidden="true">${String(n).padStart(2, '0')}</span>
-        ${HA.isRecent(h) ? '<span class="badge">Updated</span>' : ''}
+        ${HA.isRecent(h) ? '<span class="badge">최근 변경</span>' : ''}
         <span class="plate"><b>${esc(h.name)}</b><small>${esc(r.name)}${h.subrole ? ' · ' + esc(h.subrole) : ''}</small></span>
       </a>`;
     }).join('');
     app.innerHTML = `<section class="select">
       <div class="select-head">
-        <div><p class="eyebrow t">Hero gallery · ${list.length} heroes</p><h1 class="select-title t">Choose your hero</h1></div>
-        <div class="role-tabs" role="group" aria-label="Filter by role">${tabs}</div>
+        <div><p class="eyebrow t">Hero Gallery · 영웅 ${list.length}명</p><h1 class="select-title t">영웅을 선택하세요</h1></div>
+        <div class="role-tabs" role="group" aria-label="역할군 필터">${tabs}</div>
       </div>
-      <div class="panels" id="panels">${panels || `<p class="empty">No hero matches “${esc(state.query)}”.</p>`}</div>
+      <div class="panels" id="panels">${panels || `<p class="empty">“${esc(state.query)}”에 맞는 영웅이 없어요.</p>`}</div>
     </section>`;
     app.querySelectorAll('.role-tab').forEach((b) => b.addEventListener('click', () => { state.role = b.dataset.role; renderSelect(); }));
     const strip = document.getElementById('panels');
@@ -82,40 +82,40 @@
     const { data } = state;
     document.title = h.name + ' — Hero Archive';
     const r = HA.role(data, h.role);
-    const skins = h.skins && h.skins.length ? h.skins : [{ name: 'Classic', rarity: 'Common', image: h.image }];
-    if (state.skin[h.id] == null) state.skin[h.id] = Math.max(0, skins.findIndex((s) => s.rarity === 'Legendary'));
+    const skins = h.skins && h.skins.length ? h.skins : [{ name: '기본', rarity: '일반', image: h.image }];
+    if (state.skin[h.id] == null) state.skin[h.id] = Math.max(0, skins.findIndex((s) => s.rarity === '전설' || s.rarity === 'Legendary'));
     if (state.ability[h.id] == null) state.ability[h.id] = 0;
     const si = Math.min(state.skin[h.id], skins.length - 1);
     const ai = Math.min(state.ability[h.id], Math.max(h.abilities.length - 1, 0));
     const cur = skins[si];
-    const facts = [['Real name', h.realName], ['Age', h.age], ['Birthday', h.birthday], ['Base', h.location],
-      ['Affiliation', h.affiliation], ['Nationality', h.nationality], ['Health', h.health && h.health.total]]
+    const facts = [['본명', h.realName], ['나이', h.age ? h.age + '세' : ''], ['생일', h.birthday], ['거주지', h.location],
+      ['소속', h.affiliation], ['출신 국가', h.nationality], ['생명력', h.health && h.health.total]]
       .filter(([, v]) => v !== undefined && v !== null && v !== '');
     const rarities = data.rarities.filter((x) => skins.some((s) => s.rarity === x.id));
-    const rels = [['strong', 'Strong against', '#6EE08C'], ['weak', 'Weak against', '#FF5F6D'], ['synergy', 'Synergy', '#5BC8FF']];
+    const rels = [['strong', '강한 상대', '#6EE08C'], ['weak', '약한 상대', '#FF5F6D'], ['synergy', '잘 맞는 조합', '#5BC8FF']];
 
     app.innerHTML = `<article class="detail">
       <p class="watermark t" aria-hidden="true">${esc(h.name)}</p>
-      <section class="overview" aria-label="Hero overview">
+      <section class="overview" aria-label="영웅 개요">
         <div class="stage" id="stage">
           <div class="floor" aria-hidden="true"></div>
-          <img class="skin-img" id="skinImg" src="${esc(cur.image)}" alt="${esc(h.name)} wearing the ${esc(cur.name)} skin">
+          <img class="skin-img" id="skinImg" src="${esc(cur.image)}" alt="${esc(h.name)} — ${esc(cur.name)} 스킨">
           <div class="skin-label t" style="border-color:${HA.rarityColor(data, cur.rarity)}"><span>${esc(cur.name)} <small>· ${esc(cur.rarity)}</small></span></div>
           ${skins.length > 1 ? `
-          <button class="arrow prev" data-step="-1" aria-label="Previous skin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-          <button class="arrow next" data-step="1" aria-label="Next skin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>` : ''}
+          <button class="arrow prev" data-step="-1" aria-label="이전 스킨"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="arrow next" data-step="1" aria-label="다음 스킨"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>` : ''}
         </div>
         <div class="info">
           <div>
             <p class="role-line t">${ROLE_ICONS[h.role] || ''} ${esc(r.name)}${h.subrole ? ' · ' + esc(h.subrole) : ''}
-              ${HA.isRecent(h) ? `<span class="recent-chip">Recently changed${h.patchDate ? ' · ' + esc(h.patchDate) : ''}</span>` : ''}</p>
-            <h1 class="hero-name t">${esc(h.name)}</h1>
+              ${HA.isRecent(h) ? `<span class="recent-chip">최근 변경됨${h.patchDate ? ' · ' + esc(h.patchDate) : ''}</span>` : ''}</p>
+            <h1 class="hero-name t">${esc(h.name)}</h1>${h.nameEn ? `<p class="name-en t">${esc(h.nameEn)}</p>` : ''}
           </div>
           <p class="story">${esc(h.story || h.description)}</p>
           ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div class="fact glass"><div><dt class="t">${esc(k)}</dt><dd>${esc(v)}</dd></div></div>`).join('')}</dl>` : ''}
           <div>
-            <h2 class="section-h t">Abilities</h2>
-            <div class="abilities" role="tablist" aria-label="Abilities">
+            <h2 class="section-h t">스킬 · 특전</h2>
+            <div class="abilities" role="tablist" aria-label="스킬">
               ${h.abilities.map((a, i) => `<button class="ab${HA.isPerk(a) ? ' perk' : ''}" role="tab" data-i="${i}" aria-selected="${i === ai}" aria-label="${esc(HA.typeName(data, a.type))}: ${esc(a.name)}">
                 <span><img src="${esc(a.icon)}" alt=""><small>${esc(HA.shortKey(a))}</small></span></button>`).join('')}
             </div>
@@ -126,7 +126,7 @@
 
       <section class="skins glass" aria-labelledby="skinsH">
         <div class="skins-head">
-          <h2 id="skinsH" class="t" style="margin:0;font-size:26px;font-weight:800">Skins</h2>
+          <h2 id="skinsH" class="t" style="margin:0;font-size:26px;font-weight:800">스킨</h2>
           <span class="t" style="font-size:16px;font-weight:700;color:var(--sky-soft)">${si + 1} / ${skins.length}</span>
           <span class="legend">${rarities.map((x) => `<span><i style="background:${x.color}"></i>${esc(x.id)}</span>`).join('')}</span>
         </div>
@@ -138,16 +138,16 @@
         </div>
       </section>
 
-      <section class="lower" aria-label="Matchups and community">
+      <section class="lower" aria-label="영웅 관계와 커뮤니티">
         ${rels.map(([k, title, color]) => {
           const ids = (h.matchups && h.matchups[k]) || [];
           const chips = ids.map((id) => data.heroes.find((x) => x.id === id)).filter(Boolean)
             .map((x) => `<a class="chip t" href="#/hero/${esc(x.id)}"><img src="${esc(x.portrait || x.image)}" alt=""><span>${esc(x.name)}</span></a>`).join('');
-          return `<div class="glass" style="border-top-color:${color}"><h3 class="t">${title}</h3>${chips ? `<div class="chips">${chips}</div>` : '<p class="none">Not added yet.</p>'}</div>`;
+          return `<div class="glass" style="border-top-color:${color}"><h3 class="t">${title}</h3>${chips ? `<div class="chips">${chips}</div>` : '<p class="none">아직 등록되지 않았어요.</p>'}</div>`;
         }).join('')}
         <div class="glass" style="border-top-color:var(--muted);border-top-style:dashed">
-          <h3 class="t">Guides &amp; Reviews</h3>
-          <p class="none">Coming soon — community comments will appear here.</p>
+          <h3 class="t">공략 · 평가</h3>
+          <p class="none">준비 중이에요. 곧 이 자리에서 댓글을 남길 수 있어요.</p>
         </div>
       </section>
     </article>`;
@@ -177,7 +177,7 @@
   }
 
   function abilityPanel(a) {
-    if (!a) return '<p class="none">No abilities listed yet.</p>';
+    if (!a) return '<p class="none">등록된 스킬이 없어요.</p>';
     const { data } = state;
     return `<div class="ab-head">
         <img src="${esc(a.icon)}" alt="">
@@ -186,14 +186,14 @@
       </div>
       <p class="ab-desc">${esc(a.description)}</p>
       ${a.stats && a.stats.length ? `<div class="stats">${a.stats.map(statHtml).join('')}</div>` : ''}
-      <div class="ab-foot"><span>Text: OverFast API · Stats: Overwatch Wiki</span>
-        <button class="link-btn t" id="detailsBtn">Details · Tips · Video ›</button></div>`;
+      <div class="ab-foot"><span>설명: 블리자드 공식 · 수치: Overwatch Wiki</span>
+        <button class="link-btn t" id="detailsBtn">자세히 · 팁 · 영상 ›</button></div>`;
   }
 
   function statHtml(s) {
     const changed = s.prev != null && s.prev !== '' && s.prev !== s.value;
     return `<div class="stat${changed ? ' changed' : ''}"><div class="lbl t">${esc(s.label)}</div><div class="val">${esc(s.value)}${s.unit ? ' ' + esc(s.unit) : ''}</div>
-      ${changed ? `<div class="prev">was ${esc(s.prev)}</div>` : ''}</div>`;
+      ${changed ? `<div class="prev">이전 ${esc(s.prev)}</div>` : ''}</div>`;
   }
 
   /* ---------------- tooltip modal ---------------- */
@@ -206,22 +206,22 @@
     const { data } = state;
     lastFocus = from;
     const media = a.video
-      ? (/\.(mp4|webm)$/i.test(a.video) ? `<video src="${esc(a.video)}" controls muted playsinline loop></video>` : `<img src="${esc(a.video)}" alt="${esc(a.name)} demo">`)
-      : 'Ability video / GIF — not added yet';
+      ? (/\.(mp4|webm)$/i.test(a.video) ? `<video src="${esc(a.video)}" controls muted playsinline loop></video>` : `<img src="${esc(a.video)}" alt="${esc(a.name)} 시연">`)
+      : '스킬 시연 영상 / GIF — 아직 없어요';
     tip.innerHTML = `<div class="tip-card" role="dialog" aria-modal="true" aria-labelledby="tipTitle">
       <div class="tip-head">
         <span class="ico"><img src="${esc(a.icon)}" alt=""></span>
         <div style="flex:1;min-width:0"><p class="ab-type t" style="color:var(--orange)">${esc(HA.typeName(data, a.type))} · ${esc(h.name)}</p><h2 id="tipTitle" class="t">${esc(a.name)}</h2></div>
         ${a.key ? `<span class="key t"><span>${esc(a.key)}</span></span>` : ''}
-        <button class="close" id="tipClose" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <button class="close" id="tipClose" aria-label="닫기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
       </div>
       <div class="tip-body">
         <p class="ab-desc" style="font-size:16px">${esc(a.description)}</p>
-        ${a.stats && a.stats.length ? `<table class="tip-table"><caption class="t">Stats</caption><tbody>${a.stats.map((s) => `<tr><th scope="row">${esc(s.label)}</th><td>${esc(s.value)}${s.unit ? ' ' + esc(s.unit) : ''}${s.prev && s.prev !== s.value ? ` <span style="color:#FFC27A;font-weight:500">(was ${esc(s.prev)})</span>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}
-        <div class="tip-box"><span class="tag t">Tip</span><p>${a.tip ? esc(a.tip) : 'No tip yet.'}</p></div>
+        ${a.stats && a.stats.length ? `<table class="tip-table"><caption class="t">수치 정보</caption><tbody>${a.stats.map((s) => `<tr><th scope="row">${esc(s.label)}</th><td>${esc(s.value)}${s.unit ? ' ' + esc(s.unit) : ''}${s.prev && s.prev !== s.value ? ` <span style="color:#FFC27A;font-weight:500">(이전 ${esc(s.prev)})</span>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}
+        <div class="tip-box"><span class="tag t">활용 팁</span><p>${a.tip ? esc(a.tip) : '아직 등록된 팁이 없어요.'}</p></div>
         <div class="media">${media}</div>
-        ${a.changedAt ? `<p class="hint">Last changed: ${esc(a.changedAt)}</p>` : ''}
-        <p class="hint">Tap outside or press Esc to close.</p>
+        ${a.changedAt ? `<p class="hint">최근 변경: ${esc(a.changedAt)}</p>` : ''}
+        <p class="hint">바깥을 탭하거나 Esc를 누르면 닫혀요.</p>
       </div></div>`;
     tip.hidden = false;
     document.getElementById('tipClose').focus();

@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "hero-archive-fan-site (static site builder)"}
 API = "https://overfast-api.tekrop.fr"
 WIKI = "https://overwatch.fandom.com/api.php"
-RAR = {"r": "Rare", "e": "Epic", "l": "Legendary", "m": "Mythic"}
+RAR = {"r": "희귀", "e": "영웅", "l": "전설", "m": "신화"}
 
 
 def get(url, raw=False, tries=3):
@@ -128,13 +128,55 @@ def clean(v):
 
 
 STAT_LABELS = [
-    ("damage", "Damage"), ("heal", "Healing"), ("health", "Health"), ("cooldown", "Cooldown"),
-    ("duration", "Duration"), ("radius", "Radius"), ("range", "Range"), ("fire_rate", "Fire rate"),
-    ("ammo", "Ammo"), ("reload_time", "Reload"), ("ult_req", "Ult cost"), ("mspeed_buff", "Move speed"),
-    ("pspeed", "Projectile speed"), ("cast_time", "Cast time"),
+    ("damage", "피해량"), ("heal", "치유량"), ("health", "생명력"), ("cooldown", "재사용 대기시간"),
+    ("duration", "지속시간"), ("radius", "범위"), ("range", "사거리"), ("fire_rate", "공격 속도"),
+    ("ammo", "장탄수"), ("reload_time", "재장전"), ("ult_req", "궁극기 충전"), ("mspeed_buff", "이동 속도"),
+    ("pspeed", "투사체 속도"), ("cast_time", "시전 시간"),
 ]
-KEYS = {"primary fire": "Left click", "secondary fire": "Right click", "ability 1": "Shift",
-        "ability 2": "E", "ultimate": "Q", "ability 3": "Ability 3", "passive": "Passive"}
+KEYS = {"primary fire": "좌클릭", "secondary fire": "우클릭", "ability 1": "Shift",
+        "ability 2": "E", "ultimate": "Q", "ability 3": "스킬 3", "passive": "패시브"}
+
+# Translate common English units in wiki stat values into Korean.
+UNIT_RULES = [
+    (r"\(direct hit bonus\)", "(직격 추가)"), (r"\(splash, enemy\)", "(폭발, 적)"), (r"\(splash, self\)", "(폭발, 자신)"),
+    (r"\(falloff start - max\)", "(감소 시작 - 최대)"), (r"\(max\)", "(최대)"), (r"\(min\)", "(최소)"),
+    (r"([\d.]+) rounds per second", r"초당 \1발"), (r"([\d.]+) shots per second", r"초당 \1발"),
+    (r"([\d.]+) per second", r"초당 \1"), (r"([\d.]+) seconds? animation", r"\1초 (애니메이션)"),
+    (r"([\d.]+) seconds?", r"\1초"), (r"([\d.]+)s\b", r"\1초"), (r"\bmax\b", "최대"), (r"\bmin\b", "최소"), (r"([\d.]+) meters?", r"\1m"), (r"([\d.]+) points", r"\1점"),
+    (r"([\d.]+) degrees", r"\1도"), (r"([\d.]+) rounds", r"\1발"), ("∞", "무제한"), (r"\bper shot\b", "/발"),
+    (r"\bper pellet\b", "/펠릿"), (r"\bper tick\b", "/틱"), (r"\bpellets\b", "펠릿"), (r"\bheadshot\b", "헤드샷"),
+]
+# Common wiki phrases (longest first) -> Korean
+PHRASES = [
+    ("Until destroyed or replaced", "파괴되거나 교체될 때까지"), ("Until recalled or destroyed", "회수되거나 파괴될 때까지"),
+    ("health per second", "초당 생명력"), ("m per second", "m/초"), ("damage over time", "지속 피해"),
+    ("max charge", "최대 충전"), ("min charge", "최소 충전"), ("energy regen delay", "에너지 회복 지연"),
+    ("explosion delay", "폭발 지연"), ("explosion damage", "폭발 피해"), ("area of effect", "범위 효과"),
+    ("hitbox active", "판정 유지"), ("initial arrow", "첫 화살"), ("direct hit", "직격"), ("hitscan shot", "즉발 사격"),
+    ("arming time", "작동 준비 시간"), ("activation delay", "발동 지연"), ("charge time", "충전 시간"),
+    ("wall impact", "벽 충돌"), ("on ground", "지상"), ("in air", "공중"), ("over time", "지속"),
+    ("per projectile", "투사체당"), ("per volley", "일제 사격당"), ("per round", "탄당"), ("per mine", "지뢰당"),
+    ("1st swing", "첫 번째 휘두르기"), ("2nd swing", "두 번째 휘두르기"), ("center pellet", "중앙 펠릿"),
+    ("volleys/s", "회/초"), ("shots/s", "발/초"), ("swings/s", "회/초"), ("m/s", "m/초"),
+    ("Up to", "최대"), ("up to", "최대"), ("max HP", "최대 생명력"), ("recovery", "후딜레이"), ("startup", "선딜레이"),
+    ("explosion", "폭발"), ("impact", "충돌"), ("splash", "폭발"), ("enemy", "적"), ("allies", "아군"), ("self", "자신"),
+    ("base", "기본"), ("critical", "치명타"), ("knockdown", "넘어뜨림"), ("activation", "발동"), ("release", "해제"),
+    ("melee", "근접"), ("transformation", "변신"), ("wound", "상처"), ("throw", "투척"), ("swing", "휘두르기"),
+    ("deployment", "설치"), ("charge", "충전"), ("detonation", "기폭"), ("healing", "치유"), ("launch", "발사"),
+    ("outer", "바깥쪽"), ("inner", "안쪽"), ("initial", "처음"), ("final", "마지막"), ("direct", "직격"),
+    ("stun", "기절"), ("lift", "띄우기"), ("flight", "비행"), ("targeting", "조준"), ("invulnerability", "무적"),
+    ("horizontal", "수평"), ("instantly", "즉시"), ("default", "기본"), ("duration", "지속시간"), ("destroyed", "파괴"),
+    ("recalled", "회수"), ("total", "합계"), ("radius", "반경"), ("None", "없음"), ("for", ""), ("over", ""),
+]
+PHRASE_RE = [(re.compile(r"(?<![A-Za-z])" + re.escape(a) + r"(?![A-Za-z])"), b) for a, b in PHRASES]
+
+
+def ko_units(v):
+    for a, b in UNIT_RULES:
+        v = re.sub(a, b, v)
+    for a, b in PHRASE_RE:
+        v = a.sub(b, v)
+    return re.sub(r"\s{2,}", " ", v).replace("( ", "(").replace(" )", ")").strip()
 
 
 def wiki_abilities(hero_name):
@@ -148,7 +190,7 @@ def wiki_abilities(hero_name):
         name = clean(p.get("ability_name", ""))
         if not name:
             continue
-        stats = [{"label": lab, "value": clean(p[k])} for k, lab in STAT_LABELS if clean(p.get(k, "")) not in ("", "None")]
+        stats = [{"label": lab, "value": ko_units(clean(p[k]))} for k, lab in STAT_LABELS if clean(p.get(k, "")) not in ("", "None")]
         out[name.lower()] = {
             "key": KEYS.get(clean(p.get("key", "")).lower(), ""),
             "atype": clean(p.get("ability_type", "")).lower(),
@@ -162,11 +204,11 @@ def wiki_skins(hero_name):
         text = wiki(action="parse", page="Template:%s Skins" % hero_name, prop="wikitext", redirects=1)["parse"]["wikitext"]["*"]
     except Exception:
         return []
-    cur, out = "Common", []
+    cur, out = "일반", []
     for line in text.splitlines():
         if line.startswith("{{CTS"):
             m = re.search(r"\{\{rl\|(\w)", line)
-            cur = RAR.get(m.group(1), "Common") if m else "Common"
+            cur = RAR.get(m.group(1), "일반") if m else "일반"
         elif line.startswith("{{CPB"):
             h = re.search(r"\|h=([^|}]+)", line); n = re.search(r"\|n=([^|}]+)", line); l = re.search(r"\|l=([^|}]+)", line)
             if h and n:
@@ -180,9 +222,9 @@ def ability_type(i, n, wiki_type, key):
         return "weapon"
     if "ultimate" in wiki_type or (i == n - 1 and not wiki_type):
         return "ultimate"
-    if "passive" in wiki_type or key == "Passive":
+    if "passive" in wiki_type or key == "패시브":
         return "passive"
-    if key == "Right click":
+    if key == "우클릭":
         return "secondary"
     return "ability"
 
@@ -194,22 +236,25 @@ def main():
     if os.path.exists(path):
         old = {h["id"]: h for h in json.load(open(path, encoding="utf-8"))["heroes"]}
 
-    roles = get(API + "/roles?locale=en-us")
+    roles = get(API + "/roles?locale=ko-kr")
     for r in roles:
-        svg = get(r["icon"], raw=True).decode()
-        os.makedirs(os.path.join(ROOT, "images", "roles"), exist_ok=True)
-        open(os.path.join(ROOT, "images", "roles", r["key"] + ".svg"), "w").write(svg)
+        f = os.path.join(ROOT, "images", "roles", r["key"] + ".svg")
+        if not os.path.exists(f):
+            os.makedirs(os.path.dirname(f), exist_ok=True)
+            open(f, "w").write(get(r["icon"], raw=True).decode())
 
     order = {"tank": 0, "damage": 1, "support": 2}
-    heroes = sorted(get(API + "/heroes?locale=en-us"), key=lambda h: (order[h["role"]], h["name"].lower()))
+    ko_names = {h["key"]: h["name"] for h in get(API + "/heroes?locale=ko-kr")}
+    heroes = sorted(get(API + "/heroes?locale=en-us"), key=lambda h: (order[h["role"]], ko_names.get(h["key"], h["name"])))
     out = []
     for idx, h in enumerate(heroes):
         k = h["key"]
         print("[%d/%d] %s" % (idx + 1, len(heroes), k), flush=True)
-        d = get(API + "/heroes/%s?locale=en-us" % k)
+        en = get(API + "/heroes/%s?locale=en-us" % k)   # English: ids and wiki lookups
+        d = get(API + "/heroes/%s?locale=ko-kr" % k)    # Korean: everything shown on the site
         prev = old.get(k, {})
-        wa = wiki_abilities(d["name"])
-        skins_meta = wiki_skins(d["name"])
+        wa = wiki_abilities(en["name"])
+        skins_meta = wiki_skins(en["name"])
 
         # hero art: wiki Classic render, fallback to official portrait
         art = "images/heroes/%s.webp" % k
@@ -220,54 +265,61 @@ def main():
             save_img(src or d["portrait"], art, 600, crop_strip=True)
         portrait = save_img(d["portrait"], "images/portraits/%s.webp" % k, 128, quality=82)
 
-        items = d.get("abilities", [])
+        items_en, items = en.get("abilities", []), d.get("abilities", [])
         abilities = []
-        prev_ab = {a["name"]: a for a in prev.get("abilities", [])}
+        prev_ab = {a["id"]: a for a in prev.get("abilities", [])}
         for i, a in enumerate(items):
-            w = wa.get(a["name"].lower(), {})
+            a_en = items_en[i] if i < len(items_en) else a
+            w = wa.get(a_en["name"].lower(), {})
             at = w.get("atype", "")
-            key = w.get("key", "") or ("Left click" if at == "weapon" or (i == 0 and not at) else
+            key = w.get("key", "") or ("좌클릭" if at == "weapon" or (i == 0 and not at) else
                                        ("Q" if "ultimate" in at or (i == len(items) - 1 and not at) else ""))
+            aid = slug(a_en["name"])
             ab = {
-                "id": slug(a["name"]), "name": a["name"], "type": ability_type(i, len(items), w.get("atype", ""), key),
+                "id": aid, "name": a["name"], "type": ability_type(i, len(items), at, key),
                 "key": key, "description": a["description"],
-                "icon": save_img(a["icon"], "images/abilities/%s/%s.webp" % (k, slug(a["name"])), 96, quality=85),
+                "icon": save_img(a["icon"], "images/abilities/%s/%s.webp" % (k, aid), 96, quality=85),
                 "stats": w.get("stats", []), "tip": "", "video": "", "changedAt": None,
             }
-            p = prev_ab.get(a["name"])
+            p = prev_ab.get(aid)
             if p:  # keep admin edits
-                for f in ("key", "tip", "video", "changedAt", "type"):
+                for f in ("tip", "video", "changedAt"):
                     if p.get(f):
                         ab[f] = p[f]
-                if p.get("stats"):
+                if p.get("changedAt") and p.get("stats"):
                     ab["stats"] = p["stats"]
             abilities.append(ab)
+        perks_en = en.get("perks") or {}
         for tier, tname in (("minor", "minor-perk"), ("major", "major-perk")):
-            for pk in (d.get("perks") or {}).get(tier, []):
+            for j, pk in enumerate((d.get("perks") or {}).get(tier, [])):
+                pk_en = (perks_en.get(tier) or [pk])[j] if j < len(perks_en.get(tier) or []) else pk
+                pid = slug(pk_en["name"])
                 abilities.append({
-                    "id": slug(pk["name"]), "name": pk["name"], "type": tname, "key": "Perk", "description": pk["description"],
-                    "icon": save_img(pk["icon"], "images/abilities/%s/%s.webp" % (k, slug(pk["name"])), 96, quality=85),
-                    "stats": [], "tip": prev_ab.get(pk["name"], {}).get("tip", ""), "video": "", "changedAt": None,
+                    "id": pid, "name": pk["name"], "type": tname, "key": "특전", "description": pk["description"],
+                    "icon": save_img(pk["icon"], "images/abilities/%s/%s.webp" % (k, pid), 96, quality=85),
+                    "stats": [], "tip": prev_ab.get(pid, {}).get("tip", ""), "video": "", "changedAt": None,
                 })
 
         skins = []
         if skins_meta and not skip_skins:
-            urls = resolve_files([s["file"] for s in skins_meta], 480)
+            todo = [s for s in skins_meta if not os.path.exists(os.path.join(ROOT, "images/skins/%s/%s.webp" % (k, slug(s["name"]))))]
+            urls = resolve_files([s["file"] for s in todo], 480) if todo else {}
             for s in skins_meta:
-                u = urls.get(s["file"].replace("_", " "))
-                if not u:
-                    continue
                 img = "images/skins/%s/%s.webp" % (k, slug(s["name"]))
-                try:
-                    save_img(u, img, 480, quality=72)
-                except Exception as e:
-                    print("   skin failed", s["name"], e); continue
+                if not os.path.exists(os.path.join(ROOT, img)):
+                    u = urls.get(s["file"].replace("_", " "))
+                    if not u:
+                        continue
+                    try:
+                        save_img(u, img, 480, quality=72)
+                    except Exception as e:
+                        print("   skin failed", s["name"], e); continue
                 skins.append({"name": s["name"], "rarity": s["rarity"], "image": img})
         elif prev.get("skins"):
             skins = prev["skins"]
 
         out.append({
-            "id": k, "name": d["name"], "role": d["role"], "subrole": d.get("subrole") or "",
+            "id": k, "name": d["name"], "nameEn": en["name"], "role": d["role"], "subrole": d.get("subrole") or "",
             "realName": prev.get("realName", ""), "affiliation": prev.get("affiliation", ""),
             "nationality": prev.get("nationality", ""),
             "age": d.get("age"), "birthday": d.get("birthday") or "", "location": d.get("location") or "",
@@ -281,17 +333,17 @@ def main():
 
     data = {
         "meta": {"version": 1, "updatedAt": time.strftime("%Y-%m-%d"),
-                 "sources": ["OverFast API (overfast-api.tekrop.fr)", "Overwatch Wiki (overwatch.fandom.com, CC BY-SA)"]},
+                 "sources": ["OverFast API (overfast-api.tekrop.fr, 블리자드 공식 한국어 정보)", "Overwatch Wiki (overwatch.fandom.com, CC BY-SA)"]},
         "roles": [{"id": r["key"], "name": r["name"], "color": {"tank": "#5BC8FF", "damage": "#FF5F6D", "support": "#6EE08C"}.get(r["key"], "#FFFFFF"),
                    "icon": "images/roles/%s.svg" % r["key"], "parent": None} for r in roles],
         "abilityTypes": [
-            {"id": "weapon", "name": "Weapon"}, {"id": "secondary", "name": "Secondary fire"},
-            {"id": "ability", "name": "Ability"}, {"id": "passive", "name": "Passive"},
-            {"id": "ultimate", "name": "Ultimate"}, {"id": "minor-perk", "name": "Minor perk"},
-            {"id": "major-perk", "name": "Major perk"}],
+            {"id": "weapon", "name": "기본 무기"}, {"id": "secondary", "name": "보조 공격"},
+            {"id": "ability", "name": "기술"}, {"id": "passive", "name": "패시브"},
+            {"id": "ultimate", "name": "궁극기"}, {"id": "minor-perk", "name": "하급 특전"},
+            {"id": "major-perk", "name": "상급 특전"}],
         "rarities": [
-            {"id": "Common", "color": "#C9D3DE"}, {"id": "Rare", "color": "#4FA3FF"}, {"id": "Epic", "color": "#C07BFF"},
-            {"id": "Legendary", "color": "#FFC14D"}, {"id": "Mythic", "color": "#FF6FA3"}],
+            {"id": "일반", "color": "#C9D3DE"}, {"id": "희귀", "color": "#4FA3FF"}, {"id": "영웅", "color": "#C07BFF"},
+            {"id": "전설", "color": "#FFC14D"}, {"id": "신화", "color": "#FF6FA3"}],
         "heroes": out,
     }
     os.makedirs(os.path.dirname(path), exist_ok=True)
