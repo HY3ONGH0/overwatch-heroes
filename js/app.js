@@ -99,7 +99,10 @@
       <section class="overview" aria-label="영웅 개요">
         <div class="stage" id="stage">
           <div class="floor" aria-hidden="true"></div>
-          <img class="skin-img${cur.image ? '' : ' noimg'}" id="skinImg" src="${esc(cur.image || h.image)}" alt="${esc(h.name)} — ${esc(cur.name)} 스킨">
+          <button class="skin-frame" id="zoomSkin" aria-label="${esc(cur.name)} 스킨 크게 보기"${cur.image ? '' : ' disabled'}>
+            <img class="skin-img${cur.image ? '' : ' noimg'}" id="skinImg" src="${esc(cur.image || h.image)}" alt="${esc(h.name)} — ${esc(cur.name)} 스킨">
+            ${cur.image ? '<span class="zoom-hint t">크게 보기</span>' : ''}
+          </button>
           ${cur.image ? '' : '<p class="soon t">스킨 이미지 준비 중</p>'}
           <div class="skin-label t" style="border-color:${HA.rarityColor(data, cur.rarity)}"><span>${esc(cur.name)} <small>· ${esc(cur.rarity)}</small></span></div>
           ${skins.length > 1 ? `
@@ -140,6 +143,19 @@
         </div>
       </section>
 
+      ${(h.animations || []).length ? `<section class="anims glass" aria-labelledby="animH">
+        <div class="skins-head">
+          <h2 id="animH" class="t" style="margin:0;font-size:26px;font-weight:800">고유 애니메이션</h2>
+          ${h.cosmeticsUrl ? `<a class="more t" href="${esc(h.cosmeticsUrl)}" target="_blank" rel="noopener">모든 감정 표현 · 하이라이트 인트로 보기 (Overwatch Wiki) ↗</a>` : ''}
+        </div>
+        <div class="anim-grid">
+          ${h.animations.map((a) => `<figure class="anim">
+            <video class="anim-video" src="${esc(a.video)}" poster="${esc(a.poster)}" muted loop playsinline preload="none" aria-label="${esc(h.name)} ${a.type === 'intro' ? '하이라이트 인트로' : '감정 표현'}: ${esc(a.name)}"></video>
+            <figcaption><span class="tag t">${a.type === 'intro' ? '하이라이트 인트로' : '기본 감정 표현'}</span><b class="t">${esc(a.name)}</b></figcaption>
+          </figure>`).join('')}
+        </div>
+      </section>` : ''}
+
       <section class="lower" aria-label="영웅 관계와 커뮤니티">
         ${rels.map(([k, title, color]) => {
           const ids = (h.matchups && h.matchups[k]) || [];
@@ -174,6 +190,17 @@
       if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null;
       if (Math.abs(dx) > 40 && skins.length > 1) setSkin(si + (dx < 0 ? 1 : -1));
     });
+    // full-size skin viewer
+    const zoom = document.getElementById('zoomSkin');
+    if (zoom && cur.image) zoom.addEventListener('click', () => openViewer(h, skins, si));
+    // signature animations play while on screen (muted, looping); paused when scrolled away
+    const vids = app.querySelectorAll('.anim-video');
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection || {}).saveData === true;
+    if (still) vids.forEach((v) => { v.controls = true; });
+    else if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: .4 });
+      vids.forEach((v) => io.observe(v));
+    }
     const sel = app.querySelector('.skin[aria-pressed="true"]');
     if (sel) sel.scrollIntoView({ block: 'nearest', inline: 'center' });
   }
@@ -197,6 +224,35 @@
     return `<div class="stat${changed ? ' changed' : ''}"><div class="lbl t">${esc(s.label)}</div><div class="val">${esc(s.value)}${s.unit ? ' ' + esc(s.unit) : ''}</div>
       ${changed ? `<div class="prev">이전 ${esc(s.prev)}</div>` : ''}</div>`;
   }
+
+  /* ---------------- full-size skin viewer ---------------- */
+  function openViewer(h, skins, i) {
+    const withImg = skins.map((s, n) => ({ ...s, n })).filter((s) => s.image);
+    let k = Math.max(0, withImg.findIndex((s) => s.n === i));
+    lastFocus = document.getElementById('zoomSkin');
+    const draw = () => {
+      const s = withImg[k]; const c = HA.rarityColor(state.data, s.rarity);
+      tip.innerHTML = `<div class="viewer" role="dialog" aria-modal="true" aria-label="${esc(h.name)} 스킨 보기">
+        <img src="${esc(s.image)}" alt="${esc(h.name)} — ${esc(s.name)} 스킨">
+        <div class="viewer-bar"><span class="t" style="font-weight:800;font-size:22px">${esc(s.name)}</span><span style="color:${c};font-weight:700">${esc(s.rarity)}</span><span class="hint" style="margin-left:auto">${k + 1} / ${withImg.length}</span></div>
+        <button class="arrow prev" data-v="-1" aria-label="이전 스킨"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="arrow next" data-v="1" aria-label="다음 스킨"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button class="close" id="tipClose" aria-label="닫기"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+      </div>`;
+      tip.querySelectorAll('[data-v]').forEach((b) => b.addEventListener('click', () => { k = (k + +b.dataset.v + withImg.length) % withImg.length; draw(); }));
+      document.getElementById('tipClose').addEventListener('click', closeTip);
+      const v = tip.querySelector('.viewer'); let x0 = null;
+      v.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+      v.addEventListener('touchend', (e) => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) { k = (k + (dx < 0 ? 1 : -1) + withImg.length) % withImg.length; draw(); } });
+      document.getElementById('tipClose').focus();
+    };
+    tip.hidden = false; draw();
+  }
+  document.addEventListener('keydown', (e) => {
+    if (tip.hidden || !tip.querySelector('.viewer')) return;
+    if (e.key === 'ArrowRight') tip.querySelector('[data-v="1"]').click();
+    if (e.key === 'ArrowLeft') tip.querySelector('[data-v="-1"]').click();
+  });
 
   /* ---------------- tooltip modal ---------------- */
   function bindDetailsBtn(h) {

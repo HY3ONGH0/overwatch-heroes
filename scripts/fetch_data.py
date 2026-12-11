@@ -20,6 +20,7 @@ UA = {"User-Agent": "hero-archive-fan-site (static site builder)"}
 API = "https://overfast-api.tekrop.fr"
 WIKI = "https://overwatch.fandom.com/api.php"
 RAR = {"r": "희귀", "e": "영웅", "l": "전설", "m": "신화"}
+SKIN_SIZE = 800  # px; skins are shown large on the detail page
 
 
 def get(url, raw=False, tries=3):
@@ -42,10 +43,14 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-def save_img(url, path, size, crop_strip=False, quality=78):
+def save_img(url, path, size, crop_strip=False, quality=78, min_existing=0):
     full = os.path.join(ROOT, path)
     if os.path.exists(full):
-        return path
+        if not min_existing:
+            return path
+        with Image.open(full) as old:
+            if max(old.size) >= min_existing:
+                return path
     os.makedirs(os.path.dirname(full), exist_ok=True)
     im = Image.open(io.BytesIO(get(url, raw=True))).convert("RGBA")
     if crop_strip:
@@ -217,6 +222,47 @@ def wiki_skins(hero_name):
     return out
 
 
+def wiki_default_video(hero_name, kind):
+    """First (free/default) entry of the hero's Emotes or Intros table on the wiki."""
+    try:
+        text = wiki(action="parse", page="Template:%s %s" % (hero_name, kind), prop="wikitext", redirects=1)["parse"]["wikitext"]["*"]
+    except Exception:
+        return None
+    m = re.search(r"\{\{CVB\|h=([^|}]+)\|n=([^|}]+)", text)
+    if not m:
+        return None
+    name = m.group(2).strip()
+    base = "File:%s %s" % (m.group(1).strip(), name)
+    for ext in (".webm", ".mp4"):
+        try:
+            d = wiki(action="query", titles=base + ext, prop="imageinfo", iiprop="url")
+            for pg in d["query"]["pages"].values():
+                if "imageinfo" in pg:
+                    return {"name": name, "url": pg["imageinfo"][0]["url"]}
+        except Exception:
+            pass
+    return None
+
+
+def save_clip(url, path, poster):
+    """Download a wiki video and re-encode it small: 480p VP9 webm, no audio, plus a poster frame."""
+    import shutil, subprocess, tempfile
+    full, pfull = os.path.join(ROOT, path), os.path.join(ROOT, poster)
+    if os.path.exists(full) and os.path.exists(pfull):
+        return True
+    if not shutil.which("ffmpeg"):
+        print("   ffmpeg not found, skipping clip", path)
+        return False
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with tempfile.NamedTemporaryFile(suffix=os.path.splitext(url.split("?")[0])[1] or ".webm") as tmp:
+        tmp.write(get(url, raw=True)); tmp.flush()
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp.name, "-an", "-t", "20", "-vf", "scale=-2:480",
+                        "-c:v", "libvpx-vp9", "-crf", "40", "-b:v", "0", "-row-mt", "1", "-deadline", "good", "-cpu-used", "4", full], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.8", "-i", full, "-frames:v", "1", "-c:v", "libwebp", "-quality", "75", pfull], check=True)
+    time.sleep(0.2)
+    return True
+
+
 def ability_type(i, n, wiki_type, key):
     if wiki_type == "weapon" or (i == 0 and not wiki_type):
         return "weapon"
@@ -321,21 +367,32 @@ def main():
         if not prev:
             changes.append("새 영웅: %s" % d["name"])
         if skins_meta and not skip_skins:
-            todo = [s for s in skins_meta if not os.path.exists(os.path.join(ROOT, "images/skins/%s/%s.webp" % (k, slug(s["name"]))))]
-            urls = resolve_files([s["file"] for s in todo], 480) if todo else {}
+            def needs(s):
+                f = os.path.join(ROOT, "images/skins/%s/%s.webp" % (k, slug(s["name"])))
+                if not os.path.exists(f):
+                    return True
+                with Image.open(f) as im:
+                    return max(im.size) < SKIN_SIZE - 100
+            todo = [s for s in skins_meta if s["name"].strip("? ") and needs(s)]
+            urls = resolve_files([s["file"] for s in todo], SKIN_SIZE) if todo else {}
             for s in skins_meta:
                 if s["name"].strip("? ") == "":  # unrevealed skin
                     continue
                 img = "images/skins/%s/%s.webp" % (k, slug(s["name"]))
-                if not os.path.exists(os.path.join(ROOT, img)):
+                if s in todo:
                     u = urls.get(s["file"].replace("_", " "))
                     try:
                         if not u:
+                            if os.path.exists(os.path.join(ROOT, img)):
+                                raise LookupError("keeping current image")
                             raise ValueError("no image on the wiki yet")
-                        save_img(u, img, 480, quality=72)
+                        save_img(u, img, SKIN_SIZE, quality=75, min_existing=SKIN_SIZE - 100)
+                    except LookupError:
+                        pass
                     except Exception as e:
                         print("   skin without image:", s["name"], "-", e)
-                        img = ""  # listed now, image filled in on a later run
+                        if not os.path.exists(os.path.join(ROOT, img)):
+                            img = ""  # listed now, image filled in on a later run
                 old_s = prev_skins.get(s["name"])
                 if not old_s:
                     changes.append("새 스킨: %s — %s" % (d["name"], s["name"]))
@@ -343,7 +400,26 @@ def main():
         elif prev.get("skins"):
             skins = prev["skins"]
 
+        animations = []
+        for kind, label in (("Emotes", "emote"), ("Intros", "intro")):
+            old_a = next((x for x in prev.get("animations", []) if x.get("type") == label), None)
+            v = wiki_default_video(en["name"], kind)
+            if not v:
+                if old_a:
+                    animations.append(old_a)
+                continue
+            vid, pos = "images/animations/%s/%s.webm" % (k, label), "images/animations/%s/%s.webp" % (k, label)
+            try:
+                if not os.path.exists(os.path.join(ROOT, vid)):
+                    changes.append("새 애니메이션: %s — %s" % (d["name"], v["name"]))
+                if save_clip(v["url"], vid, pos):
+                    animations.append({"type": label, "name": v["name"], "video": vid, "poster": pos})
+            except Exception as e:
+                print("   clip failed", k, label, e)
+
         out.append({
+            "animations": animations,
+            "cosmeticsUrl": "https://overwatch.fandom.com/wiki/%s/Cosmetics" % urllib.parse.quote(en["name"].replace(" ", "_")),
             "id": k, "name": d["name"], "nameEn": en["name"], "role": d["role"], "subrole": d.get("subrole") or "",
             "realName": prev.get("realName", ""), "affiliation": prev.get("affiliation", ""),
             "nationality": prev.get("nationality", ""),

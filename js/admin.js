@@ -403,7 +403,7 @@
       ${newHeroes.length ? `<div><b>새 영웅</b><p class="hint">${newHeroes.map((h) => esc(h.name)).join(', ')}</p></div>` : ''}
       ${Object.keys(byHero).length ? `<div><b>새 스킨</b><ul class="hint" style="padding-left:18px;max-height:260px;overflow:auto">${Object.entries(byHero).map(([id, list]) => `<li>${esc(heroName(id))}: ${list.map((s) => `${esc(s.name)} <span style="color:${HA.rarityColor(S.data, s.rarity)}">(${esc(s.rarity)})</span>`).join(', ')}</li>`).join('')}</ul></div>` : ''}
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" id="applyUpd">초안에 모두 추가</button></div>
-      <p class="hint">위키에 아직 이미지가 없는 스킨은 ‘이미지 준비 중’으로 표시되고, 이미지가 올라오면 자동 업데이트 때 채워져요. 추가된 이미지는 원래 사이트 주소에서 바로 불러와요. 아래 ‘GitHub 자동 업데이트’를 실행하면 이미지가 저장소에 저장되고 수치도 채워져요.</p>`;
+      <p class="hint">여기서 추가한 스킨은 처음엔 ‘이미지 준비 중’으로 보여요. 위키가 다른 사이트에서 이미지를 바로 불러오는 것을 막고 있어서, 이미지는 아래 ‘GitHub 자동 업데이트’가 저장소에 저장해요(수치도 함께 채워져요).</p>`;
     const btn = document.getElementById('applyUpd');
     if (btn) btn.addEventListener('click', () => applyUpdates(out).catch((e) => { out.insertAdjacentHTML('beforeend', `<p class="err">${esc(e.message)}</p>`); }));
   }
@@ -413,13 +413,12 @@
       if (S.data.heroes.some((x) => x.id === h.key)) continue;
       S.data.heroes.push(await buildHero(h.key, h.en));
     }
-    const imgs = await wikiImages(found.newSkins.map((s) => s.file), 480);
     let added = 0;
     for (const s of found.newSkins) {
-      const hero = S.data.heroes.find((h) => h.id === s.heroId); const url = imgs[s.file] || '';
+      const hero = S.data.heroes.find((h) => h.id === s.heroId);
       if (!hero) continue;
-      hero.skins.push({ name: s.name, nameEn: s.name, rarity: s.rarity, image: url }); added++;
-      if (url && hero.skins.length === 1 && /cloudfront|contentstack/.test(hero.image)) hero.image = url;
+      // The wiki blocks its images on other sites, so the image is saved by the GitHub update later.
+      hero.skins.push({ name: s.name, nameEn: s.name, rarity: s.rarity, image: '' }); added++;
     }
     save(true);
     HA.toast(`새 영웅 ${found.newHeroes.length}명, 새 스킨 ${added}개를 초안에 추가했어요`);
