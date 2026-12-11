@@ -205,11 +205,17 @@
   function openTip(h, a, from) {
     const { data } = state;
     lastFocus = from;
-    // Clips play like a GIF: muted, looping, inline. Reduced-motion users get a play button instead.
-    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const media = a.video
-      ? (/\.(mp4|webm)(\?|$)/i.test(a.video)
-        ? `<video src="${esc(a.video)}"${a.poster ? ` poster="${esc(a.poster)}"` : ''} ${still ? 'controls' : 'autoplay'} muted loop playsinline preload="metadata" aria-label="${esc(a.name)} 시연 영상"></video>`
+    // Clips play like a GIF: muted, looping, inline, streamed from Blizzard's CDN (nothing stored here).
+    // webm (smaller) first, mp4 as fallback. Data-saver or reduced-motion: no autoplay, tap to play.
+    const conn = navigator.connection || {};
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches || conn.saveData === true || /(^|-)2g$/.test(conn.effectiveType || '');
+    const isClip = (u) => /\.(mp4|webm)(\?|$)/i.test(u || '');
+    const media = (a.video || a.videoWebm)
+      ? (isClip(a.video) || a.videoWebm
+        ? `<video${a.poster ? ` poster="${esc(a.poster)}"` : ''} ${still ? 'controls preload="none"' : 'autoplay preload="auto"'} muted loop playsinline aria-label="${esc(a.name)} 시연 영상">
+            ${a.videoWebm ? `<source src="${esc(a.videoWebm)}" type="video/webm">` : ''}
+            ${isClip(a.video) ? `<source src="${esc(a.video)}" type="video/${/\.webm/i.test(a.video) ? 'webm' : 'mp4'}">` : ''}
+          </video>`
         : `<img src="${esc(a.video)}" alt="${esc(a.name)} 시연">`)
       : '<span style="padding:30px">스킬 시연 영상 / GIF — 아직 없어요</span>';
     tip.innerHTML = `<div class="tip-card" role="dialog" aria-modal="true" aria-labelledby="tipTitle">

@@ -282,6 +282,7 @@ def main():
                 "stats": w.get("stats", []), "tip": "", "changedAt": None,
                 # official ability clip (played muted & looping like a GIF)
                 "video": ((a.get("video") or {}).get("link") or {}).get("mp4", ""),
+                "videoWebm": ((a.get("video") or {}).get("link") or {}).get("webm", ""),
                 "poster": (a.get("video") or {}).get("thumbnail", ""),
             }
             p = prev_ab.get(aid)
