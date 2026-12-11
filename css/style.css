@@ -343,3 +343,8 @@ img { display: block; }
 
 /* Korean text in display headings uses Noto Sans KR at heavy weight */
 .select-title, .hero-name, .ab-name, .tip-head h2, .plate b { font-weight: 900; }
+
+/* skins listed before the wiki has an image */
+.noimg { filter: grayscale(1) brightness(.45); }
+.soon { position: absolute; z-index: 2; top: 42%; left: 50%; transform: translateX(-50%); margin: 0; padding: 6px 16px; background: rgba(10,20,34,.8); color: var(--sky-soft); font-weight: 800; font-size: 20px; white-space: nowrap; }
+.soon-tag { position: absolute; top: 8px; left: 10px; font-size: 11px; font-weight: 700; color: var(--navy-800); background: var(--sky-soft); padding: 1px 6px; }

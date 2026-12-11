@@ -48,8 +48,8 @@ def save_img(url, path, size, crop_strip=False, quality=78):
         return path
     os.makedirs(os.path.dirname(full), exist_ok=True)
     im = Image.open(io.BytesIO(get(url, raw=True))).convert("RGBA")
-    if crop_strip and abs(im.width - im.height) < 5:
-        cw = int(im.width * 0.42)
+    if crop_strip:
+        cw = min(im.width, int(im.height * 0.42))
         im = im.crop(((im.width - cw) // 2, 0, (im.width + cw) // 2, im.height))
     im.thumbnail((size, size))
     im.save(full, "WEBP", quality=quality, method=6)
@@ -246,7 +246,7 @@ def main():
     order = {"tank": 0, "damage": 1, "support": 2}
     ko_names = {h["key"]: h["name"] for h in get(API + "/heroes?locale=ko-kr")}
     heroes = sorted(get(API + "/heroes?locale=en-us"), key=lambda h: (order[h["role"]], ko_names.get(h["key"], h["name"])))
-    out = []
+    out, changes = [], []
     for idx, h in enumerate(heroes):
         k = h["key"]
         print("[%d/%d] %s" % (idx + 1, len(heroes), k), flush=True)
@@ -258,11 +258,23 @@ def main():
 
         # hero art: wiki Classic render, fallback to official portrait
         art = "images/heroes/%s.webp" % k
-        if not os.path.exists(os.path.join(ROOT, art)):
-            src = None
+        art_src_file = os.path.join(ROOT, "images", "heroes", ".%s.src" % k)
+        art_src = open(art_src_file).read().strip() if os.path.exists(art_src_file) else ("wiki" if os.path.exists(os.path.join(ROOT, art)) else "")
+        if art_src != "wiki":  # upgrade placeholder art once a better source exists
+            src, kind = None, ""
             if skins_meta:
                 src = resolve_files([skins_meta[0]["file"]], 600).get(skins_meta[0]["file"].replace("_", " "))
-            save_img(src or d["portrait"], art, 600, crop_strip=True)
+                kind = "wiki" if src else ""
+            if not src and d.get("backgrounds"):
+                src, kind = d["backgrounds"][0]["url"], "background"
+            if not src:
+                src, kind = d["portrait"], "portrait"
+            if kind != art_src:
+                if os.path.exists(os.path.join(ROOT, art)):
+                    os.remove(os.path.join(ROOT, art))
+                save_img(src, art, 900 if kind == "background" else 600, crop_strip=True)
+                open(art_src_file, "w").write(kind)
+                changes.append("영웅 이미지 갱신: %s (%s)" % (d["name"], kind))
         portrait = save_img(d["portrait"], "images/portraits/%s.webp" % k, 128, quality=82)
 
         items_en, items = en.get("abilities", []), d.get("abilities", [])
@@ -287,7 +299,7 @@ def main():
             }
             p = prev_ab.get(aid)
             if p:  # keep admin edits
-                for f in ("tip", "video", "changedAt"):
+                for f in ("tip", "video", "changedAt", "key"):
                     if p.get(f):
                         ab[f] = p[f]
                 if p.get("changedAt") and p.get("stats"):
@@ -305,20 +317,29 @@ def main():
                 })
 
         skins = []
+        prev_skins = {x.get("nameEn") or x.get("name"): x for x in prev.get("skins", [])}
+        if not prev:
+            changes.append("새 영웅: %s" % d["name"])
         if skins_meta and not skip_skins:
             todo = [s for s in skins_meta if not os.path.exists(os.path.join(ROOT, "images/skins/%s/%s.webp" % (k, slug(s["name"]))))]
             urls = resolve_files([s["file"] for s in todo], 480) if todo else {}
             for s in skins_meta:
+                if s["name"].strip("? ") == "":  # unrevealed skin
+                    continue
                 img = "images/skins/%s/%s.webp" % (k, slug(s["name"]))
                 if not os.path.exists(os.path.join(ROOT, img)):
                     u = urls.get(s["file"].replace("_", " "))
-                    if not u:
-                        continue
                     try:
+                        if not u:
+                            raise ValueError("no image on the wiki yet")
                         save_img(u, img, 480, quality=72)
                     except Exception as e:
-                        print("   skin failed", s["name"], e); continue
-                skins.append({"name": s["name"], "rarity": s["rarity"], "image": img})
+                        print("   skin without image:", s["name"], "-", e)
+                        img = ""  # listed now, image filled in on a later run
+                old_s = prev_skins.get(s["name"])
+                if not old_s:
+                    changes.append("새 스킨: %s — %s" % (d["name"], s["name"]))
+                skins.append({"name": old_s["name"] if old_s else s["name"], "nameEn": s["name"], "rarity": s["rarity"], "image": img})
         elif prev.get("skins"):
             skins = prev["skins"]
 
@@ -353,6 +374,11 @@ def main():
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("wrote", path, len(out), "heroes")
+    summary = "\n".join(changes) or "변경 없음"
+    print(summary)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("## 데이터 업데이트 결과\n\n" + "\n".join("- " + c for c in changes or ["변경 없음"]) + "\n")
 
 
 if __name__ == "__main__":

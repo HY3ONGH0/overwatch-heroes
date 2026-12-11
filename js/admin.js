@@ -124,7 +124,7 @@
 
   /* ---------- layout ---------- */
   function render() {
-    const views = [['heroes', '영웅'], ['roles', '역할군'], ['types', '스킬 종류'], ['rarities', '스킨 등급'], ['help', '사이트 반영 방법']];
+    const views = [['heroes', '영웅'], ['roles', '역할군'], ['types', '스킬 종류'], ['rarities', '스킨 등급'], ['update', '데이터 업데이트'], ['help', '사이트 반영 방법']];
     root.innerHTML = `<div class="admin">
       <nav class="admin-nav t" aria-label="관리 메뉴">${views.map(([id, n]) => `<button data-view="${id}" aria-current="${S.view === id}">${n}</button>`).join('')}
         <p class="hint" id="draftState" style="padding:12px 6px;font-style:normal;text-transform:none">${HA.readDraft() ? '이 브라우저에 임시 저장됨' : '임시 저장 없음'}</p></nav>
@@ -133,7 +133,7 @@
     </div>`;
     root.querySelectorAll('[data-view]').forEach((b) => b.addEventListener('click', () => { S.view = b.dataset.view; render(); }));
     const main = document.getElementById('main');
-    ({ heroes: heroEditor, roles: rolesView, types: typesView, rarities: raritiesView, help: helpView })[S.view](main);
+    ({ heroes: heroEditor, roles: rolesView, types: typesView, rarities: raritiesView, update: updateView, help: helpView })[S.view](main);
     if (S.view === 'heroes') bindHeroList();
   }
 
@@ -318,6 +318,137 @@
     () => ({ id: 'new-type', name: '새 종류' }), '새로운 스킬 종류(예: 새 특전 단계)를 여기서 추가하면 모든 스킬의 종류 목록에 나타나요.');
   const raritiesView = (m) => listEditor(m, '스킨 등급', S.data.rarities, [['id', '이름'], ['color', '테두리 색', 'color']],
     () => ({ id: '새 등급', color: '#FFFFFF' }));
+
+
+  /* ---------- data update: check the official data and the wiki for new heroes & skins ---------- */
+  const OVERFAST = 'https://overfast-api.tekrop.fr';
+  const WIKI = 'https://overwatch.fandom.com/api.php';
+  const REPO = 'https://github.com/HY3ONGH0/overwatch-heroes';
+  const RAR = { r: '희귀', e: '영웅', l: '전설', m: '신화' };
+  const getJSON = async (url) => { const r = await fetch(url); if (!r.ok) throw new Error(url.split('?')[0] + ' — ' + r.status); return r.json(); };
+  const wiki = (params) => getJSON(WIKI + '?' + new URLSearchParams({ format: 'json', formatversion: '2', origin: '*', ...params }));
+
+  function parseSkins(text) {
+    let cur = '일반'; const out = [];
+    for (const line of (text || '').split('\n')) {
+      if (line.startsWith('{{CTS')) { const m = line.match(/\{\{rl\|(\w)/); cur = (m && RAR[m[1]]) || '일반'; }
+      else if (line.startsWith('{{CPB')) {
+        const h = line.match(/\|h=([^|}]+)/), n = line.match(/\|n=([^|}]+)/), l = line.match(/\|l=([^|}]+)/);
+        if (h && n) out.push({ name: n[1].trim(), rarity: cur, file: `File:${h[1].trim()} ${(l || n)[1].trim()}.png` });
+      }
+    }
+    return out;
+  }
+  async function wikiSkins(enNames) {
+    const res = {};
+    for (let i = 0; i < enNames.length; i += 40) {
+      const chunk = enNames.slice(i, i + 40);
+      const d = await wiki({ action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main', titles: chunk.map((n) => `Template:${n} Skins`).join('|') });
+      for (const pg of d.query.pages) {
+        const name = pg.title.replace(/^Template:/, '').replace(/ Skins$/, '');
+        res[name] = pg.missing ? [] : parseSkins(pg.revisions && pg.revisions[0].slots.main.content);
+      }
+    }
+    return res;
+  }
+  async function wikiImages(files, width) {
+    const out = {};
+    for (let i = 0; i < files.length; i += 45) {
+      const d = await wiki({ action: 'query', prop: 'imageinfo', iiprop: 'url', iiurlwidth: String(width), titles: files.slice(i, i + 45).join('|') });
+      for (const pg of d.query.pages) if (pg.imageinfo) out[pg.title] = pg.imageinfo[0].thumburl;
+    }
+    return out;
+  }
+  async function buildHero(key, enName) {
+    const [d, en] = await Promise.all([getJSON(`${OVERFAST}/heroes/${key}?locale=ko-kr`), getJSON(`${OVERFAST}/heroes/${key}?locale=en-us`)]);
+    const abilities = (d.abilities || []).map((a, i, arr) => {
+      const id = slug((en.abilities[i] || a).name);
+      return { id, name: a.name, type: i === 0 ? 'weapon' : (i === arr.length - 1 ? 'ultimate' : 'ability'), key: i === 0 ? '좌클릭' : (i === arr.length - 1 ? 'Q' : ''),
+        description: a.description, icon: a.icon, stats: [], tip: '', changedAt: null,
+        video: ((a.video || {}).link || {}).mp4 || '', videoWebm: ((a.video || {}).link || {}).webm || '', poster: (a.video || {}).thumbnail || '' };
+    });
+    ['minor', 'major'].forEach((t) => ((d.perks || {})[t] || []).forEach((p, j) => abilities.push({
+      id: slug((((en.perks || {})[t] || [])[j] || p).name), name: p.name, type: t + '-perk', key: '특전', description: p.description, icon: p.icon, stats: [], tip: '', video: '', changedAt: null })));
+    return { id: key, name: d.name, nameEn: enName, role: d.role, subrole: d.subrole || '', realName: '', affiliation: '', nationality: '',
+      age: d.age, birthday: d.birthday || '', location: d.location || '', health: d.hitpoints || {}, description: d.description || '',
+      story: (d.story || {}).summary || '', image: (d.backgrounds && d.backgrounds[0] && d.backgrounds[0].url) || d.portrait, portrait: d.portrait,
+      recent: true, patchDate: new Date().toISOString().slice(0, 10), abilities, skins: [], matchups: { strong: [], weak: [], synergy: [] } };
+  }
+
+  let found = null;
+  async function checkUpdates(out) {
+    out.innerHTML = '<p class="hint">공식 정보와 위키를 확인하는 중… (10~20초)</p>';
+    const [ko, en] = await Promise.all([getJSON(`${OVERFAST}/heroes?locale=ko-kr`), getJSON(`${OVERFAST}/heroes?locale=en-us`)]);
+    const enName = Object.fromEntries(en.map((h) => [h.key, h.name]));
+    const known = new Set(S.data.heroes.map((h) => h.id));
+    const newHeroes = ko.filter((h) => !known.has(h.key));
+    const all = [...S.data.heroes.map((h) => ({ id: h.id, en: h.nameEn || enName[h.id] })), ...newHeroes.map((h) => ({ id: h.key, en: enName[h.key] }))].filter((x) => x.en);
+    const skinsByName = await wikiSkins(all.map((x) => x.en));
+    const newSkins = [];
+    for (const x of all) {
+      const hero = S.data.heroes.find((h) => h.id === x.id);
+      const have = new Set((hero ? hero.skins : []).flatMap((s) => [s.nameEn, s.name, (s.image || '').split('/').pop().replace(/\.webp$/, '')]).filter(Boolean));
+      for (const s of skinsByName[x.en] || []) if (s.name.replace(/[?\s]/g, '') && !have.has(s.name) && !have.has(slug(s.name))) newSkins.push({ heroId: x.id, ...s });
+    }
+    found = { newHeroes: newHeroes.map((h) => ({ key: h.key, name: h.name, en: enName[h.key] })), newSkins };
+    renderFound(out);
+  }
+  function renderFound(out) {
+    const { newHeroes, newSkins } = found;
+    const byHero = {};
+    newSkins.forEach((s) => { (byHero[s.heroId] = byHero[s.heroId] || []).push(s); });
+    const heroName = (id) => (S.data.heroes.find((h) => h.id === id) || newHeroes.find((h) => h.key === id) || { name: id }).name;
+    out.innerHTML = !newHeroes.length && !newSkins.length ? '<p class="t" style="font-size:20px;margin:0">새로 나온 영웅이나 스킨이 없어요. 최신 상태예요!</p>' : `
+      <p class="t" style="font-size:20px;margin:0">새 영웅 ${newHeroes.length}명 · 새 스킨 ${newSkins.length}개를 찾았어요</p>
+      ${newHeroes.length ? `<div><b>새 영웅</b><p class="hint">${newHeroes.map((h) => esc(h.name)).join(', ')}</p></div>` : ''}
+      ${Object.keys(byHero).length ? `<div><b>새 스킨</b><ul class="hint" style="padding-left:18px;max-height:260px;overflow:auto">${Object.entries(byHero).map(([id, list]) => `<li>${esc(heroName(id))}: ${list.map((s) => `${esc(s.name)} <span style="color:${HA.rarityColor(S.data, s.rarity)}">(${esc(s.rarity)})</span>`).join(', ')}</li>`).join('')}</ul></div>` : ''}
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" id="applyUpd">초안에 모두 추가</button></div>
+      <p class="hint">위키에 아직 이미지가 없는 스킨은 ‘이미지 준비 중’으로 표시되고, 이미지가 올라오면 자동 업데이트 때 채워져요. 추가된 이미지는 원래 사이트 주소에서 바로 불러와요. 아래 ‘GitHub 자동 업데이트’를 실행하면 이미지가 저장소에 저장되고 수치도 채워져요.</p>`;
+    const btn = document.getElementById('applyUpd');
+    if (btn) btn.addEventListener('click', () => applyUpdates(out).catch((e) => { out.insertAdjacentHTML('beforeend', `<p class="err">${esc(e.message)}</p>`); }));
+  }
+  async function applyUpdates(out) {
+    const btn = document.getElementById('applyUpd'); btn.disabled = true; btn.textContent = '추가하는 중…';
+    for (const h of found.newHeroes) {
+      if (S.data.heroes.some((x) => x.id === h.key)) continue;
+      S.data.heroes.push(await buildHero(h.key, h.en));
+    }
+    const imgs = await wikiImages(found.newSkins.map((s) => s.file), 480);
+    let added = 0;
+    for (const s of found.newSkins) {
+      const hero = S.data.heroes.find((h) => h.id === s.heroId); const url = imgs[s.file] || '';
+      if (!hero) continue;
+      hero.skins.push({ name: s.name, nameEn: s.name, rarity: s.rarity, image: url }); added++;
+      if (url && hero.skins.length === 1 && /cloudfront|contentstack/.test(hero.image)) hero.image = url;
+    }
+    save(true);
+    HA.toast(`새 영웅 ${found.newHeroes.length}명, 새 스킨 ${added}개를 초안에 추가했어요`);
+  }
+
+  function updateView(main) {
+    const m = S.data.meta || {};
+    main.innerHTML = `<h1 class="t" style="margin:0;font-size:36px">데이터 업데이트</h1>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px">
+        <p class="t" style="margin:0;font-size:22px;color:var(--orange)">1. 지금 바로 확인 (이 화면에서)</p>
+        <p class="hint">블리자드 공식 정보(OverFast API)와 Overwatch Wiki를 확인해서, 사이트에 없는 <b>새 영웅</b>과 <b>새 스킨</b>을 찾아 초안에 추가해요. 추가한 뒤 ‘JSON 내보내기’로 사이트에 반영하세요.</p>
+        <div><button class="btn primary" id="checkUpd">새 영웅 · 스킨 확인</button></div>
+        <div id="updOut" style="display:flex;flex-direction:column;gap:10px"></div>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:10px">
+        <p class="t" style="margin:0;font-size:22px;color:var(--orange)">2. GitHub 자동 업데이트 (전체)</p>
+        <p class="hint">매주 월요일 아침 자동으로 실행돼요. 새 영웅·스킨·스킬 설명·수치·이미지를 모두 모아 저장소에 저장하고, 몇 분 뒤 사이트에 반영돼요. 관리자가 입력한 팁·관계·스킨 이름은 지워지지 않아요.</p>
+        <p class="hint">지금 바로 하려면: 아래 버튼 → <b>Run workflow</b> → 초록색 <b>Run workflow</b>. (GitHub 로그인 필요, 10~40분 걸려요)</p>
+        <div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="${REPO}/actions/workflows/update-data.yml" target="_blank" rel="noopener">GitHub에서 실행하기 ↗</a></div>
+        <p class="hint">마지막 데이터 갱신: ${esc(m.updatedAt || '알 수 없음')}</p>
+      </div>
+      <p class="hint">위키에 아직 정보가 없는 영웅(예: 신규 영웅의 스킨)은 위키가 업데이트된 뒤에 가져올 수 있어요.</p>`;
+    const out = document.getElementById('updOut');
+    document.getElementById('checkUpd').addEventListener('click', (e) => {
+      e.target.disabled = true;
+      checkUpdates(out).catch((err) => { out.innerHTML = `<p class="err">확인하지 못했어요: ${esc(err.message)}</p>`; }).finally(() => { e.target.disabled = false; });
+    });
+    if (found) renderFound(out);
+  }
 
   function helpView(main) {
     main.innerHTML = `<h1 class="t" style="margin:0;font-size:36px">사이트에 반영하는 방법</h1>

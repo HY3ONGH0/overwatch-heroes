@@ -99,7 +99,8 @@
       <section class="overview" aria-label="영웅 개요">
         <div class="stage" id="stage">
           <div class="floor" aria-hidden="true"></div>
-          <img class="skin-img" id="skinImg" src="${esc(cur.image)}" alt="${esc(h.name)} — ${esc(cur.name)} 스킨">
+          <img class="skin-img${cur.image ? '' : ' noimg'}" id="skinImg" src="${esc(cur.image || h.image)}" alt="${esc(h.name)} — ${esc(cur.name)} 스킨">
+          ${cur.image ? '' : '<p class="soon t">스킨 이미지 준비 중</p>'}
           <div class="skin-label t" style="border-color:${HA.rarityColor(data, cur.rarity)}"><span>${esc(cur.name)} <small>· ${esc(cur.rarity)}</small></span></div>
           ${skins.length > 1 ? `
           <button class="arrow prev" data-step="-1" aria-label="이전 스킨"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -132,7 +133,8 @@
         </div>
         <div class="skin-row" id="skinRow">
           ${skins.map((s, i) => { const c = HA.rarityColor(data, s.rarity); return `<button class="skin" data-i="${i}" aria-pressed="${i === si}" aria-label="${esc(s.name)}, ${esc(s.rarity)}">
-            <img src="${esc(s.image)}" alt="" loading="lazy"><span class="shade" aria-hidden="true"></span>
+            <img src="${esc(s.image || h.portrait || h.image)}" alt="" loading="lazy"${s.image ? '' : ' class="noimg"'}><span class="shade" aria-hidden="true"></span>
+            ${s.image ? '' : '<span class="soon-tag">준비 중</span>'}
             <span class="cap t"><b>${esc(s.name)}</b><small style="color:${c}">${esc(s.rarity)}</small></span>
             <span class="bar" style="background:${c}" aria-hidden="true"></span></button>`; }).join('')}
         </div>

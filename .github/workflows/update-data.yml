@@ -1,0 +1,49 @@
+# Collects new heroes, skins, ability text, stats and images, then commits them.
+# Runs every Monday, or on demand: Actions → "데이터 업데이트" → Run workflow.
+name: 데이터 업데이트
+
+on:
+  schedule:
+    - cron: "17 21 * * 0"   # Monday 06:17 KST
+  workflow_dispatch:
+    inputs:
+      skip_skins:
+        description: "스킨 이미지는 건너뛰기 (빠른 업데이트)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Collect data and images
+        run: python3 scripts/fetch_data.py ${{ inputs.skip_skins && '--skip-skins' || '' }}
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data images
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "데이터 자동 업데이트 ($(date -u +%Y-%m-%d))"
+            git push
+          fi
