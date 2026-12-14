@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-14",
   "sources": [
    "OverFast API (overfast-api.tekrop.fr, 블리자드 공식 한국어 정보)",
    "Overwatch Wiki (overwatch.fandom.com, CC BY-SA)"
@@ -8710,7 +8710,7 @@
     {
      "id": "configuration-assault",
      "name": "설정: 강습",
-     "type": "ability",
+     "type": "weapon",
      "key": "좌클릭",
      "description": "느리게 이동하며 강력한 기관포를 발사합니다.",
      "icon": "images/abilities/bastion/configuration-assault.webp",
@@ -8737,7 +8737,7 @@
     {
      "id": "configuration-recon",
      "name": "설정: 수색",
-     "type": "ability",
+     "type": "weapon",
      "key": "좌클릭",
      "description": "이동하며 명중률이 높은 기관단총을 발사합니다.",
      "icon": "images/abilities/bastion/configuration-recon.webp",
@@ -25332,7 +25332,7 @@
     {
      "id": "healing-ofuda",
      "name": "치유의 부적",
-     "type": "ability",
+     "type": "weapon",
      "key": "좌클릭",
      "description": "정신을 집중하여 치유의 힘이 깃든 부적을 날립니다. 부적은 대상 아군을 추적할 수 있습니다.",
      "icon": "images/abilities/kiriko/healing-ofuda.webp",
